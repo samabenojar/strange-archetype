@@ -20,11 +20,11 @@ SCREEN_SEEDS = {184: 28181602, 92: 28181603}
 FRAMES = 640
 
 
-def decode_frames(data, side, mechanism):
+def decode_frames(data, side, mechanism, frame_count=FRAMES):
     frames = []
     offset = 0
     count_type = struct.Struct("=I")
-    for _ in range(FRAMES):
+    for _ in range(frame_count):
         count, = count_type.unpack_from(data, offset)
         offset += count_type.size
         record = np.frombuffer(data, dtype="=f8", count=3 * count, offset=offset).reshape(-1, 3)

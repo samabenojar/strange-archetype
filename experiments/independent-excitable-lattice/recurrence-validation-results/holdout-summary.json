@@ -1,0 +1,527 @@
+{
+  "cadence": 128,
+  "retentions": {
+    "lattice": 0.007982519432459683,
+    "movers": 0.3531725768626837
+  },
+  "summary": {
+    "renewal/axial": {
+      "lattice-lattice/match": {
+        "accepted": 32,
+        "passed": true
+      },
+      "lattice-lattice/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-lattice/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/match": {
+        "accepted": 31,
+        "passed": true
+      },
+      "movers-movers/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/match": {
+        "accepted": 30,
+        "passed": true
+      },
+      "lattice-movers/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABA": {
+        "accepted": 27,
+        "passed": false
+      },
+      "lattice/A0A": {
+        "accepted": 27,
+        "passed": false
+      },
+      "lattice/AAA": {
+        "accepted": 4,
+        "passed": false
+      },
+      "lattice/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/000": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABA": {
+        "accepted": 24,
+        "passed": false
+      },
+      "movers/A0A": {
+        "accepted": 25,
+        "passed": false
+      },
+      "movers/AAA": {
+        "accepted": 9,
+        "passed": false
+      },
+      "movers/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/000": {
+        "accepted": 0,
+        "passed": true
+      }
+    },
+    "renewal/diagonal": {
+      "lattice-lattice/match": {
+        "accepted": 31,
+        "passed": true
+      },
+      "lattice-lattice/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-lattice/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/match": {
+        "accepted": 30,
+        "passed": true
+      },
+      "movers-movers/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/match": {
+        "accepted": 31,
+        "passed": true
+      },
+      "lattice-movers/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABA": {
+        "accepted": 26,
+        "passed": false
+      },
+      "lattice/A0A": {
+        "accepted": 26,
+        "passed": false
+      },
+      "lattice/AAA": {
+        "accepted": 2,
+        "passed": true
+      },
+      "lattice/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/000": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABA": {
+        "accepted": 24,
+        "passed": false
+      },
+      "movers/A0A": {
+        "accepted": 23,
+        "passed": false
+      },
+      "movers/AAA": {
+        "accepted": 6,
+        "passed": false
+      },
+      "movers/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/000": {
+        "accepted": 0,
+        "passed": true
+      }
+    },
+    "renewal/two_dimensional": {
+      "lattice-lattice/match": {
+        "accepted": 31,
+        "passed": true
+      },
+      "lattice-lattice/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-lattice/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/match": {
+        "accepted": 31,
+        "passed": true
+      },
+      "movers-movers/quadrature": {
+        "accepted": 5,
+        "passed": false
+      },
+      "movers-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/match": {
+        "accepted": 30,
+        "passed": true
+      },
+      "lattice-movers/quadrature": {
+        "accepted": 2,
+        "passed": true
+      },
+      "lattice-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABA": {
+        "accepted": 28,
+        "passed": false
+      },
+      "lattice/A0A": {
+        "accepted": 29,
+        "passed": true
+      },
+      "lattice/AAA": {
+        "accepted": 1,
+        "passed": true
+      },
+      "lattice/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/000": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABA": {
+        "accepted": 8,
+        "passed": false
+      },
+      "movers/A0A": {
+        "accepted": 11,
+        "passed": false
+      },
+      "movers/AAA": {
+        "accepted": 1,
+        "passed": true
+      },
+      "movers/ABB": {
+        "accepted": 3,
+        "passed": true
+      },
+      "movers/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/000": {
+        "accepted": 0,
+        "passed": true
+      }
+    },
+    "partial/axial": {
+      "lattice-lattice/match": {
+        "accepted": 32,
+        "passed": true
+      },
+      "lattice-lattice/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-lattice/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/match": {
+        "accepted": 31,
+        "passed": true
+      },
+      "movers-movers/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/match": {
+        "accepted": 25,
+        "passed": false
+      },
+      "lattice-movers/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABA": {
+        "accepted": 30,
+        "passed": true
+      },
+      "lattice/A0A": {
+        "accepted": 30,
+        "passed": true
+      },
+      "lattice/AAA": {
+        "accepted": 1,
+        "passed": true
+      },
+      "lattice/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/000": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABA": {
+        "accepted": 27,
+        "passed": false
+      },
+      "movers/A0A": {
+        "accepted": 27,
+        "passed": false
+      },
+      "movers/AAA": {
+        "accepted": 7,
+        "passed": false
+      },
+      "movers/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/000": {
+        "accepted": 0,
+        "passed": true
+      }
+    },
+    "partial/diagonal": {
+      "lattice-lattice/match": {
+        "accepted": 32,
+        "passed": true
+      },
+      "lattice-lattice/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-lattice/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/match": {
+        "accepted": 32,
+        "passed": true
+      },
+      "movers-movers/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/match": {
+        "accepted": 27,
+        "passed": false
+      },
+      "lattice-movers/quadrature": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABA": {
+        "accepted": 28,
+        "passed": false
+      },
+      "lattice/A0A": {
+        "accepted": 28,
+        "passed": false
+      },
+      "lattice/AAA": {
+        "accepted": 2,
+        "passed": true
+      },
+      "lattice/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/000": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABA": {
+        "accepted": 21,
+        "passed": false
+      },
+      "movers/A0A": {
+        "accepted": 21,
+        "passed": false
+      },
+      "movers/AAA": {
+        "accepted": 5,
+        "passed": false
+      },
+      "movers/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/000": {
+        "accepted": 0,
+        "passed": true
+      }
+    },
+    "partial/two_dimensional": {
+      "lattice-lattice/match": {
+        "accepted": 32,
+        "passed": true
+      },
+      "lattice-lattice/quadrature": {
+        "accepted": 2,
+        "passed": true
+      },
+      "lattice-lattice/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers-movers/match": {
+        "accepted": 32,
+        "passed": true
+      },
+      "movers-movers/quadrature": {
+        "accepted": 5,
+        "passed": false
+      },
+      "movers-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice-movers/match": {
+        "accepted": 31,
+        "passed": true
+      },
+      "lattice-movers/quadrature": {
+        "accepted": 12,
+        "passed": false
+      },
+      "lattice-movers/reversal": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABA": {
+        "accepted": 20,
+        "passed": false
+      },
+      "lattice/A0A": {
+        "accepted": 18,
+        "passed": false
+      },
+      "lattice/AAA": {
+        "accepted": 1,
+        "passed": true
+      },
+      "lattice/ABB": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "lattice/000": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/ABA": {
+        "accepted": 18,
+        "passed": false
+      },
+      "movers/A0A": {
+        "accepted": 22,
+        "passed": false
+      },
+      "movers/AAA": {
+        "accepted": 3,
+        "passed": true
+      },
+      "movers/ABB": {
+        "accepted": 2,
+        "passed": true
+      },
+      "movers/ABC": {
+        "accepted": 0,
+        "passed": true
+      },
+      "movers/000": {
+        "accepted": 0,
+        "passed": true
+      }
+    }
+  },
+  "passed_holdout": false,
+  "passed": false
+}

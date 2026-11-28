@@ -13,7 +13,7 @@ namespace {
 constexpr int side = 48;
 constexpr int sites = side * side;
 constexpr int population = 461;
-constexpr int frames = 640;
+constexpr int default_frames = 640;
 constexpr double pi = std::numbers::pi;
 using Random = std::mt19937_64;
 
@@ -71,7 +71,7 @@ void write_frame(const std::vector<double>& records) {
     std::cout.write(reinterpret_cast<const char*>(records.data()), records.size() * sizeof(double));
 }
 
-void run_lattice(const std::vector<Point>& initial, Random& rng) {
+void run_lattice(const std::vector<Point>& initial, int frames, Random& rng) {
     enum State { quiescent, active, refractory };
     std::array<State, sites> states{};
     std::array<std::array<int, 4>, sites> neighbors{};
@@ -154,7 +154,7 @@ std::array<int, population> crowding(const std::vector<Point>& points) {
     return counts;
 }
 
-void run_movers(std::vector<Point> points, int steps_per_frame, Random& rng) {
+void run_movers(std::vector<Point> points, int steps_per_frame, int frames, Random& rng) {
     const double dt = 1.0 / steps_per_frame;
     const double decay = std::expm1(-dt / 2);
     std::uniform_real_distribution<double> heading(0, 2 * pi);
@@ -190,8 +190,8 @@ void run_movers(std::vector<Point> points, int steps_per_frame, Random& rng) {
 }
 
 int main(int argc, char* argv[]) {
-    if (argc != 5) {
-        std::cerr << "Usage: lattice_pilot lattice|movers family seed steps_per_frame\n";
+    if (argc != 5 && argc != 6) {
+        std::cerr << "Usage: lattice_pilot lattice|movers family seed steps_per_frame [frames]\n";
         return 1;
     }
     try {
@@ -201,11 +201,13 @@ int main(int argc, char* argv[]) {
         }
         const int steps_per_frame = std::stoi(argv[4]);
         if (steps_per_frame <= 0) throw std::invalid_argument("steps must be positive");
+        const int frames = argc == 6 ? std::stoi(argv[5]) : default_frames;
+        if (frames <= 0) throw std::invalid_argument("frames must be positive");
         Random rng(std::stoull(argv[3]));
         const bool lattice = mechanism == "lattice";
         const auto initial = initialize(lattice, argv[2], rng);
-        if (lattice) run_lattice(initial, rng);
-        else run_movers(initial, steps_per_frame, rng);
+        if (lattice) run_lattice(initial, frames, rng);
+        else run_movers(initial, steps_per_frame, frames, rng);
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;
