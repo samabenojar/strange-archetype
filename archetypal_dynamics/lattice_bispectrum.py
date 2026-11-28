@@ -165,9 +165,8 @@ def continuous_points(modes, phases, amplitudes, side, count, rng):
     return points
 
 
-def observe(law, lattice, sites, count, config, rng):
-    side = config["side"]
-    frame = np.arange(config["frames"])[:, None]
+def observation_profiles(law, lattice, sites, count, side, frames, rng):
+    frame = np.arange(frames)[:, None]
     modes = (2 * np.pi / side) * transform(np.array(law.modes), SYMMETRIES[rng.integers(len(SYMMETRIES))])
     origin = rng.uniform(0, side, size=2)
     phases = np.asarray(law.phases) - (origin + frame * law.velocity) @ modes.T
@@ -177,7 +176,11 @@ def observe(law, lattice, sites, count, config, rng):
         points = lattice_points(sites, count * density / len(sites), count, rng)
     else:
         points = continuous_points(modes, phases, amplitudes, side, count, rng)
-    profiles = frame_profiles(points, side)
+    return frame_profiles(points, side)
+
+
+def observe(law, lattice, sites, count, config, rng):
+    profiles = observation_profiles(law, lattice, sites, count, config["side"], config["frames"], rng)
     return np.stack([profiles[:config["short_frames"]].mean(axis=0), profiles.mean(axis=0)])
 
 
