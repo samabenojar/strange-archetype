@@ -1,0 +1,53 @@
+{
+  "184": {
+    "config": {
+      "side": 48,
+      "counts": [
+        184
+      ],
+      "short_frames": 32,
+      "frames": 128,
+      "development": {
+        "seed": 28110933,
+        "blocks": 16
+      },
+      "holdout": {
+        "seed": 28118401,
+        "blocks": 32
+      },
+      "min_match_accepts": 29,
+      "max_nonmatch_accepts": 3
+    },
+    "thresholds": {
+      "184": {
+        "threshold": 0.0032472496327168344,
+        "match_q95": 0.002139367580810267,
+        "min_nonmatch_q10": 0.004355131684623402,
+        "gap": true
+      }
+    },
+    "threshold_source": "original 128-frame development panel",
+    "change": "fresh point, origin and square symmetry draws under the original holdout laws"
+  },
+  "92": {
+    "config": {
+      "side": 48,
+      "counts": [
+        92
+      ],
+      "short_frames": 128,
+      "frames": 256,
+      "development": {
+        "seed": 28109201,
+        "blocks": 16
+      },
+      "holdout": {
+        "seed": 28109202,
+        "blocks": 32
+      },
+      "min_match_accepts": 29,
+      "max_nonmatch_accepts": 3
+    },
+    "change": "average 256 frames, retaining the original estimator and laws; freeze on fresh development draws"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "side": 48,
+  "initial_fraction": 0.20,
+  "lattice": {"spontaneous": 0.02, "excitation": 6.0, "active_exit": 1.0, "recovery": 0.2, "seed": 61940111},
+  "movers": {"rotation_diffusion": 0.2, "adaptation_time": 2.0, "crowding_half_speed": 2.0, "sensing_radius": 2.0, "min_speed": 0.1, "max_speed": 2.0, "dt": 0.05, "seed": 61940211},
+  "runs_per_mechanism": 4,
+  "duration": 384,
+  "start": 128,
+  "measurement": [
+    {"count": 184, "frames": 128, "threshold": 0.0032472496327168344},
+    {"count": 92, "frames": 256, "threshold": 0.0031464126262909595}
+  ],
+  "dependence": {"lags": [1, 2, 4, 8, 16, 32], "batches": 8},
+  "synthetic": {"seed": 61940311, "blocks": 32, "retention": [0.0, 0.5, 0.9, 0.99], "required_retention": [0.0, 0.5, 0.9], "min_match_accepts": 29, "max_nonmatch_accepts": 3},
+  "refinement_max_mean_speed_difference": 0.05
+}
