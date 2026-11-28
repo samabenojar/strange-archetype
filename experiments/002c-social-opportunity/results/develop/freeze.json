@@ -1,0 +1,28 @@
+{
+  "cutoffs": {
+    "current": 0.47,
+    "eligible_per_window": 0.32,
+    "eligible_pooled": 0.38
+  },
+  "settings": {
+    "seeds": {
+      "develop": 27221,
+      "holdout": 27222
+    },
+    "populations": 100,
+    "numpy": "2.5.5",
+    "detector": "eligible_pooled",
+    "benchmarks": [
+      "current",
+      "eligible_per_window"
+    ],
+    "sha256": {
+      "protocol.md": "273faa16c9ba0887e0c9ed0b4dbd72c8ac38e157538882688fd4765d5884b8e1",
+      "social_opportunity.py": "48683727dae15b800c51bd3e5ee1dbc6087ce02a1880246b501179d2b30a15ac",
+      "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+      "social_calibration.py": "acb841736ab5e737570a41dae03c5f6275d283bb14d61635b84e3ce6912849b0",
+      "social_response.py": "3cd9864985cb0540400dcebf52e830fae346c3d3e48bbccd5104d5056779c5d8",
+      "social_roles.py": "7e0f4092bee049271c51012b50b7bfb3324c8ba6d97bbb38e59648d4cb6ddc35"
+    }
+  }
+}
