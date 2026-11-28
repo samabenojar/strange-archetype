@@ -71,7 +71,7 @@ def move_lattice(indices, partners, weights, attempt, occupancy, rows, rng):
     return accepted
 
 
-def lattice_steps(target, initial, count, records, duration, motion, turnover, rng):
+def lattice_steps(target, initial, count, records, duration, motion, turnover, rng, *, schedule=None):
     side = target.side
     sites = lattice_sites(side)
     weights = target.weights(sites)
@@ -83,6 +83,8 @@ def lattice_steps(target, initial, count, records, duration, motion, turnover, r
     moved = np.zeros_like(current, dtype=bool)
     for time in range(duration):
         yield current, moved, sites
+        if schedule and time in schedule:
+            weights = schedule[time].weights(sites)
         if motion:
             moved = move_lattice(current, local[time % 4], weights, 1, occupancy, rows, rng)
         if turnover:
@@ -90,17 +92,20 @@ def lattice_steps(target, initial, count, records, duration, motion, turnover, r
             moved = moved | renewed if motion else renewed
 
 
-def continuous_steps(target, initial, count, records, duration, motion, turnover, rng):
+def continuous_steps(target, initial, count, records, duration, motion, turnover, rng, *, schedule=None):
     current = initial.sample(count, records, rng)
     weights = target.weights(current)
     for time in range(duration):
         yield current, None, None
+        if schedule and time in schedule:
+            target = schedule[time]
+            weights = target.weights(current)
         if motion:
             proposed = (current + rng.normal(0, motion, current.shape)) % target.side
             proposed_weights = target.weights(proposed)
             accept = rng.random(weights.shape) < (proposed_weights / weights)
-            current[accept] = proposed[accept]
-            weights[accept] = proposed_weights[accept]
+            np.copyto(current, proposed, where=accept[..., None])
+            np.copyto(weights, proposed_weights, where=accept)
         if turnover:
             selected = rng.random(weights.shape) < turnover
             proposal = rng.uniform(0, target.side, (selected.sum(), 2))
@@ -112,15 +117,16 @@ def continuous_steps(target, initial, count, records, duration, motion, turnover
 
 
 def observe(law, initial_law, support, times, records, config, rng, *, motion, turnover, legacy_subset=None,
-            track_changes=False):
+            track_changes=False, schedule=None):
     target = Density(law, config["side"])
     initial = Density(initial_law, config["side"])
     count = config["count"]
     duration = times[-1] + 1
     steps = lattice_steps if support == "lattice" else continuous_steps
+    density_schedule = {time: Density(field, target.side) for time, field in (schedule or {}).items()}
     states = steps(target, initial, count, records, duration,
                    config["motion_step"] if motion else 0, config["turnover_attempt"] if turnover else 0,
-                   rng=rng)
+                   rng=rng, schedule=density_schedule)
     wanted = set(times)
     sampled, legacy, fractions = [], [], []
     past = None
