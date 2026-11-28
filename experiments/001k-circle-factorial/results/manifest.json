@@ -1,0 +1,12 @@
+{
+  "seed": 712098341,
+  "protocol": "556245d2e88122706212870cf80301a6d5c1b500a70d035c3ed33562ad498cdd",
+  "archived_config": "4c8cb6a5aec595f031afcfcd8a96f92bde66ecb6855fb020cad17413e90afbc4",
+  "source": "58f6109f0f62679d05f7b548a65d93ea39d12e833615a2c1339248f5fc4b8a21",
+  "numpy": "2.5.5",
+  "artifacts": {
+    "block-scores.npz": "a765b86ca39b64afaa06d169368a264aaa8b59c54474d4d53f35db0f07b92d8f",
+    "challenge-inputs.npz": "209f7075236bfea2f77f7e1eda28249df1c7e3c1172a34e57c5be57238db11a2",
+    "summary.json": "31cfd54edef6ed88e594db4a5dbe5bd1e050058747f61a80322f0efe1fc840fe"
+  }
+}

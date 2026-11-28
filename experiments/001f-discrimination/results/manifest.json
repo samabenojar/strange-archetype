@@ -1,0 +1,42 @@
+{
+  "seed": 105487331,
+  "scheme": "PCG64 SeedSequence([seed,cohort,replicate,index,stream])",
+  "python": "3.12.13",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "longdouble_mantissa_bits": 64,
+  "sources": {
+    "discrimination.py": "3473ad4081edc5458ae87544a5cd0ed0f79e6cd726ea57d7e77e25ab331564d9",
+    "discrimination_core.py": "5ed81ded0dbd1ba7541bb621418fb8d1f0c08733c6f9f74624d6873999bbf8fd",
+    "discrimination_report.py": "e260b43557e06e335caa9fbecb5016c3bd52d5a023fa1c0bb110989f14ca5f24",
+    "discrimination_sweep.py": "ce868741ee4b81fd90ba4917e9165014f116ddfbac0c83cabf5da5c2dfe2850b",
+    "confirmation_core.py": "3a3f3a0f35bdf41dbf1e5a858e13443f6d5cf9f168b4c79abac47adecddeb0d1",
+    "geometry_math.py": "7d8255bf335a2d7a61ce8e4854599d106147f2199d685d7905e376d932d76aa9",
+    "geometry_metrics.py": "95535fa628c52a5fafebe8ff2a3ea2f2f39fdb2859c87ec9b30bd6c1209c090e",
+    "model.py": "0d91dda9d419f8ea4eb71d183798d82f5476213e0f2bafd4f18f3bdb97e0cf6e",
+    "presentation.py": "d423f7a7c8ba753a122ab40a6aa6af4ca5eb71583ad29f6458d3cb76fbc57f0a"
+  },
+  "reference": {
+    "config.json": "e1814635d1c4faf1261e37a47128612e1d7d4489133b080fa73e5f50263d6420",
+    "candidate.npz": "f9d7fb34b2bc2080b6908b731a41f1e8b9f56ca01370ce413892608b40799ed7"
+  },
+  "artifacts": {
+    "amplitude.png": "3845b03e888e588c0f8decf9ee0160904d49addb68aca88df60bc44683f76422",
+    "calibration.npz": "d87f144afc7d93ad3bd45718c32d0b1afa1769c11bb98e834da42568dc357b97",
+    "config.json": "73315650c34cc1e58d4c965e137d0e91cf9c72e01989ddc49008bd6f9359405a",
+    "j4rvis-logo.svg": "27ca1f9487b24a0cf743b5fa048ba9a4491d7f07e6828419919c16105bf8f42c",
+    "phase.png": "6e4a736b4bf14a215f829d08afb250901680dbf2578d4f85b98783728cf30798",
+    "primary-candidate.npz": "dfce95234535b7bb9efe383d2084c89a6a49388c457a2a180354a9163b50b8b7",
+    "primary-inputs.npz": "5cbc4c28739d2339a3a6c29a14f17cd95d0114ef6af55273824bf5bd4c945b19",
+    "primary-resonator_matched.npz": "aa13172f058cc171c44fa2f29cb09e0d294f55a5880509eef8f962c00d8cfe2f",
+    "primary-resonator_original.npz": "837f77e5f27fba9d90127290cc16e4d31abdd375e5b7edf1f093330dd66415a2",
+    "primary-stable_gain_matched.npz": "08180e700ad7ea84c1d375a0a591bcaf336ee74035512d2895f762326defed3e",
+    "primary-stable_gain_original.npz": "618830527f5bf223bb923c56b564eff71c576c7a2734f29b10e10e2ad875d490",
+    "protocol.md": "c9ad3365d16d1a89be17220ad3da51dd14de442e6c68fb0d6c01d7e183e5cf93",
+    "report.md": "20d2eaa7f022e7e1b1546918057fad1ae39a82726e66164dbaa51d28a6b65838",
+    "summary.json": "fd5465dc533cf3a438d535143ac077cde077edf53ce25f05b45325dfccce4400",
+    "sweep.npz": "2fb183378feb2c147dd36a0c1799d4ac17fc16ec8e0a6f23e41c5b261163f6da",
+    "sweep.png": "93e9bdfb7390e12cdf9c261e4e4ccc0c641ee58a82198c57d41202af959e272b"
+  }
+}

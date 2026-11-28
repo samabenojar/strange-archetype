@@ -1,0 +1,16 @@
+{
+  "simulation_manifest": "362d012e6f8f3486d05fd780d901a615dca008f236c11dd77e51e5ddaf027fc3",
+  "renderer": "6bbb663790393832b500dc28d2ea0ea37de462cdcb9d256072cb05a845465991",
+  "matplotlib": "3.11.2",
+  "artifacts": {
+    "report.md": "ee22fef2007ad9f3b2f9f72c3b988576d1944a58df4873c65fc7d73943e4452a",
+    "j4rvis-logo.svg": "27ca1f9487b24a0cf743b5fa048ba9a4491d7f07e6828419919c16105bf8f42c",
+    "impulse_paths.png": "54d4ead05a69fd6f13bdf7920ba4089c75f67bf73151ed56a6c383bdf30a7926",
+    "impulse_distance.png": "a31a375ed70731e608756abbcb28a79e877ed9650ee2ebbc02342a4dc9e88bce",
+    "phase_recovery.png": "acdea42eef3e513449f6dbfa8f1db63a74df0b3a31f8384623a8484b79492f8a",
+    "noise_geometry.png": "e153e2e09d359fbd5378d4b6ec114b4022a52c6c7a42eb4a451bd4dc75abface",
+    "noise_occupancy.png": "5c5b37e222b701487f6d5b6b5441f77869ae611768481ad9e0e6510d11cb538c",
+    "independent_histories.png": "7478e0d180065de1842753867da6fdaf9a4811c8bda573d2f6c6737239ac4cb8",
+    "controls.png": "98f9a71d6b8d19b03ebfe2b48686bcb5436d2f58b3a153786dadc706799210e2"
+  }
+}

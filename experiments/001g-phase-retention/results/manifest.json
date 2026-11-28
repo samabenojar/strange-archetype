@@ -1,0 +1,34 @@
+{
+  "seed": 208719443,
+  "python": "3.12.13",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "longdouble_mantissa_bits": 64,
+  "sources": {
+    "phase_retention.py": "1dc8560feac5bb5e136d887b986f7ca5aec377cdef6718284773ee3be834ba67",
+    "discrimination.py": "3473ad4081edc5458ae87544a5cd0ed0f79e6cd726ea57d7e77e25ab331564d9",
+    "discrimination_core.py": "5ed81ded0dbd1ba7541bb621418fb8d1f0c08733c6f9f74624d6873999bbf8fd",
+    "confirmation_core.py": "3a3f3a0f35bdf41dbf1e5a858e13443f6d5cf9f168b4c79abac47adecddeb0d1",
+    "geometry_math.py": "7d8255bf335a2d7a61ce8e4854599d106147f2199d685d7905e376d932d76aa9",
+    "geometry_metrics.py": "95535fa628c52a5fafebe8ff2a3ea2f2f39fdb2859c87ec9b30bd6c1209c090e",
+    "model.py": "0d91dda9d419f8ea4eb71d183798d82f5476213e0f2bafd4f18f3bdb97e0cf6e"
+  },
+  "reference": {
+    "config.json": "e1814635d1c4faf1261e37a47128612e1d7d4489133b080fa73e5f50263d6420",
+    "candidate.npz": "f9d7fb34b2bc2080b6908b731a41f1e8b9f56ca01370ce413892608b40799ed7"
+  },
+  "artifacts": {
+    "block-scores.npz": "70b12cacccdabda5078f2bcda2389ef644a1566ce4ff461ab7bc773a86d1fab5",
+    "calibration.npz": "1b9c4b3f756d363fc509c2e2f935a71d6d6b6ec4995f5fbb644ee99e0672f4a0",
+    "challenge-inputs.npz": "7a34a1becf50f44b4c3fef507a1148a0df55060dafd7bd692232116ec5527d50",
+    "config.json": "233cc4ed472ca420b48b082e6f532763e8d5b4266f4dea2c9776a9579c159fcd",
+    "primary-candidate.npz": "e821fd9a276a3d3247475977554c6ed4c1da92b3c1a645bf69e5f307ecefbbe5",
+    "primary-resonator.npz": "54a6ee62b100084244bd6b4cef690a535a69883293ffc068c54c4a8204b85ffa",
+    "primary-slow_resonator.npz": "43f8ce2eaae02772a46ec2d35d4807777ff251f77dd3ae749648065cfaa07355",
+    "primary-stable_gain.npz": "ab0d50c388e9e5ee9e6bc9776799f717f85caa78c83fba6f4f0d1e0f36bc9a28",
+    "protocol.md": "0ac72701ba4b239b7edcc889fe092315601da7ee3490fa1403d4be65d230cf8d",
+    "report.md": "57545b4c648a3f066e5f21c3564a4f759143a1f5a210cfb6b8a4c136589d88c5",
+    "summary.json": "88840945a450ffa12022695cda553188a86d5a49edfd2ef6c7d8c98a33a19b81"
+  }
+}

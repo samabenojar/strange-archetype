@@ -1,0 +1,59 @@
+{
+  "sha256": {
+    "config.json": "e1814635d1c4faf1261e37a47128612e1d7d4489133b080fa73e5f50263d6420",
+    "protocol.md": "9773c2786b25549b428115fe1882030322d77de319a551fce56878bbd09340ad",
+    "analysis.md": "1cdffb32d119a486bdab2638f0fc87c38bdb8568c675016cf2dc540daa2346ad",
+    "geometry.py": "251206357897d2d7311f13e9d1ff5f2a1ca29c8fa32f55c399c852cba3ce1d60",
+    "geometry_math.py": "7d8255bf335a2d7a61ce8e4854599d106147f2199d685d7905e376d932d76aa9",
+    "geometry_metrics.py": "95535fa628c52a5fafebe8ff2a3ea2f2f39fdb2859c87ec9b30bd6c1209c090e",
+    "geometry_report.py": "2bd926d26b3f5c086934e0647c7f930693035da744ac27d3c133b2c5c1fe0dde",
+    "model.py": "0d91dda9d419f8ea4eb71d183798d82f5476213e0f2bafd4f18f3bdb97e0cf6e",
+    "experiment.py": "0597933b1c05d60feeed22f02c51ee0109aa2a21daa191e18f92217b3fe0c23d",
+    "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+    "presentation.py": "d423f7a7c8ba753a122ab40a6aa6af4ca5eb71583ad29f6458d3cb76fbc57f0a",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82"
+  },
+  "python": "3.12.13 (main, May  6 2026, 18:46:41) [GCC 15.2.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "seed": 5731891,
+  "rng": "PCG64 SeedSequence([seed,cohort,start]); candidate=0, locals=1+config index",
+  "axes": {
+    "paths": [
+      "start",
+      "step",
+      "x/h"
+    ],
+    "extended_candidate": [
+      "start",
+      "step",
+      "x/h"
+    ],
+    "extended_local": [
+      "step",
+      "x/h"
+    ],
+    "perturbations": [
+      "trial",
+      "step",
+      "x/h"
+    ]
+  },
+  "indexing": "state at step 0 is initial; analysed blocks start at burn+1",
+  "files": {
+    "candidate": "candidate.npz",
+    "local": [
+      "local-0.npz",
+      "local-1.npz",
+      "local-2.npz",
+      "local-3.npz",
+      "local-4.npz",
+      "local-5.npz",
+      "local-6.npz",
+      "local-7.npz"
+    ]
+  }
+}

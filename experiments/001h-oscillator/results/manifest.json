@@ -1,0 +1,26 @@
+{
+  "seed": 317460991,
+  "python": "3.12.13",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "numpy": "2.5.5",
+  "longdouble_mantissa_bits": 64,
+  "sources": {
+    "oscillator_comparison.py": "c49df82e3eba481d69b7d1ef776976a75f6f53163bcb1c9bfc1f01bca56a9e53",
+    "discrimination_core.py": "5ed81ded0dbd1ba7541bb621418fb8d1f0c08733c6f9f74624d6873999bbf8fd",
+    "geometry_math.py": "7d8255bf335a2d7a61ce8e4854599d106147f2199d685d7905e376d932d76aa9",
+    "geometry_metrics.py": "95535fa628c52a5fafebe8ff2a3ea2f2f39fdb2859c87ec9b30bd6c1209c090e",
+    "phase_retention.py": "1dc8560feac5bb5e136d887b986f7ca5aec377cdef6718284773ee3be834ba67"
+  },
+  "reference": {
+    "config.json": "e1814635d1c4faf1261e37a47128612e1d7d4489133b080fa73e5f50263d6420",
+    "candidate.npz": "f9d7fb34b2bc2080b6908b731a41f1e8b9f56ca01370ce413892608b40799ed7"
+  },
+  "artifacts": {
+    "calibration.npz": "178a4936513e28ca001de5776f38294a60cc8d027af4dba5b7f5b8d876d66544",
+    "challenge.npz": "9c07c2e91ec93fdd70ad2045e1d661596aed3ca95d5b49805d696bf01b57ac45",
+    "config.json": "b076a0f9de65fc373c93fb250170c578649152918095f608d4080cdfc557c7b6",
+    "protocol.md": "036044f047db33d4a90479b5c850a82872225d3ad9af115c7e9c54cc4053ed95",
+    "report.md": "e7fd9db92df5a8dbdbcb0a2c717485b84d2eabeed2d6b3f483be708297709493",
+    "summary.json": "4567c6c33b9a99190f2dea29b75722c80557da31ed5e44b459adefe3b8ce1d9d"
+  }
+}

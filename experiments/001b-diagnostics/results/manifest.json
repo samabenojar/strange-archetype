@@ -1,0 +1,74 @@
+{
+  "sha256": {
+    "config.json": "f65580ea91055afca28ed5af9b9a299850bece92359816f796a2f193073f9fc8",
+    "protocol.md": "2e95a26f7636d19798500c969f56c2a961dab11a424aa2ab38f23f25679c5ae7",
+    "measurement-audit.md": "4e35275c411f3a9584a1597a002984acdf4ab2a517d42b21863cc65fb869eb14",
+    "diagnostics.py": "28056173b5f636fdc003508ac3450280b3605f9136bf9ad7f70cc826e1283948",
+    "diagnostic_core.py": "f27966accda80d8f462b4998a53f646ce99292f8163550605c1c783b2b38d0e1",
+    "diagnostic_report.py": "8afb9c968b8f6ede0313ff608ef5a1517f214106109ae97753e001cd7f5bcac3",
+    "model.py": "0d91dda9d419f8ea4eb71d183798d82f5476213e0f2bafd4f18f3bdb97e0cf6e",
+    "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+    "experiment.py": "0597933b1c05d60feeed22f02c51ee0109aa2a21daa191e18f92217b3fe0c23d",
+    "presentation.py": "d423f7a7c8ba753a122ab40a6aa6af4ca5eb71583ad29f6458d3cb76fbc57f0a"
+  },
+  "python": "3.12.13 (main, May  6 2026, 18:46:41) [GCC 15.2.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "rng": {
+    "generator": "PCG64",
+    "entropy": [
+      "seed",
+      "group",
+      "pair",
+      "member",
+      "stream"
+    ],
+    "groups": [
+      "iid",
+      "ar1",
+      "sine",
+      "logistic_chaotic",
+      "logistic_cycle",
+      "mechanism"
+    ],
+    "streams": [
+      "initial",
+      "Gaussian",
+      "shuffle",
+      "phase",
+      "IAAFT"
+    ]
+  },
+  "arrays": {
+    "benchmark": {
+      "iid": "benchmark-iid.npz",
+      "ar1": "benchmark-ar1.npz",
+      "sine": "benchmark-sine.npz",
+      "logistic_chaotic": "benchmark-logistic_chaotic.npz",
+      "logistic_cycle": "benchmark-logistic_cycle.npz"
+    },
+    "mechanism": {
+      "baseline": "mechanism-baseline.npz",
+      "g=0.65": "mechanism-g=0.65.npz",
+      "g=1.2": "mechanism-g=1.2.npz",
+      "b=0": "mechanism-b=0.npz",
+      "b=1.2": "mechanism-b=1.2.npz",
+      "alpha=0.05": "mechanism-alpha=0.05.npz",
+      "alpha=0.4": "mechanism-alpha=0.4.npz",
+      "sigma=0.1": "mechanism-sigma=0.1.npz",
+      "sigma=0.9": "mechanism-sigma=0.9.npz"
+    },
+    "axes": [
+      "pair",
+      "member",
+      "time"
+    ],
+    "impulse_axes": [
+      "amplitude",
+      "time"
+    ]
+  }
+}

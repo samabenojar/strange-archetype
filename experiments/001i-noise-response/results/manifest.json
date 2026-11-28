@@ -1,0 +1,34 @@
+{
+  "seed": 493721067,
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "longdouble_mantissa_bits": 64,
+  "solver": "numpy.linalg.lstsq(rcond=None)",
+  "sources": {
+    "noise_response.py": "ab6083bbbd8d14a2e109f7b9147cebd7463e026f0f87686536dec8c2bd7f2ab4",
+    "noise_response_fit.py": "eacdd33b1f934077fe75be247c214ed18598c10d3168a959f7630bbd2236a6e5",
+    "noise_response_report.py": "daa669201dfb492df15c34688710a20cdbc291097a50e93d5cc079b0dab74f6e",
+    "discrimination_core.py": "5ed81ded0dbd1ba7541bb621418fb8d1f0c08733c6f9f74624d6873999bbf8fd",
+    "geometry_math.py": "7d8255bf335a2d7a61ce8e4854599d106147f2199d685d7905e376d932d76aa9",
+    "geometry_metrics.py": "95535fa628c52a5fafebe8ff2a3ea2f2f39fdb2859c87ec9b30bd6c1209c090e",
+    "phase_retention.py": "1dc8560feac5bb5e136d887b986f7ca5aec377cdef6718284773ee3be834ba67",
+    "oscillator_comparison.py": "c49df82e3eba481d69b7d1ef776976a75f6f53163bcb1c9bfc1f01bca56a9e53"
+  },
+  "reference": {
+    "config.json": "e1814635d1c4faf1261e37a47128612e1d7d4489133b080fa73e5f50263d6420",
+    "candidate.npz": "f9d7fb34b2bc2080b6908b731a41f1e8b9f56ca01370ce413892608b40799ed7"
+  },
+  "original_summary": "4567c6c33b9a99190f2dea29b75722c80557da31ed5e44b459adefe3b8ce1d9d",
+  "artifacts": {
+    "block-scores.npz": "186930955b264384b5752e331f185a53093c2389978629a26355de6e773ec5a4",
+    "challenge-inputs.npz": "5436f6eb767bce620f535dc3ebbb4289fc1d2238e84a864717878fa9b0b84dbf",
+    "config.json": "9716736bd71758422ade5d1042bd5b1f9c4c222fa7e077049ea34dc852ea8d98",
+    "j4rvis-logo.svg": "27ca1f9487b24a0cf743b5fa048ba9a4491d7f07e6828419919c16105bf8f42c",
+    "natural-validation.npz": "86c81e894b5eb39cbf396f7cb094250afb7b288417c139afb2bde25c441473fb",
+    "protocol.md": "dbce8e5bbe5308f6e569e85191bedd180dc22ac0fb33afdca75a8899e7b8f18c",
+    "report.md": "f2f20722597e357e388c4baeef3604056c546c7765d40d55e1f79d00c928d58f",
+    "response-probes.npz": "21eead02cf1c95c087a85c8ba657b1e06bdb9ae93e203c9b53b081898f723c4d",
+    "summary.json": "f73cfe2a8b88bc0b4da89840303b5a5d8b64338c6c69d583c3ce631f07046eee"
+  }
+}

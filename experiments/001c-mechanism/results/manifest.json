@@ -1,0 +1,123 @@
+{
+  "sha256": {
+    "config.json": "cebb2bcc269abf7c44f356bd4d54835d33ce5fd681c34c9ab9fcdb2bde3b2ae6",
+    "protocol.md": "5f073bbd7e36e3400fefc84ec383a808fba02f1912bbf1cbd0ab80dc08f02dc0",
+    "stability.md": "fd010bc7a5695367bb1dd256f0d8fa1c5cd8cc9c8d2ac17f5ef394eb18c0306e",
+    "confirmation.py": "60722cee8571dcc9c7a53ce62e6b5c3b3ea482496467ab6799e54ffbdf5331b9",
+    "confirmation_core.py": "3a3f3a0f35bdf41dbf1e5a858e13443f6d5cf9f168b4c79abac47adecddeb0d1",
+    "confirmation_report.py": "13c341f955000b05872ad03a66f38aa3b6f81006554ce289d0a48c7ef4d187c8",
+    "diagnostic_core.py": "f27966accda80d8f462b4998a53f646ce99292f8163550605c1c783b2b38d0e1",
+    "experiment.py": "0597933b1c05d60feeed22f02c51ee0109aa2a21daa191e18f92217b3fe0c23d",
+    "model.py": "0d91dda9d419f8ea4eb71d183798d82f5476213e0f2bafd4f18f3bdb97e0cf6e",
+    "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+    "presentation.py": "d423f7a7c8ba753a122ab40a6aa6af4ca5eb71583ad29f6458d3cb76fbc57f0a"
+  },
+  "python": "3.12.13 (main, May  6 2026, 18:46:41) [GCC 15.2.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "seed": 1204237,
+  "mechanisms": {
+    "candidate": {
+      "g": 1.2,
+      "b": 0.6,
+      "alpha": 0.15
+    },
+    "linear": {
+      "linear": true,
+      "g": 0.9933576273589294,
+      "b": 0.35430677829939955,
+      "alpha": 0.15
+    },
+    "ablated": {
+      "g": 1.2,
+      "b": 0.0,
+      "alpha": 0.15
+    },
+    "baseline": {
+      "g": 0.95,
+      "b": 0.6,
+      "alpha": 0.15
+    }
+  },
+  "noise_levels": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "rng": {
+    "generator": "PCG64",
+    "entropy": [
+      "seed",
+      "cohort",
+      "pair",
+      "member",
+      "stream"
+    ],
+    "cohorts": [
+      "calibration",
+      "forced",
+      "unforced"
+    ],
+    "streams": [
+      "initial",
+      "innovations",
+      "IAAFT"
+    ]
+  },
+  "arrays": {
+    "axes": [
+      "pair",
+      "member",
+      "time"
+    ],
+    "calibration": [
+      {
+        "sigma": 0.1,
+        "file": "calibration-0.npz",
+        "positive_arrays": [
+          0.25,
+          0.55
+        ]
+      },
+      {
+        "sigma": 0.5,
+        "file": "calibration-1.npz",
+        "positive_arrays": [
+          0.25,
+          0.55
+        ]
+      },
+      {
+        "sigma": 0.9,
+        "file": "calibration-2.npz",
+        "positive_arrays": [
+          0.25,
+          0.55
+        ]
+      }
+    ],
+    "forced": [
+      {
+        "sigma": 0.1,
+        "file": "forced-0.npz"
+      },
+      {
+        "sigma": 0.5,
+        "file": "forced-1.npz"
+      },
+      {
+        "sigma": 0.9,
+        "file": "forced-2.npz"
+      }
+    ],
+    "unforced": "unforced.npz",
+    "unforced_input_axes": [
+      "time"
+    ],
+    "iaaft_x": "already retained",
+    "state_indexing": "index zero is initial; inputs at t produce arrivals t+1"
+  }
+}

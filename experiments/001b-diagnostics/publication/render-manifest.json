@@ -1,0 +1,6 @@
+{
+  "source": "../results/summary.json",
+  "summary_sha256": "a0e81a3e61ca32ee94f3ce3230bf9114355a98905103881b70df8f718dc72d1b",
+  "renderer_sha256": "690b7178acb324418dfc5483d40ebfde386ac271b62254c223efe375195a6e75",
+  "simulations_executed": false
+}

@@ -1,0 +1,13 @@
+# Analytical baseline (written before numerical confirmation)
+
+Milestone 1C observed zero-drive oscillations at g=1.2 in 32/32 pairs, a median selected lag of 24 and a nonzero normalized return residual of about 0.036 at that lag. Those finite observations did not classify the motion. Its unsupported noisy prediction test remains unchanged. See [prior findings](../001c-mechanism/findings.md).
+
+Write d=1−alpha, T=g+d, D=gd+alpha b. The origin Jacobian is J=[[g,−b],[alpha,d]], with roots (T±√(T²−4D))/2. A fixed point satisfies h=x and x=tanh((g−b)x). The origin is unique throughout the configured range since g−b<1. The relevant crossing is g*=(1−alpha b)/d=91/85. At this gain D=1, |T|<2, 0<theta=acos(T/2)<π/2 and lambda=exp(i theta). The pair crosses transversely with d|lambda|/dg=d/2=0.425. The angle inequality excludes lambda^k=1 for k=1,2,3,4.
+
+## Normal form convention and coefficient
+
+Choose the eigenvalue with positive imaginary part, and q=(1,alpha/(lambda−d))ᵀ. Write the real state as q z + conjugate(q) conjugate(z), without a factor 1/2. Let p be the first row of [q,conjugate(q)]⁻¹, acting complex-linearly, so p q=1 and p conjugate(q)=0. In the Hermitian convention the corresponding left vector is conjugate(p)ᵀ. Write q_h=a−ic (c>0); p_1=−conjugate(q_h)/(q_h−conjugate(q_h))=1/2−ia/(2c).
+
+Odd symmetry eliminates the entire quadratic Taylor term. The first row of J applied to q equals lambda, so the real input u=lambda z+conjugate(lambda z). The cubic in the first component is −u³/3; its z² conjugate(z) term, after applying p, has coefficient C=−p_1 lambda² conjugate(lambda)=−p_1 lambda. At criticality a cubic near-identity coordinate change removes the other nonresonant cubics without changing C. In the convention z'=lambda z+C z|z|²+…, define the first Lyapunov coefficient as ℓ=Re(conjugate(lambda) C)=−1/2. No factorial remains: three choices of conjugate factor cancel the 1/3 in tanh. The sign and value are tied to the explicit q normalization above.
+
+The map is smooth and locally invertible at the crossing (D=1). By the [local Neimark–Sacker theorem](http://www.scholarpedia.org/article/Neimark-Sacker_bifurcation), transversality, strong nonresonance, and ℓ<0 give a nondegenerate supercritical crossing with a locally attracting invariant curve on the g>g* side sufficiently close to the crossing. The leading radius in this z convention is sqrt(−(d/2)(g−g*)/ℓ)=sqrt(d(g−g*)). The original linear z coordinate differs from the normal form by higher-order terms. This is a local conclusion, not a classification of motion on the curve and not continuation to g=1.2. The numerical checks use independently seeded starts and fixed amplitude bands to test consistency, not to prove the theorem or determine its coefficient.

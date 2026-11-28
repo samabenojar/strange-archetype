@@ -1,0 +1,10 @@
+{
+  "side": 48,
+  "counts": [92, 184],
+  "short_frames": 32,
+  "frames": 128,
+  "development": {"seed": 28110933, "blocks": 16},
+  "holdout": {"seed": 28112957, "blocks": 32},
+  "min_match_accepts": 29,
+  "max_nonmatch_accepts": 3
+}

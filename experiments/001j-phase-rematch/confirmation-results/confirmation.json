@@ -1,0 +1,55 @@
+{
+  "seed": 910627433,
+  "confirmation_executed": false,
+  "models": ["candidate", "original", "revised"],
+  "calibration": {
+    "summary": "calibration-results/summary.json",
+    "summary_sha256": "094375f15d62c0c63708c03cd890c3bffd17578644f8ed3edf3ddae757917a60",
+    "manifest": "calibration-results/manifest.json",
+    "manifest_sha256": "8b684817dc1c038bea8ff05dbc6f797baf57de9d477157cfce14fe23d282e53f",
+    "probe_gate_passed": true,
+    "natural_gate_passed": true,
+    "eligible_for_confirmation": true,
+    "blocked": false
+  },
+  "revised_step_source": {
+    "path": "../../archetypal_dynamics/phase_rematch.py",
+    "sha256": "c033d3c396e4bfe1547e78a3d89d0ecd1777f0314257e02993eca58138e9bbcd"
+  },
+  "base_config": "../001i-noise-response/config.json",
+  "base_config_sha256": "9716736bd71758422ade5d1042bd5b1f9c4c222fa7e077049ea34dc852ea8d98",
+  "candidate": {"g": 1.2, "b": 0.6, "alpha": 0.15, "sigma": 0.05},
+  "reference": {
+    "directory": "../001d-geometry/results",
+    "sha256": {
+      "config.json": "e1814635d1c4faf1261e37a47128612e1d7d4489133b080fa73e5f50263d6420",
+      "candidate.npz": "f9d7fb34b2bc2080b6908b731a41f1e8b9f56ca01370ce413892608b40799ed7"
+    },
+    "path_index": 0,
+    "max_modal_gap_rad": 0.03
+  },
+  "original_circle": {
+    "summary": "../001h-oscillator/results/summary.json",
+    "sha256": "4567c6c33b9a99190f2dea29b75722c80557da31ed5e44b459adefe3b8ce1d9d"
+  },
+  "challenge": {
+    "blocks": 128,
+    "phases": 16,
+    "steps": 1024,
+    "kick_rad": 0.2,
+    "benchmark_inclusive": [65, 128],
+    "primary_inclusive": [769, 1024],
+    "descriptive_inclusive": [[1, 64], [129, 256], [257, 512], [513, 768]],
+    "minimum_phase_radius_relative": 0.1,
+    "minimum_eligible_fraction_each_block": 0.9,
+    "maximum_amplitude_error_upper_bound": 0.1
+  },
+  "inference": {
+    "family_alpha": 0.05,
+    "interval_count": 12,
+    "bootstrap_resamples": 50000,
+    "difference_margin": 0.2,
+    "equivalence_margin": 0.1
+  },
+  "precision": {"kick_tolerance": 1e-12, "state_absolute_tolerance": 1e-9}
+}

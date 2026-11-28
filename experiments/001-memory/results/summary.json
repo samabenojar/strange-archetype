@@ -1,0 +1,570 @@
+{
+  "decision": "not supported",
+  "contrasts": {
+    "linear": {
+      "median_difference": -0.01187406734269194,
+      "k": 0,
+      "tail": 1.0,
+      "success_proportion": 0.0,
+      "wilson_95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "pairs": 32,
+      "missing": []
+    },
+    "ablated": {
+      "median_difference": -0.0008975120395334547,
+      "k": 0,
+      "tail": 1.0,
+      "success_proportion": 0.0,
+      "wilson_95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "pairs": 32,
+      "missing": []
+    },
+    "shuffle": {
+      "median_difference": 0.002376941792405938,
+      "k": 0,
+      "tail": 1.0,
+      "success_proportion": 0.0,
+      "wilson_95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "pairs": 32,
+      "missing": []
+    },
+    "iaaft": {
+      "median_difference": -0.0004919375849142728,
+      "k": 0,
+      "tail": 1.0,
+      "success_proportion": 0.0,
+      "wilson_95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "pairs": 32,
+      "missing": []
+    }
+  },
+  "quality": {
+    "gate_passed": true,
+    "invalid_baseline": [],
+    "surrogate_errors": [
+      {
+        "pair": 0,
+        "member": 0,
+        "error": 0.015605962240786142,
+        "iterations": 20,
+        "reason": null
+      },
+      {
+        "pair": 0,
+        "member": 1,
+        "error": 0.015532618585087334,
+        "iterations": 27,
+        "reason": null
+      },
+      {
+        "pair": 1,
+        "member": 0,
+        "error": 0.016149927478755908,
+        "iterations": 23,
+        "reason": null
+      },
+      {
+        "pair": 1,
+        "member": 1,
+        "error": 0.01611069681204309,
+        "iterations": 18,
+        "reason": null
+      },
+      {
+        "pair": 2,
+        "member": 0,
+        "error": 0.01627350383004711,
+        "iterations": 36,
+        "reason": null
+      },
+      {
+        "pair": 2,
+        "member": 1,
+        "error": 0.012539818100467882,
+        "iterations": 32,
+        "reason": null
+      },
+      {
+        "pair": 3,
+        "member": 0,
+        "error": 0.012654656369758035,
+        "iterations": 19,
+        "reason": null
+      },
+      {
+        "pair": 3,
+        "member": 1,
+        "error": 0.01874193350749507,
+        "iterations": 25,
+        "reason": null
+      },
+      {
+        "pair": 4,
+        "member": 0,
+        "error": 0.015297371897897004,
+        "iterations": 14,
+        "reason": null
+      },
+      {
+        "pair": 4,
+        "member": 1,
+        "error": 0.015577255617054262,
+        "iterations": 18,
+        "reason": null
+      },
+      {
+        "pair": 5,
+        "member": 0,
+        "error": 0.017262131934314105,
+        "iterations": 18,
+        "reason": null
+      },
+      {
+        "pair": 5,
+        "member": 1,
+        "error": 0.013019525943090901,
+        "iterations": 21,
+        "reason": null
+      },
+      {
+        "pair": 6,
+        "member": 0,
+        "error": 0.012661340014877339,
+        "iterations": 20,
+        "reason": null
+      },
+      {
+        "pair": 6,
+        "member": 1,
+        "error": 0.02020725096110333,
+        "iterations": 32,
+        "reason": null
+      },
+      {
+        "pair": 7,
+        "member": 0,
+        "error": 0.015069770775227398,
+        "iterations": 23,
+        "reason": null
+      },
+      {
+        "pair": 7,
+        "member": 1,
+        "error": 0.016619883901680114,
+        "iterations": 22,
+        "reason": null
+      },
+      {
+        "pair": 8,
+        "member": 0,
+        "error": 0.014501404014101134,
+        "iterations": 19,
+        "reason": null
+      },
+      {
+        "pair": 8,
+        "member": 1,
+        "error": 0.01711374141843317,
+        "iterations": 36,
+        "reason": null
+      },
+      {
+        "pair": 9,
+        "member": 0,
+        "error": 0.014238027176265117,
+        "iterations": 24,
+        "reason": null
+      },
+      {
+        "pair": 9,
+        "member": 1,
+        "error": 0.016763478973024982,
+        "iterations": 21,
+        "reason": null
+      },
+      {
+        "pair": 10,
+        "member": 0,
+        "error": 0.013949489853188063,
+        "iterations": 28,
+        "reason": null
+      },
+      {
+        "pair": 10,
+        "member": 1,
+        "error": 0.015824489362046893,
+        "iterations": 24,
+        "reason": null
+      },
+      {
+        "pair": 11,
+        "member": 0,
+        "error": 0.015102895255124898,
+        "iterations": 27,
+        "reason": null
+      },
+      {
+        "pair": 11,
+        "member": 1,
+        "error": 0.013466158177593076,
+        "iterations": 23,
+        "reason": null
+      },
+      {
+        "pair": 12,
+        "member": 0,
+        "error": 0.015865184046007393,
+        "iterations": 25,
+        "reason": null
+      },
+      {
+        "pair": 12,
+        "member": 1,
+        "error": 0.01550728221217244,
+        "iterations": 23,
+        "reason": null
+      },
+      {
+        "pair": 13,
+        "member": 0,
+        "error": 0.015438409559989305,
+        "iterations": 23,
+        "reason": null
+      },
+      {
+        "pair": 13,
+        "member": 1,
+        "error": 0.012548840171647443,
+        "iterations": 17,
+        "reason": null
+      },
+      {
+        "pair": 14,
+        "member": 0,
+        "error": 0.01577507545897106,
+        "iterations": 24,
+        "reason": null
+      },
+      {
+        "pair": 14,
+        "member": 1,
+        "error": 0.019134798986355374,
+        "iterations": 28,
+        "reason": null
+      },
+      {
+        "pair": 15,
+        "member": 0,
+        "error": 0.014801924662217358,
+        "iterations": 22,
+        "reason": null
+      },
+      {
+        "pair": 15,
+        "member": 1,
+        "error": 0.013050942874478562,
+        "iterations": 22,
+        "reason": null
+      },
+      {
+        "pair": 16,
+        "member": 0,
+        "error": 0.015308829010734595,
+        "iterations": 16,
+        "reason": null
+      },
+      {
+        "pair": 16,
+        "member": 1,
+        "error": 0.01312235084052276,
+        "iterations": 21,
+        "reason": null
+      },
+      {
+        "pair": 17,
+        "member": 0,
+        "error": 0.018361402915517702,
+        "iterations": 22,
+        "reason": null
+      },
+      {
+        "pair": 17,
+        "member": 1,
+        "error": 0.013658928306445942,
+        "iterations": 19,
+        "reason": null
+      },
+      {
+        "pair": 18,
+        "member": 0,
+        "error": 0.016626671868939763,
+        "iterations": 31,
+        "reason": null
+      },
+      {
+        "pair": 18,
+        "member": 1,
+        "error": 0.013342380868437148,
+        "iterations": 18,
+        "reason": null
+      },
+      {
+        "pair": 19,
+        "member": 0,
+        "error": 0.0129801327092277,
+        "iterations": 24,
+        "reason": null
+      },
+      {
+        "pair": 19,
+        "member": 1,
+        "error": 0.013520600235636504,
+        "iterations": 22,
+        "reason": null
+      },
+      {
+        "pair": 20,
+        "member": 0,
+        "error": 0.01704720110429326,
+        "iterations": 22,
+        "reason": null
+      },
+      {
+        "pair": 20,
+        "member": 1,
+        "error": 0.016900854977659023,
+        "iterations": 25,
+        "reason": null
+      },
+      {
+        "pair": 21,
+        "member": 0,
+        "error": 0.017682130002167618,
+        "iterations": 19,
+        "reason": null
+      },
+      {
+        "pair": 21,
+        "member": 1,
+        "error": 0.018020400661156764,
+        "iterations": 32,
+        "reason": null
+      },
+      {
+        "pair": 22,
+        "member": 0,
+        "error": 0.014692306387915023,
+        "iterations": 38,
+        "reason": null
+      },
+      {
+        "pair": 22,
+        "member": 1,
+        "error": 0.013197705793297572,
+        "iterations": 21,
+        "reason": null
+      },
+      {
+        "pair": 23,
+        "member": 0,
+        "error": 0.020212255684375364,
+        "iterations": 28,
+        "reason": null
+      },
+      {
+        "pair": 23,
+        "member": 1,
+        "error": 0.01603771866173125,
+        "iterations": 44,
+        "reason": null
+      },
+      {
+        "pair": 24,
+        "member": 0,
+        "error": 0.021900923702773543,
+        "iterations": 25,
+        "reason": null
+      },
+      {
+        "pair": 24,
+        "member": 1,
+        "error": 0.013742125393930094,
+        "iterations": 15,
+        "reason": null
+      },
+      {
+        "pair": 25,
+        "member": 0,
+        "error": 0.013222670703702276,
+        "iterations": 22,
+        "reason": null
+      },
+      {
+        "pair": 25,
+        "member": 1,
+        "error": 0.01672390713508307,
+        "iterations": 27,
+        "reason": null
+      },
+      {
+        "pair": 26,
+        "member": 0,
+        "error": 0.015516747637466723,
+        "iterations": 17,
+        "reason": null
+      },
+      {
+        "pair": 26,
+        "member": 1,
+        "error": 0.01563192667021738,
+        "iterations": 23,
+        "reason": null
+      },
+      {
+        "pair": 27,
+        "member": 0,
+        "error": 0.013315444241257822,
+        "iterations": 25,
+        "reason": null
+      },
+      {
+        "pair": 27,
+        "member": 1,
+        "error": 0.020040965975842182,
+        "iterations": 16,
+        "reason": null
+      },
+      {
+        "pair": 28,
+        "member": 0,
+        "error": 0.017798035233433016,
+        "iterations": 33,
+        "reason": null
+      },
+      {
+        "pair": 28,
+        "member": 1,
+        "error": 0.015512789629746823,
+        "iterations": 23,
+        "reason": null
+      },
+      {
+        "pair": 29,
+        "member": 0,
+        "error": 0.014621061298106548,
+        "iterations": 20,
+        "reason": null
+      },
+      {
+        "pair": 29,
+        "member": 1,
+        "error": 0.014331616033455188,
+        "iterations": 27,
+        "reason": null
+      },
+      {
+        "pair": 30,
+        "member": 0,
+        "error": 0.014862889102406287,
+        "iterations": 20,
+        "reason": null
+      },
+      {
+        "pair": 30,
+        "member": 1,
+        "error": 0.021483519706757697,
+        "iterations": 23,
+        "reason": null
+      },
+      {
+        "pair": 31,
+        "member": 0,
+        "error": 0.017309946780506628,
+        "iterations": 19,
+        "reason": null
+      },
+      {
+        "pair": 31,
+        "member": 1,
+        "error": 0.014475996340568387,
+        "iterations": 25,
+        "reason": null
+      }
+    ],
+    "finite": 64,
+    "total": 64,
+    "median": 0.015514768633606773,
+    "maximum": 0.021900923702773543,
+    "above_threshold": 0,
+    "missing": 0
+  },
+  "full_pairs_without_nonidentical_match": [],
+  "sensitivity": [
+    {
+      "g": 0.75,
+      "sigma": 0.15,
+      "median_difference": -0.0007377853971315997,
+      "missing": []
+    },
+    {
+      "g": 0.75,
+      "sigma": 0.5,
+      "median_difference": -0.002296143988029051,
+      "missing": []
+    },
+    {
+      "g": 0.75,
+      "sigma": 0.9,
+      "median_difference": -0.0032828434988260375,
+      "missing": []
+    },
+    {
+      "g": 0.95,
+      "sigma": 0.15,
+      "median_difference": -0.00596892362915244,
+      "missing": []
+    },
+    {
+      "g": 0.95,
+      "sigma": 0.5,
+      "median_difference": -0.01187406734269194,
+      "missing": []
+    },
+    {
+      "g": 0.95,
+      "sigma": 0.9,
+      "median_difference": -0.013022860555103048,
+      "missing": []
+    },
+    {
+      "g": 1.05,
+      "sigma": 0.15,
+      "median_difference": -0.03592071011545009,
+      "missing": []
+    },
+    {
+      "g": 1.05,
+      "sigma": 0.5,
+      "median_difference": -0.04580085460761579,
+      "missing": []
+    },
+    {
+      "g": 1.05,
+      "sigma": 0.9,
+      "median_difference": -0.04606590693440332,
+      "missing": []
+    }
+  ]
+}

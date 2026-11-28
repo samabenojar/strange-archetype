@@ -1,0 +1,19 @@
+{
+  "experiment_id": "001-memory",
+  "seed": 314159,
+  "pairs": 32,
+  "burn": 128,
+  "samples": 256,
+  "g": 0.95,
+  "b": 0.6,
+  "alpha": 0.15,
+  "sigma": 0.5,
+  "g_grid": [0.75, 0.95, 1.05],
+  "sigma_grid": [0.15, 0.5, 0.9],
+  "epsilon": 0.05,
+  "length": 4,
+  "effect_margin": 0.02,
+  "test_level": 0.05,
+  "iaaft_max_iter": 200,
+  "iaaft_max_error": 0.05
+}

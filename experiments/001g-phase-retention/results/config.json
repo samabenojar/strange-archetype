@@ -1,0 +1,28 @@
+{
+  "seed": 208719443,
+  "model": {"candidate_g": 1.2, "baseline_g": 0.95, "b": 0.6, "alpha": 0.15},
+  "reference": {
+    "directory_from_experiment": "../001d-geometry/results",
+    "sha256": {
+      "config.json": "e1814635d1c4faf1261e37a47128612e1d7d4489133b080fa73e5f50263d6420",
+      "candidate.npz": "f9d7fb34b2bc2080b6908b731a41f1e8b9f56ca01370ce413892608b40799ed7"
+    },
+    "path_index": 0, "phase_count": 16, "max_modal_gap_rad": 0.03
+  },
+  "calibration": {
+    "replicates": 64, "burn": 4096, "samples": 4096, "initial_box": 0.9,
+    "stable_gain_sigma_grid": [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+    "rms_error_max": 0.05, "radius_band": [0.75, 1.25], "band_fraction_min": 0.1
+  },
+  "perturbation": {
+    "candidate_sigma": 0.05, "replicates": 128, "steps": 192, "angle_rad": 0.2,
+    "primary_window": [65, 128], "secondary_windows": [[1, 16], [17, 64], [129, 192]],
+    "phase_radius_floor": 0.1, "min_block_eligible_fraction": 0.9, "amplitude_error_max": 0.1
+  },
+  "slow_half_life": 64,
+  "inference": {
+    "family_alpha": 0.05, "bootstrap_resamples": 50000,
+    "retention_min": 0.25, "advantage_margin": 0.2, "equivalence_margin": 0.1
+  },
+  "precision": {"pole_tol": 1e-12, "kick_tol": 1e-12, "state_tol": 1e-10}
+}

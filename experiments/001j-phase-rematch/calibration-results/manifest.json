@@ -1,0 +1,36 @@
+{
+  "seed": 641938703,
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "solver": "numpy.linalg.lstsq(rcond=None)",
+  "sources": {
+    "phase_rematch.py": "c033d3c396e4bfe1547e78a3d89d0ecd1777f0314257e02993eca58138e9bbcd",
+    "noise_response_fit.py": "eacdd33b1f934077fe75be247c214ed18598c10d3168a959f7630bbd2236a6e5",
+    "discrimination_core.py": "5ed81ded0dbd1ba7541bb621418fb8d1f0c08733c6f9f74624d6873999bbf8fd",
+    "geometry_math.py": "7d8255bf335a2d7a61ce8e4854599d106147f2199d685d7905e376d932d76aa9",
+    "oscillator_comparison.py": "c49df82e3eba481d69b7d1ef776976a75f6f53163bcb1c9bfc1f01bca56a9e53",
+    "geometry_metrics.py": "95535fa628c52a5fafebe8ff2a3ea2f2f39fdb2859c87ec9b30bd6c1209c090e",
+    "model.py": "0d91dda9d419f8ea4eb71d183798d82f5476213e0f2bafd4f18f3bdb97e0cf6e",
+    "phase_retention.py": "1dc8560feac5bb5e136d887b986f7ca5aec377cdef6718284773ee3be834ba67",
+    "presentation.py": "d423f7a7c8ba753a122ab40a6aa6af4ca5eb71583ad29f6458d3cb76fbc57f0a",
+    "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923"
+  },
+  "dependencies": {
+    "base_config": "9716736bd71758422ade5d1042bd5b1f9c4c222fa7e077049ea34dc852ea8d98",
+    "original_summary": "4567c6c33b9a99190f2dea29b75722c80557da31ed5e44b459adefe3b8ce1d9d",
+    "reference": {
+      "config.json": "e1814635d1c4faf1261e37a47128612e1d7d4489133b080fa73e5f50263d6420",
+      "candidate.npz": "f9d7fb34b2bc2080b6908b731a41f1e8b9f56ca01370ce413892608b40799ed7"
+    }
+  },
+  "artifacts": {
+    "calibration-protocol.md": "066a046e2a4d70903a579dda6312e9f36a84a27de98da7d2220cdd8290487ab8",
+    "config.json": "e2bf8f698987c60d76676faa6bc4de1af0b64e15c2fc732fc067acd09eb89fc7",
+    "j4rvis-logo.svg": "27ca1f9487b24a0cf743b5fa048ba9a4491d7f07e6828419919c16105bf8f42c",
+    "natural-validation.npz": "01db5c88520e172b802c8deb0ef25db68ad6a6fd8e5e77fe4f5f285c88245cd7",
+    "report.md": "0ff061c0b84eb52d0d837d6fe45fc65c438829b89228a58b06d24a0e54e7c89d",
+    "response-probes.npz": "1e626938943d8c77006bd06f7720617e4467f1090e8ad6b7e3b8c40b2f04f635",
+    "summary.json": "094375f15d62c0c63708c03cd890c3bffd17578644f8ed3edf3ddae757917a60"
+  }
+}

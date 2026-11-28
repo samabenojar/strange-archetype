@@ -1,0 +1,104 @@
+{
+  "experiment_id": "001-memory",
+  "sha256": {
+    "model.py": "0d91dda9d419f8ea4eb71d183798d82f5476213e0f2bafd4f18f3bdb97e0cf6e",
+    "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+    "experiment.py": "0597933b1c05d60feeed22f02c51ee0109aa2a21daa191e18f92217b3fe0c23d",
+    "presentation.py": "d423f7a7c8ba753a122ab40a6aa6af4ca5eb71583ad29f6458d3cb76fbc57f0a",
+    "__main__.py": "340756981d26231d84011de1f865aee8696933a89a634513aea548c1698468e9",
+    "config.json": "e38cd8209066ecd473555e4bf80923a60340d5c17601b0467ff4272e9f82f66b",
+    "protocol.md": "3c0933386529bf20dce0bf56c31f32510d2fa6460c603741a454913f945737b1"
+  },
+  "python": "3.12.13 (main, May  6 2026, 18:46:41) [GCC 15.2.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "rng": {
+    "generator": "PCG64",
+    "seed_sequence": [
+      "seed",
+      "pair",
+      "member",
+      "stream"
+    ],
+    "streams": {
+      "0": "initial states",
+      "1": "innovations",
+      "2": "shuffle",
+      "3": "IAAFT permutation"
+    },
+    "index_base": 0
+  },
+  "axes": [
+    "pair",
+    "member",
+    "time"
+  ],
+  "cells": [
+    {
+      "cell": "g0-sigma0",
+      "g": 0.75,
+      "sigma": 0.15,
+      "baseline": false,
+      "file": "g0-sigma0.npz"
+    },
+    {
+      "cell": "g0-sigma1",
+      "g": 0.75,
+      "sigma": 0.5,
+      "baseline": false,
+      "file": "g0-sigma1.npz"
+    },
+    {
+      "cell": "g0-sigma2",
+      "g": 0.75,
+      "sigma": 0.9,
+      "baseline": false,
+      "file": "g0-sigma2.npz"
+    },
+    {
+      "cell": "g1-sigma0",
+      "g": 0.95,
+      "sigma": 0.15,
+      "baseline": false,
+      "file": "g1-sigma0.npz"
+    },
+    {
+      "cell": "g1-sigma1",
+      "g": 0.95,
+      "sigma": 0.5,
+      "baseline": true,
+      "file": "g1-sigma1.npz"
+    },
+    {
+      "cell": "g1-sigma2",
+      "g": 0.95,
+      "sigma": 0.9,
+      "baseline": false,
+      "file": "g1-sigma2.npz"
+    },
+    {
+      "cell": "g2-sigma0",
+      "g": 1.05,
+      "sigma": 0.15,
+      "baseline": false,
+      "file": "g2-sigma0.npz"
+    },
+    {
+      "cell": "g2-sigma1",
+      "g": 1.05,
+      "sigma": 0.5,
+      "baseline": false,
+      "file": "g2-sigma1.npz"
+    },
+    {
+      "cell": "g2-sigma2",
+      "g": 1.05,
+      "sigma": 0.9,
+      "baseline": false,
+      "file": "g2-sigma2.npz"
+    }
+  ]
+}
