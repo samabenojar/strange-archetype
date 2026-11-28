@@ -1,0 +1,16 @@
+{
+  "side": 48,
+  "count": 92,
+  "diagnostics": {"seed": 7351101, "records": 64, "reference_records": 4096, "horizon": 512, "cadences": [1, 4, 8, 16], "sample_counts": [16, 32]},
+  "development": {"seed": 7351201, "blocks": 16},
+  "holdout": {"seed": 7351301, "blocks": 32},
+  "recurrence": {"seed": 7351401, "blocks": 32},
+  "detector": {"cadence": 8, "frames": 64, "records": 16},
+  "motion_step": 0.5,
+  "turnover_attempt": 0.2,
+  "min_match_accepts": 29,
+  "max_nonmatch_accepts": 3,
+  "nontriviality_floor": 0.003,
+  "regime_separation_floor": 0.004,
+  "original_threshold": 0.0031464126262909595
+}
