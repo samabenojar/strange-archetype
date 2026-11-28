@@ -1,0 +1,35 @@
+{
+  "axial": {
+    "marginal_only_power_shift": -0.0050544445618097775,
+    "marginal_only_active_shift": -0.0014292790173638815,
+    "marginal_only_mean_profile_shift": [
+      -0.0050544445618097775,
+      -0.0014292790173638815,
+      -1.261202168410023e-49,
+      1.95731910204455e-33
+    ],
+    "fractional_origins": 16
+  },
+  "diagonal": {
+    "marginal_only_power_shift": -0.005054444561809599,
+    "marginal_only_active_shift": -0.00142927901736386,
+    "marginal_only_mean_profile_shift": [
+      -0.005054444561809599,
+      -1.926109431848361e-47,
+      -0.00142927901736386,
+      5.894911010418059e-33
+    ],
+    "fractional_origins": 16
+  },
+  "two_dimensional": {
+    "marginal_only_power_shift": -0.006268227796550878,
+    "marginal_only_active_shift": -0.0009503035500249336,
+    "marginal_only_mean_profile_shift": [
+      -0.006268227796550878,
+      -0.00017281749057048497,
+      -2.3300612190443375e-06,
+      -0.0009503035500249336
+    ],
+    "fractional_origins": 16
+  }
+}
