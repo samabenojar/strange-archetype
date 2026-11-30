@@ -1,0 +1,45 @@
+{
+  "inputs": {
+    "pilot": "../config.json",
+    "labelled": "../support-calibration/config.json",
+    "development": "../support-calibration/development.json",
+    "holdout": "../support-calibration/holdout.json",
+    "recurrence": "../support-calibration/recurrence.json"
+  },
+  "input_sha256": {
+    "pilot": "67dfc8cdc743ac782450e7a83dda0ecf60d61e6415c3c54167535ba599a52800",
+    "labelled": "394270eb212857a175e3415bda4c56175c9ded5d3c499bdca31be7b6a9eb3630",
+    "development": "4823b0f51d448fae070184d8f64b4ed8ed5bdda38d5f78368128d58b160703fa",
+    "holdout": "1ff575a8c1dc8e1da66c05fdb7e990895e0192248936c6878a9c51edd2f46f33",
+    "recurrence": "59c0385de173340df705b3d2a7fda195432e0c6997030b2a939efebb432ecb4a"
+  },
+  "schedule": {
+    "epochs": 4,
+    "wash_in": 256,
+    "frames": 64,
+    "cadence": 8
+  },
+  "count": 92,
+  "reference": {
+    "seed": 83011501,
+    "trajectories_per_stratum": 64,
+    "batch_size": 16,
+    "quantile": 0.9
+  },
+  "mechanisms": {
+    "seed": 83011601,
+    "trajectories_per_mechanism": 32,
+    "minimum_covered": 24
+  },
+  "dependence": {
+    "lags": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "batches": 8
+  }
+}
