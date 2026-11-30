@@ -1,0 +1,13 @@
+{
+  "diagnostic_seed": 27621,
+  "diagnostic_probe_seed": 27622,
+  "development_seed": 27623,
+  "development_probe_seed": 27624,
+  "confirmation_seed": 27625,
+  "confirmation_probe_seed": 27626,
+  "development_populations": 256,
+  "confirmation_populations": 1024,
+  "blocks_per_layout": 64,
+  "rounds_per_block": 16,
+  "minimum_effect": 0.05
+}

@@ -1,0 +1,26 @@
+{
+  "numpy": "2.5.5",
+  "hashes": {
+    "experiments/002g-social-feedback/config.json": "d26ef6ddd0fd57d8603b2ac3320e507f3619fd76d1188a330c6d9d1f87d6f31b",
+    "experiments/002g-social-feedback/protocol.md": "267249654b50561fe323a821cbc2a23635e681c46e5a127ba9fb3c79f9112d52",
+    "archetypal_dynamics/social_feedback.py": "99be66209f6e36ebd78dc5e66adde11e5419fa0586d022d3b16345eb34296d38",
+    "archetypal_dynamics/social_reciprocity.py": "65c1d0c17dc03a10df935d81e5562900213030fe058b451959cc81dca22c0ed4",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82",
+    "archetypal_dynamics/analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+    "archetypal_dynamics/social_roles.py": "7e0f4092bee049271c51012b50b7bfb3324c8ba6d97bbb38e59648d4cb6ddc35",
+    "archetypal_dynamics/social_observation_validation.py": "3c95a9ff9d0ce7f79e72ab1e3039a5c13f0e1334bcd146ae670137e768cd4b16"
+  },
+  "config": {
+    "diagnostic_seed": 27621,
+    "diagnostic_probe_seed": 27622,
+    "development_seed": 27623,
+    "development_probe_seed": 27624,
+    "confirmation_seed": 27625,
+    "confirmation_probe_seed": 27626,
+    "development_populations": 256,
+    "confirmation_populations": 1024,
+    "blocks_per_layout": 64,
+    "rounds_per_block": 16,
+    "minimum_effect": 0.05
+  }
+}

@@ -23,6 +23,8 @@ PROBES = 104
 CUTOFF = .125
 BASE_LOG_ODDS = np.log(.2 / .8)
 ARMS = ("direct", "shuffled")
+LEARNING_RATE = .1
+ARRIVAL_PAYOFF = 5
 ALL_PERMUTATIONS = tuple(permutations(range(4)))
 CROSS_SHUFFLES = np.array([p for p in ALL_PERMUTATIONS if all(p[i] != i for i in range(4))])
 WITHIN_SHUFFLES = np.array([p for p in ALL_PERMUTATIONS if all(p[i] // 2 != i // 2 for i in range(4))])
@@ -99,14 +101,14 @@ def opening_probability(values):
     return 1 / (1 + np.exp(-(BASE_LOG_ODDS + values[..., 1] - values[..., 0])))
 
 
-def credit_decision(table, state, opened, arrived):
+def credit_decision(table, state, opened, arrived, closed_arrival=0):
     rows = np.arange(len(table))[:, None]
     key = (rows, np.arange(ACTORS), *state, opened)
     values = table[key]
-    table[key] = values + .1 * (5 * arrived - opened - values)
+    table[key] = values + LEARNING_RATE * (ARRIVAL_PAYOFF * (arrived.astype(int) - closed_arrival) - opened - values)
 
 
-def learn(first_routes, seed, blocks, rounds):
+def learn(first_routes, seed, blocks, rounds, *, center_reward=False, audit=None):
     """Return policy tables indexed by arm, population, window, actor, state, action."""
     rng = np.random.default_rng(seed)
     size = len(first_routes)
@@ -116,7 +118,7 @@ def learn(first_routes, seed, blocks, rounds):
     snapshots = []
     for window in range(2):
         familiar = first_routes ^ window
-        for _ in range(blocks):
+        for block in range(blocks):
             route = rng.integers(2, size=(size, 1))
             experienced = (familiar == route).astype(int)
             partner, slots, cross = exchange_pairs(rng, experienced)
@@ -132,17 +134,20 @@ def learn(first_routes, seed, blocks, rounds):
                 detour = np.where(experienced, experienced_detour, novice_detour)
                 uniforms = rng.random((size, ACTORS))
                 shuffled = shuffle_returns(rng, partner, slots, cross)
+                opens_arrival = replay(distance, traffic, detour, 0, True)[0]
+                closed_arrival = replay(distance, traffic, detour, 0, False)[0]
                 for arm, return_source in enumerate((partner, shuffled)):
                     state = (experienced, peer_experience, traffic, previous_opening[arm].copy())
                     values = tables[arm][rows, actors, *state]
                     opened = (uniforms < opening_probability(values)).astype(int)
                     incoming = opened[rows, return_source]
-                    arrived = np.where(
-                        incoming, replay(distance, traffic, detour, 0, True)[0],
-                        replay(distance, traffic, detour, 0, False)[0],
-                    )
+                    arrived = np.where(incoming, opens_arrival, closed_arrival)
+                    if audit is not None:
+                        audit(window, block, round_index, arm, tables[arm], state, values, opened,
+                              return_source, opens_arrival, closed_arrival, arrived)
                     if round_index:
-                        credit_decision(tables[arm], previous_states[arm], previous_actions[arm], arrived)
+                        credit_decision(tables[arm], previous_states[arm], previous_actions[arm],
+                                        arrived, closed_arrival if center_reward else 0)
                     previous_states[arm] = state
                     previous_actions[arm] = opened
                     previous_opening[arm] = incoming
