@@ -1,0 +1,1460 @@
+{
+  "endpoint_passed": false,
+  "combined_passed": false,
+  "summary": {
+    "renewal/axial": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 31,
+          "accepted": 31,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 31,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 1,
+          "power_gates": 1,
+          "end_shape": 31,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 28,
+          "accepted": 28,
+          "passed": false,
+          "endpoint_passed": false
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 3,
+          "power_gates": 3,
+          "end_shape": 32,
+          "accepted": 3,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "renewal/diagonal": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 32,
+          "accepted": 32,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 30,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 30,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 29,
+          "power_gates": 29,
+          "end_shape": 30,
+          "accepted": 27,
+          "passed": false,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 30,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 3,
+          "power_gates": 3,
+          "end_shape": 30,
+          "accepted": 3,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 29,
+          "power_gates": 29,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 29,
+          "power_gates": 29,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 29,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 29,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "renewal/two_dimensional": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 32,
+          "accepted": 32,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 32,
+          "accepted": 30,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 30,
+          "power_gates": 0,
+          "end_shape": 1,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 30,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "partial/axial": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 32,
+          "accepted": 32,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 1,
+          "power_gates": 1,
+          "end_shape": 32,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 29,
+          "accepted": 27,
+          "passed": false,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 1,
+          "power_gates": 1,
+          "end_shape": 32,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 30,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 30,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "partial/diagonal": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 31,
+          "accepted": 31,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 31,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 1,
+          "power_gates": 1,
+          "end_shape": 31,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 32,
+          "accepted": 31,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 30,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 2,
+          "power_gates": 2,
+          "end_shape": 30,
+          "accepted": 2,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 31,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 31,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "partial/two_dimensional": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 32,
+          "accepted": 32,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 32,
+          "accepted": 31,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 1,
+          "accepted": 1,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true,
+          "endpoint_passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 31,
+          "power_gates": 0,
+          "end_shape": 2,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 31,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    }
+  },
+  "baseline": {
+    "renewal/axial": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 32,
+          "accepted": 32,
+          "passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 29,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 1,
+          "power_gates": 1,
+          "end_shape": 29,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 30,
+          "accepted": 30,
+          "passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 31,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 3,
+          "power_gates": 3,
+          "end_shape": 31,
+          "accepted": 3,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 1,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "renewal/diagonal": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 29,
+          "accepted": 29,
+          "passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 27,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 27,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 29,
+          "power_gates": 29,
+          "end_shape": 29,
+          "accepted": 26,
+          "passed": false
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 30,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 3,
+          "power_gates": 3,
+          "end_shape": 30,
+          "accepted": 2,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 29,
+          "power_gates": 29,
+          "end_shape": 2,
+          "accepted": 2,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 29,
+          "power_gates": 29,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 29,
+          "power_gates": 0,
+          "end_shape": 1,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 29,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "renewal/two_dimensional": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 30,
+          "accepted": 30,
+          "passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 28,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 28,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 1,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 29,
+          "accepted": 28,
+          "passed": false
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 31,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 31,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 11,
+          "accepted": 11,
+          "passed": false
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 30,
+          "power_gates": 0,
+          "end_shape": 8,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 30,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "partial/axial": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 29,
+          "accepted": 29,
+          "passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 30,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 1,
+          "power_gates": 1,
+          "end_shape": 30,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 30,
+          "accepted": 28,
+          "passed": false
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 29,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 1,
+          "power_gates": 1,
+          "end_shape": 29,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 1,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 30,
+          "power_gates": 30,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 30,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 30,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "partial/diagonal": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 28,
+          "accepted": 28,
+          "passed": false
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 28,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 1,
+          "power_gates": 1,
+          "end_shape": 28,
+          "accepted": 1,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 32,
+          "accepted": 31,
+          "passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 29,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 2,
+          "power_gates": 2,
+          "end_shape": 29,
+          "accepted": 2,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 31,
+          "power_gates": 0,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 31,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    },
+    "partial/two_dimensional": {
+      "lattice": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 31,
+          "accepted": 31,
+          "passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 32,
+          "power_gates": 32,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 2,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 32,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      },
+      "movers": {
+        "A0A": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 32,
+          "accepted": 31,
+          "passed": true
+        },
+        "AAA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 31,
+          "accepted": 0,
+          "passed": true
+        },
+        "AWA": {
+          "endpoints_present": 32,
+          "middle_absent": 0,
+          "power_gates": 0,
+          "end_shape": 31,
+          "accepted": 0,
+          "passed": true
+        },
+        "A0B": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 9,
+          "accepted": 9,
+          "passed": false
+        },
+        "A0C": {
+          "endpoints_present": 32,
+          "middle_absent": 31,
+          "power_gates": 31,
+          "end_shape": 0,
+          "accepted": 0,
+          "passed": true
+        },
+        "A00": {
+          "endpoints_present": 0,
+          "middle_absent": 31,
+          "power_gates": 0,
+          "end_shape": 9,
+          "accepted": 0,
+          "passed": true
+        },
+        "000": {
+          "endpoints_present": 0,
+          "middle_absent": 31,
+          "power_gates": 0,
+          "end_shape": 32,
+          "accepted": 0,
+          "passed": true
+        }
+      }
+    }
+  }
+}

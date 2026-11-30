@@ -173,27 +173,38 @@ def moving_draws(modes, phase, amplitudes, rng):
     return points
 
 
-def trace(law, support, scenario, seed):
+def point_trace(law, support, scenario, seed):
     rng = np.random.default_rng(seed)
     modes, phase, amplitudes = oriented(law, rng)
     if scenario == "partial":
         points = (distinct_draws(weights(modes, phase, amplitudes), rng, RETENTION[support])
                   if support == "lattice" else moving_draws(modes, phase, amplitudes, rng))
-        return scores(points)
+        return points
     points = (pps_draws(weights(modes, phase, amplitudes), rng)
               if support == "lattice" else draws(modes, phase, amplitudes, rng))
-    return scores(points)[retention_indices(RETENTION[support], rng)]
+    return points[retention_indices(RETENTION[support], rng)]
+
+
+def trace(law, support, scenario, seed):
+    return scores(point_trace(law, support, scenario, seed))
+
+
+def point_records(scenario, stratum, seed, fresh, law_for):
+    labels = ("A", "0", "repeat", "W", "B", "C")
+    for support, namespace in zip(previous.SUPPORTS, seed.spawn(2), strict=True):
+        yield support, {
+            label: point_trace(law_for(stratum, label, fresh), support, scenario, stream)
+            for label, stream in zip(labels, namespace.spawn(len(labels)), strict=True)
+        }
 
 
 def recurrence_block(job):
-    scenario, stratum, seed, fresh = job
     records = {}
-    for support, namespace in zip(previous.SUPPORTS, seed.spawn(2), strict=True):
-        labels = ("A", "0", "repeat", "W", "B", "C")
+    for support, traces in point_records(*job, density_law):
         epochs = {
             label: [series[epoch].mean(axis=0) for epoch in EPOCHS]
-            for label, stream in zip(labels, namespace.spawn(len(labels)), strict=True)
-            for series in (trace(density_law(stratum, label, fresh), support, scenario, stream),)
+            for label, points in traces.items()
+            for series in (scores(points),)
         }
         records[support] = {}
         for name, labels_in_epoch in PATHS.items():
@@ -205,14 +216,14 @@ def recurrence_block(job):
     return records
 
 
-def panel(seed, blocks, fresh, workers):
+def panel(seed, blocks, fresh, workers, block_runner=recurrence_block):
     designs = list(product(previous.SCENARIOS, bispectrum.STRATA))
     streams = np.random.SeedSequence(seed).spawn(len(designs))
     jobs = [(scenario, stratum, sample, fresh)
             for (scenario, stratum), stream in zip(designs, streams, strict=True)
             for sample in stream.spawn(blocks)]
     with ProcessPoolExecutor(max_workers=workers) as pool:
-        samples = list(pool.map(recurrence_block, jobs, chunksize=2))
+        samples = list(pool.map(block_runner, jobs, chunksize=2))
     return {f"{scenario}/{stratum}": samples[index * blocks:(index + 1) * blocks]
             for index, (scenario, stratum) in enumerate(designs)}
 
@@ -239,7 +250,7 @@ def calibrate(cells):
     return {"presence": presence, "absence": absence, "end_shape": end_shape}
 
 
-def assess(cells, limits, min_match, max_nonmatch):
+def assess(cells, limits, min_match, max_nonmatch, distance_key="shape_distance"):
     report = {}
     for cell, rows in cells.items():
         report[cell] = {}
@@ -253,7 +264,7 @@ def assess(cells, limits, min_match, max_nonmatch):
                 ]
                 middle_absent = [record["gap_power"] <= limits["absence"]["threshold"] for record in paths]
                 same_shape = [
-                    record["shape_distance"] <= limits["end_shape"][support]["threshold"] for record in paths
+                    record[distance_key] <= limits["end_shape"][support]["threshold"] for record in paths
                 ]
                 power_gates = [outer and gap for outer, gap in zip(endpoints_present, middle_absent, strict=True)]
                 accepted = sum(power and shape for power, shape in zip(power_gates, same_shape, strict=True))
