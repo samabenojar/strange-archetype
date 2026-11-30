@@ -1,0 +1,13 @@
+{
+  "seeds": {
+    "validation": 27521,
+    "learning": 27522,
+    "probes": 27523,
+    "bootstrap": 27524
+  },
+  "validation_populations": 2500,
+  "paired_populations": 256,
+  "blocks_per_layout": 64,
+  "rounds_per_block": 16,
+  "bootstrap_resamples": 10000
+}
