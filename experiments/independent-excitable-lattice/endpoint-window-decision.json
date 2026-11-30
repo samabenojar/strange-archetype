@@ -1,0 +1,191 @@
+{
+  "development": {
+    "96": {
+      "limits": {
+        "lattice": {
+          "threshold": 0.0017679859747922856,
+          "gap": 0.0006820343955479553,
+          "lower_q95": 0.001426968777018308,
+          "upper_q10": 0.0021090031725662633
+        },
+        "movers": {
+          "threshold": 0.002255522207756713,
+          "gap": 0.00015281258345191439,
+          "lower_q95": 0.0021791159160307557,
+          "upper_q10": 0.00233192849948267
+        }
+      },
+      "eligible": false,
+      "returns": {
+        "renewal/axial": {
+          "lattice": {
+            "end_shape": 29,
+            "power_gates": 32,
+            "accepted": 29
+          },
+          "movers": {
+            "end_shape": 30,
+            "power_gates": 30,
+            "accepted": 28
+          }
+        },
+        "renewal/diagonal": {
+          "lattice": {
+            "end_shape": 30,
+            "power_gates": 32,
+            "accepted": 30
+          },
+          "movers": {
+            "end_shape": 30,
+            "power_gates": 29,
+            "accepted": 27
+          }
+        },
+        "renewal/two_dimensional": {
+          "lattice": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          },
+          "movers": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          }
+        },
+        "partial/axial": {
+          "lattice": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          },
+          "movers": {
+            "end_shape": 32,
+            "power_gates": 31,
+            "accepted": 31
+          }
+        },
+        "partial/diagonal": {
+          "lattice": {
+            "end_shape": 31,
+            "power_gates": 32,
+            "accepted": 31
+          },
+          "movers": {
+            "end_shape": 27,
+            "power_gates": 31,
+            "accepted": 26
+          }
+        },
+        "partial/two_dimensional": {
+          "lattice": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          },
+          "movers": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          }
+        }
+      },
+      "endpoint_passed": false,
+      "combined_passed": false
+    },
+    "192": {
+      "limits": {
+        "lattice": {
+          "threshold": 0.001629698287642348,
+          "gap": 0.0011717723349286573,
+          "lower_q95": 0.0010438121201780195,
+          "upper_q10": 0.0022155844551066768
+        },
+        "movers": {
+          "threshold": 0.0019283304867892372,
+          "gap": 0.0010119270174072138,
+          "lower_q95": 0.0014223669780856303,
+          "upper_q10": 0.002434293995492844
+        }
+      },
+      "eligible": false,
+      "returns": {
+        "renewal/axial": {
+          "lattice": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          },
+          "movers": {
+            "end_shape": 31,
+            "power_gates": 30,
+            "accepted": 29
+          }
+        },
+        "renewal/diagonal": {
+          "lattice": {
+            "end_shape": 31,
+            "power_gates": 32,
+            "accepted": 31
+          },
+          "movers": {
+            "end_shape": 29,
+            "power_gates": 29,
+            "accepted": 26
+          }
+        },
+        "renewal/two_dimensional": {
+          "lattice": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          },
+          "movers": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          }
+        },
+        "partial/axial": {
+          "lattice": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          },
+          "movers": {
+            "end_shape": 32,
+            "power_gates": 31,
+            "accepted": 31
+          }
+        },
+        "partial/diagonal": {
+          "lattice": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          },
+          "movers": {
+            "end_shape": 31,
+            "power_gates": 31,
+            "accepted": 30
+          }
+        },
+        "partial/two_dimensional": {
+          "lattice": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          },
+          "movers": {
+            "end_shape": 32,
+            "power_gates": 32,
+            "accepted": 32
+          }
+        }
+      },
+      "endpoint_passed": true,
+      "combined_passed": false
+    }
+  },
+  "selected_window": null
+}
