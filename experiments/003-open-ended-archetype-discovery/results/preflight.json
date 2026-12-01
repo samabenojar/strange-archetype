@@ -1,0 +1,79 @@
+{
+  "freeze": {
+    "source_sha256": {
+      "experiments/003-open-ended-archetype-discovery/config.json": "f4ab2acc4dc0cdb3081e1af93a9691cd06a5b4949a1489b6822de50d3df66252",
+      "experiments/003-open-ended-archetype-discovery/protocol.md": "af73a9ea28b2fdf436761d35f96111430fc72df2b97982c649f7e4e777435ee7",
+      "archetypal_dynamics/lattice_pilot.cpp": "baa05dcd7df87282eaaa90c46ce6f17b72bbcb6ae82bceb852c6a118365c2aae",
+      "/home/samabenojar/projects/strange-archetypes-003-discovery/archetypal_dynamics/lattice_discovery.py": "2e51dba772eafc647a8ccfbd90ff0fc2f5e8cba052641c0d941ac3c4204f97bc",
+      "/home/samabenojar/projects/strange-archetypes-003-discovery/archetypal_dynamics/lattice_discovery_metrics.py": "4f0f40dc2511c28db8250e7fa7587f757f90899a8795454cdbbe7dad74a5fccc",
+      "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82"
+    },
+    "binary_sha256": "33a0527ec967d36ed34198dc328960a0e4d1264adebdffc68b46b3187a985ef1",
+    "python": "3.12.13 (main, May  6 2026, 18:46:41) [GCC 15.2.0]",
+    "numpy": "2.5.5"
+  },
+  "frozen_at_utc": "2026-12-01T06:43:26.950763+00:00",
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "simulator_checks": {
+    "legacy_byte_checks": [
+      [
+        "lattice",
+        "uniform"
+      ],
+      [
+        "lattice",
+        "compact"
+      ],
+      [
+        "movers",
+        "dispersed"
+      ]
+    ],
+    "initial_counts": {
+      "bernoulli": [
+        454,
+        428,
+        458,
+        444,
+        466,
+        436,
+        483,
+        450
+      ],
+      "fixed_count": [
+        461,
+        461,
+        461,
+        461,
+        461,
+        461,
+        461,
+        461
+      ]
+    },
+    "burn_in_slice_check": true
+  },
+  "measurement_checks": {
+    "null_calls": {
+      "spatial:1": 0,
+      "spatial:2": 0,
+      "spatial:4": 0,
+      "spatial:8": 0,
+      "spatial:12": 0,
+      "temporal:1": 1,
+      "temporal:2": 0,
+      "temporal:4": 0,
+      "temporal:8": 2,
+      "temporal:16": 2
+    },
+    "settings": {
+      "seed": 300300000,
+      "runs": 128,
+      "frames": 128,
+      "max_calls_per_measurement": 8
+    },
+    "translation_check": true,
+    "exhaustive_spatial_moments_check": true,
+    "alternating_activity_check": true
+  }
+}

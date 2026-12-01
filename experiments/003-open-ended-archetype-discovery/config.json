@@ -1,0 +1,60 @@
+{
+  "status": "frozen before discovery",
+  "simulator": "archetypal_dynamics/lattice_pilot.cpp",
+  "side": 48,
+  "rates": {
+    "spontaneous": 0.02,
+    "coupling": 6.0,
+    "active_exit": 1.0,
+    "recovery": 0.2
+  },
+  "starts": {
+    "bernoulli": {
+      "probability": 0.2
+    },
+    "fixed_count": {
+      "active_sites": 461
+    }
+  },
+  "discovery": {
+    "seed_base": 300310000,
+    "runs_per_family": 32
+  },
+  "confirmation": {
+    "seed_base": 300320000,
+    "runs_per_family": 32
+  },
+  "sampling": {
+    "burn_in": 1024,
+    "cadence": 1,
+    "frames": 1024,
+    "windows": 4
+  },
+  "recognition": {
+    "confirmation_minimum_per_family": 30,
+    "null_quantile": 0.99,
+    "null_redraws": 999,
+    "discovery_minimum_per_family": 30
+  },
+  "spatial_displacements": [
+    1,
+    2,
+    4,
+    8,
+    12
+  ],
+  "temporal_lags": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "significance": 0.05,
+  "calibration": {
+    "seed": 300300000,
+    "runs": 128,
+    "frames": 128,
+    "max_calls_per_measurement": 8
+  }
+}

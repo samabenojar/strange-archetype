@@ -4,6 +4,7 @@
 #include <cstdint>
 #include <iostream>
 #include <numbers>
+#include <numeric>
 #include <random>
 #include <stdexcept>
 #include <string>
@@ -71,7 +72,9 @@ void write_frame(const std::vector<double>& records) {
     std::cout.write(reinterpret_cast<const char*>(records.data()), records.size() * sizeof(double));
 }
 
-void run_lattice(const std::vector<Point>& initial, int frames, int stride, Random& rng) {
+void run_lattice(const std::vector<Point>& initial, int frames, int stride, Random& rng,
+                 int burn_in = 0, double drive = 0.02, double coupling = 6.0,
+                 double active_exit = 1.0, double recovery = 0.2) {
     enum State { quiescent, active, refractory };
     std::array<State, sites> states{};
     std::array<std::array<int, 4>, sites> neighbors{};
@@ -84,16 +87,14 @@ void run_lattice(const std::vector<Point>& initial, int frames, int stride, Rand
         };
     }
     for (const auto& point : initial) states[int(point.y) * side + int(point.x)] = active;
-    constexpr double drive = 0.02;
-    constexpr double coupling = 6.0;
-    constexpr double max_rate = drive + coupling;
+    const double max_rate = std::max({drive + coupling, active_exit, recovery});
     std::exponential_distribution<double> wait(max_rate * sites);
     std::uniform_real_distribution<double> accept(0.0, max_rate);
     std::uniform_int_distribution<int> choose(0, sites - 1);
     double event = wait(rng);
 
     for (int frame = 0; frame < frames; ++frame) {
-        while (event < double(frame) * stride) {
+        while (event < burn_in + double(frame) * stride) {
             const int id = choose(rng);
             const double draw = accept(rng);
             switch (states[id]) {
@@ -106,10 +107,10 @@ void run_lattice(const std::vector<Point>& initial, int frames, int stride, Rand
                     break;
                 }
                 case active:
-                    if (draw < 1.0) states[id] = refractory;
+                    if (draw < active_exit) states[id] = refractory;
                     break;
                 case refractory:
-                    if (draw < 0.2) states[id] = quiescent;
+                    if (draw < recovery) states[id] = quiescent;
                     break;
             }
             event += wait(rng);
@@ -123,6 +124,42 @@ void run_lattice(const std::vector<Point>& initial, int frames, int stride, Rand
         }
         write_frame(records);
     }
+}
+
+void run_discovery(char* argv[]) {
+    const std::string family = argv[2];
+    const double start = std::stod(argv[3]);
+    Random initialization_rng(std::stoull(argv[4]));
+    Random dynamics_rng(std::stoull(argv[5]));
+    const int burn_in = std::stoi(argv[6]);
+    const int frames = std::stoi(argv[7]);
+    const int stride = std::stoi(argv[8]);
+    const double drive = std::stod(argv[9]);
+    const double coupling = std::stod(argv[10]);
+    const double active_exit = std::stod(argv[11]);
+    const double recovery = std::stod(argv[12]);
+    if (burn_in < 0 || frames <= 0 || stride <= 0 || !std::isfinite(drive + coupling)
+        || drive < 0 || coupling < 0 || !std::isfinite(active_exit) || active_exit <= 0
+        || !std::isfinite(recovery) || recovery <= 0) {
+        throw std::invalid_argument("invalid lattice schedule or transition rates");
+    }
+    std::vector<int> ids(sites);
+    std::iota(ids.begin(), ids.end(), 0);
+    std::vector<Point> initial;
+    if (family == "bernoulli" && start >= 0 && start <= 1) {
+        std::bernoulli_distribution active(start);
+        for (int id : ids) {
+            if (active(initialization_rng)) initial.push_back(site_point(id));
+        }
+    } else if (family == "fixed_count" && start >= 0 && start <= sites
+               && std::floor(start) == start) {
+        std::shuffle(ids.begin(), ids.end(), initialization_rng);
+        for (int i = 0; i < int(start); ++i) initial.push_back(site_point(ids[i]));
+    } else {
+        throw std::invalid_argument("invalid discovery start family or activity");
+    }
+    run_lattice(initial, frames, stride, dynamics_rng, burn_in, drive, coupling,
+                active_exit, recovery);
 }
 
 std::array<int, population> crowding(const std::vector<Point>& points) {
@@ -190,6 +227,15 @@ void run_movers(std::vector<Point> points, int steps_per_frame, int frames, int 
 }
 
 int main(int argc, char* argv[]) {
+    if (argc == 13 && std::string(argv[1]) == "discovery") {
+        try {
+            run_discovery(argv);
+        } catch (const std::exception& error) {
+            std::cerr << error.what() << '\n';
+            return 1;
+        }
+        return std::cout ? 0 : 1;
+    }
     if (argc < 5 || argc > 7) {
         std::cerr << "Usage: lattice_pilot lattice|movers family seed steps_per_frame [frames [stride]]\n";
         return 1;
