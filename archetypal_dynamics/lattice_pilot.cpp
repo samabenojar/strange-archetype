@@ -71,7 +71,7 @@ void write_frame(const std::vector<double>& records) {
     std::cout.write(reinterpret_cast<const char*>(records.data()), records.size() * sizeof(double));
 }
 
-void run_lattice(const std::vector<Point>& initial, int frames, Random& rng) {
+void run_lattice(const std::vector<Point>& initial, int frames, int stride, Random& rng) {
     enum State { quiescent, active, refractory };
     std::array<State, sites> states{};
     std::array<std::array<int, 4>, sites> neighbors{};
@@ -93,7 +93,7 @@ void run_lattice(const std::vector<Point>& initial, int frames, Random& rng) {
     double event = wait(rng);
 
     for (int frame = 0; frame < frames; ++frame) {
-        while (event < frame) {
+        while (event < double(frame) * stride) {
             const int id = choose(rng);
             const double draw = accept(rng);
             switch (states[id]) {
@@ -154,7 +154,7 @@ std::array<int, population> crowding(const std::vector<Point>& points) {
     return counts;
 }
 
-void run_movers(std::vector<Point> points, int steps_per_frame, int frames, Random& rng) {
+void run_movers(std::vector<Point> points, int steps_per_frame, int frames, int stride, Random& rng) {
     const double dt = 1.0 / steps_per_frame;
     const double decay = std::expm1(-dt / 2);
     std::uniform_real_distribution<double> heading(0, 2 * pi);
@@ -174,7 +174,7 @@ void run_movers(std::vector<Point> points, int steps_per_frame, int frames, Rand
         write_frame(records);
         if (frame == frames - 1) break;
 
-        for (int step = 0; step < steps_per_frame; ++step) {
+        for (std::int64_t step = 0; step < static_cast<std::int64_t>(steps_per_frame) * stride; ++step) {
             const auto counts = crowding(points);
             for (int id = 0; id < population; ++id) {
                 const double m = memory[id] / 2;
@@ -190,8 +190,8 @@ void run_movers(std::vector<Point> points, int steps_per_frame, int frames, Rand
 }
 
 int main(int argc, char* argv[]) {
-    if (argc != 5 && argc != 6) {
-        std::cerr << "Usage: lattice_pilot lattice|movers family seed steps_per_frame [frames]\n";
+    if (argc < 5 || argc > 7) {
+        std::cerr << "Usage: lattice_pilot lattice|movers family seed steps_per_frame [frames [stride]]\n";
         return 1;
     }
     try {
@@ -201,13 +201,15 @@ int main(int argc, char* argv[]) {
         }
         const int steps_per_frame = std::stoi(argv[4]);
         if (steps_per_frame <= 0) throw std::invalid_argument("steps must be positive");
-        const int frames = argc == 6 ? std::stoi(argv[5]) : default_frames;
+        const int frames = argc >= 6 ? std::stoi(argv[5]) : default_frames;
         if (frames <= 0) throw std::invalid_argument("frames must be positive");
+        const int stride = argc == 7 ? std::stoi(argv[6]) : 1;
+        if (stride <= 0) throw std::invalid_argument("stride must be positive");
         Random rng(std::stoull(argv[3]));
         const bool lattice = mechanism == "lattice";
         const auto initial = initialize(lattice, argv[2], rng);
-        if (lattice) run_lattice(initial, frames, rng);
-        else run_movers(initial, steps_per_frame, frames, rng);
+        if (lattice) run_lattice(initial, frames, stride, rng);
+        else run_movers(initial, steps_per_frame, frames, stride, rng);
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;

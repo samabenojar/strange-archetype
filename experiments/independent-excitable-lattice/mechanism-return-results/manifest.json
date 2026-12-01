@@ -1,0 +1,15 @@
+{
+  "root_seed": 28202001,
+  "blocks": 4,
+  "frames": 448,
+  "cadence": 128,
+  "steps_per_T": 20,
+  "freeze_sha256": "895b177f08feee76ba131eff997bb8adade9a107774eded5ab0ba381dc10d227",
+  "protocol_sha256": "bf721f92beb9134fc219c22e6dd71a5e1c79e5fffc5fa039b9a928aa875bc616",
+  "binary_sha256": "1346a50a2b3e983e82785322aeb71797a3fa1dbe1786871c5f279cf8d93fb7f9",
+  "source_sha256": {
+    "archetypal_dynamics/lattice_pilot.cpp": "f57c51f45716f9c0d74fedb2426653612b4b9852c756b8bffe6feabfee996e68",
+    "archetypal_dynamics/lattice_feasibility.py": "db90e47cd4ff212a7f08c5fdf5d828eff04a8b849a5a38b21df7ca7bdea5f09e",
+    "archetypal_dynamics/lattice_mechanism_return.py": "524f1acf8422d313ffb68198a8a602206fe14c8c8a75fa85aae35cadf2b348d1"
+  }
+}
