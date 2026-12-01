@@ -1,0 +1,17 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "sha256": {
+    "config.json": "a1227e66ab987bd57de361ddfc90e2556b3c10c121139a18babdaad9309d7c4d",
+    "protocol.md": "413757f7661f153ed182b924f1e14ba3a63c174b28d873f4c7b5dcd6a4f191f4",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82",
+    "social_reciprocity.py": "95939c0f9bc65d342d7a3c806131c8c3197867c8f3b005c7bad38248a486c48d",
+    "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+    "social_calibration.py": "acb841736ab5e737570a41dae03c5f6275d283bb14d61635b84e3ce6912849b0",
+    "social_identifiability.py": "7bd78d0a1af39cd6e8139605072d61c077bf2ba8ca795b742405530c330c42a5",
+    "social_observation_validation.py": "3c95a9ff9d0ce7f79e72ab1e3039a5c13f0e1334bcd146ae670137e768cd4b16",
+    "social_roles.py": "7e0f4092bee049271c51012b50b7bfb3324c8ba6d97bbb38e59648d4cb6ddc35"
+  },
+  "eligible_probes_per_actor_per_window": 104,
+  "cutoff": 0.125
+}

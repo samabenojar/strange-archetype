@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "seeds": {
+      "calibration": 27421,
+      "selection": 27422,
+      "holdout": 27423
+    },
+    "populations_per_condition": 2500,
+    "numpy": "2.5.5",
+    "calibration_false_limit": 0.035,
+    "false_limit": 0.05,
+    "sensitivity_target": 0.9,
+    "sha256": {
+      "protocol.md": "b3a20ee0894760b20ba52a5b26f0544f06e665ccae76a6cab4030797b9ae6981",
+      "social_observation_validation.py": "3c95a9ff9d0ce7f79e72ab1e3039a5c13f0e1334bcd146ae670137e768cd4b16",
+      "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+      "social_calibration.py": "acb841736ab5e737570a41dae03c5f6275d283bb14d61635b84e3ce6912849b0",
+      "social_identifiability.py": "7bd78d0a1af39cd6e8139605072d61c077bf2ba8ca795b742405530c330c42a5",
+      "social_roles.py": "7e0f4092bee049271c51012b50b7bfb3324c8ba6d97bbb38e59648d4cb6ddc35"
+    }
+  },
+  "selected": [
+    "eligible",
+    208,
+    "two_contrasts"
+  ],
+  "cutoffs": {
+    "matched_pooled": 0.16346153846153846,
+    "two_contrasts": 0.125,
+    "ideal_random": -3.930603648302032,
+    "ideal_all_controls": 80.42071211070643
+  }
+}

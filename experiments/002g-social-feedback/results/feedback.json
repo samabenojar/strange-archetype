@@ -1,0 +1,80 @@
+[
+  {
+    "arm": "direct",
+    "group": "all",
+    "count": 491520,
+    "close": 0.06862090072149539,
+    "open": 0.11082882385927412,
+    "arrival": 0.024541309388343938,
+    "net": -0.8772934530582803,
+    "learned": -1.5167007327466304,
+    "variance": 6.167396113382259,
+    "centered_variance": 1.0177936558233691,
+    "variance_reduction": 0.8349719010888695
+  },
+  {
+    "arm": "direct",
+    "group": "familiar/novice",
+    "count": 140047,
+    "close": 0.08667685642811991,
+    "open": 0.13082701104768543,
+    "arrival": 0.022411369554221038,
+    "net": -0.8879431522288947,
+    "learned": -1.8505747685585703,
+    "variance": 6.1996570785643375,
+    "centered_variance": 1.0556896206548803,
+    "variance_reduction": 0.8297180622610585
+  },
+  {
+    "arm": "direct",
+    "group": "familiar/novice, effective giving",
+    "count": 98003,
+    "close": 0.09011530111551425,
+    "open": 0.13091639411340567,
+    "arrival": 0.020765314209579756,
+    "net": -0.8961734289521013,
+    "learned": -1.8562176287209728,
+    "variance": 6.196149995531589,
+    "centered_variance": 1.100575977353053,
+    "variance_reduction": 0.8223774475849126
+  },
+  {
+    "arm": "shuffled",
+    "group": "all",
+    "count": 491520,
+    "close": 0.06727462648432277,
+    "open": 0.08695139072731232,
+    "arrival": 0.011549236176852056,
+    "net": -0.9422538191157397,
+    "learned": -1.554823726202938,
+    "variance": 6.161736050357731,
+    "centered_variance": 0.9688687807596337,
+    "variance_reduction": 0.8427604212771522
+  },
+  {
+    "arm": "shuffled",
+    "group": "familiar/novice",
+    "count": 140047,
+    "close": 0.08335103987821979,
+    "open": 0.09962977991563489,
+    "arrival": 0.008518612362477453,
+    "net": -0.9574069381876127,
+    "learned": -1.8682597676838615,
+    "variance": 6.204786601536293,
+    "centered_variance": 1.0052821743591875,
+    "variance_reduction": 0.8379827963607513
+  },
+  {
+    "arm": "shuffled",
+    "group": "familiar/novice, effective giving",
+    "count": 98003,
+    "close": 0.08645312801678136,
+    "open": 0.10177665004271007,
+    "arrival": 0.008036039778271643,
+    "net": -0.9598198011086417,
+    "learned": -1.8761463985861515,
+    "variance": 6.2017407210134134,
+    "centered_variance": 1.0455768723345793,
+    "variance_reduction": 0.8314059037018684
+  }
+]

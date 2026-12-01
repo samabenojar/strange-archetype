@@ -1,0 +1,18 @@
+{
+  "cutoff": 0.44,
+  "settings": {
+    "seeds": {
+      "develop": 27121,
+      "holdout": 27122
+    },
+    "populations": 100,
+    "numpy": "2.5.5",
+    "sha256": {
+      "protocol.md": "bed330eacc54181c6af203024f9a59fb192284c73d35d9aa303c3bf19455d376",
+      "social_response.py": "3cd9864985cb0540400dcebf52e830fae346c3d3e48bbccd5104d5056779c5d8",
+      "social_roles.py": "7e0f4092bee049271c51012b50b7bfb3324c8ba6d97bbb38e59648d4cb6ddc35",
+      "analysis.py": "e3b69ffeac8ae957b9e979f90a63410320732c9df8d8234a3cc0e1a14c3e0923",
+      "social_calibration.py": "acb841736ab5e737570a41dae03c5f6275d283bb14d61635b84e3ce6912849b0"
+    }
+  }
+}
