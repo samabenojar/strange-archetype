@@ -1,0 +1,21 @@
+{
+  "frozen_at_utc": "2026-12-01T10:39:21.784824+00:00",
+  "calibration_sha256": "57a65845c0b53fca86fd0acf42f931f622ae377393b37c25f6cdcd9e7462c46f",
+  "matched_drive": 0.266766663945418,
+  "hashes": {
+    "experiments/003-open-ended-archetype-discovery/coupling-intervention/protocol.md": "190b69bdf85a437c5622ac3533bebd82106d294a63857232fe151687bff1c7cf",
+    "experiments/003-open-ended-archetype-discovery/config.json": "f4ab2acc4dc0cdb3081e1af93a9691cd06a5b4949a1489b6822de50d3df66252",
+    "experiments/003-open-ended-archetype-discovery/results/candidate.json": "26fe41e2a00e7e67285619db7fa4e117a2539298acbde282a6cf0e0687f233e3",
+    "/home/samabenojar/projects/strange-archetypes/archetypal_dynamics/lattice_coupling_intervention.py": "6472d8328e52610941d81efddc6cfa936d9670351e5dbe448f44eda410e8b61e",
+    "/home/samabenojar/projects/strange-archetypes/archetypal_dynamics/lattice_discovery.py": "2e51dba772eafc647a8ccfbd90ff0fc2f5e8cba052641c0d941ac3c4204f97bc",
+    "/home/samabenojar/projects/strange-archetypes/archetypal_dynamics/lattice_discovery_metrics.py": "4f0f40dc2511c28db8250e7fa7587f757f90899a8795454cdbbe7dad74a5fccc",
+    "archetypal_dynamics/lattice_pilot.cpp": "baa05dcd7df87282eaaa90c46ce6f17b72bbcb6ae82bceb852c6a118365c2aae",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82",
+    "/tmp/003-coupling-intervention/lattice_pilot": "33a0527ec967d36ed34198dc328960a0e4d1264adebdffc68b46b3187a985ef1"
+  },
+  "arm_seed_bases": {
+    "full": 300340000,
+    "zero": 300342000,
+    "matched": 300344000
+  }
+}
