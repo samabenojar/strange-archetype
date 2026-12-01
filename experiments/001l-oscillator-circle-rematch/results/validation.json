@@ -1,0 +1,121 @@
+{
+  "probes": {
+    "valid": true,
+    "gates": {
+      "twist": true,
+      "angular": true,
+      "radial": true,
+      "finite_responses": true,
+      "probe_arrivals": true,
+      "unforced_radial_law": true,
+      "on_circle_rotation": true,
+      "positive_out_of_grid_arrivals": true,
+      "autonomous_candidate_update": true
+    },
+    "errors": {
+      "fit": {
+        "twist": 0.05976766833322871,
+        "angular": 0.047172500939144366,
+        "radial": 0.1248007897232073
+      },
+      "validation": {
+        "twist": 0.05958616314656497,
+        "angular": 0.03980975709138227,
+        "radial": 0.12228858238305378
+      }
+    },
+    "minimum_arrivals": {
+      "fit": {
+        "candidate": 0.5265839877527045,
+        "revised": 0.5737030259573185
+      },
+      "validation": {
+        "candidate": 0.5663598939679054,
+        "revised": 0.6155688508402809
+      }
+    },
+    "rms": {
+      "fit": {
+        "candidate": {
+          "twist": 0.015769625387005826,
+          "angular": 0.14024897990713142,
+          "radial": 0.10991260528461344
+        },
+        "revised": {
+          "twist": 0.015741434264280218,
+          "angular": 0.14009284884152826,
+          "radial": 0.10603254477717675
+        }
+      },
+      "validation": {
+        "candidate": {
+          "twist": 0.014238231813220674,
+          "angular": 0.12407481775525245,
+          "radial": 0.09828312842765384
+        },
+        "revised": {
+          "twist": 0.01421776000605964,
+          "angular": 0.12446079372582608,
+          "radial": 0.09493086592784297
+        }
+      }
+    },
+    "hard_clamps": "absent by construction"
+  },
+  "natural": {
+    "valid": true,
+    "unique_innovations": true,
+    "models": {
+      "candidate": {
+        "gates": {
+          "finite": true,
+          "rms_agreement": true,
+          "support": true
+        },
+        "rms": 0.32923133635129953,
+        "relative_rms_error": 0.0,
+        "band_fraction": 0.8870315551757812,
+        "feature_excursions": {
+          "offset": {
+            "mean": 0.1279754638671875,
+            "maximum": 0.15185546875
+          },
+          "innovation": {
+            "mean": 0.0026702880859375,
+            "maximum": 0.004638671875
+          },
+          "union": {
+            "mean": 0.13030624389648438,
+            "maximum": 0.153564453125
+          }
+        }
+      },
+      "revised": {
+        "gates": {
+          "finite": true,
+          "rms_agreement": true,
+          "support": true,
+          "positive_radii": true
+        },
+        "rms": 0.32925917857022863,
+        "relative_rms_error": 8.456734172890279e-05,
+        "band_fraction": 0.9667396545410156,
+        "feature_excursions": {
+          "offset": {
+            "mean": 0.040546417236328125,
+            "maximum": 0.063720703125
+          },
+          "innovation": {
+            "mean": 0.0026702880859375,
+            "maximum": 0.004638671875
+          },
+          "union": {
+            "mean": 0.043125152587890625,
+            "maximum": 0.06689453125
+          }
+        }
+      }
+    }
+  },
+  "seed": 742680637
+}

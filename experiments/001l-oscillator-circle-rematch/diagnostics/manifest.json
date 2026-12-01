@@ -1,0 +1,10 @@
+{
+  "protocol": "d1a285d54ae38358702c1102e24bfce1156523ddb17090ff0b3fbe2cfe300a0d",
+  "source": "93c585ea3abe196f099ec4297dda89c39a11df9425474e493ad707b7f2379a70",
+  "primary_manifest": "e13bc9e60d471a466ecee82f3ca668ad2bf15acbdae10e08fe2743f1968533ff",
+  "artifacts": {
+    "diagnostics.json": "22ae9a6237c73f48d59395e64cedebcd7e85bc4eacb3e00d4f8d826818cf96aa",
+    "noise-sensitivity-blocks.npz": "b6b487dc535f039b27e8dab28422628bd7e4cccefd17a6331d3e9afbe7f29f23",
+    "phase-diagnostics.png": "d6d0151268697c29791923674e4c8fe8e73fdfad3d62c5626ba24933b8c5e155"
+  }
+}
