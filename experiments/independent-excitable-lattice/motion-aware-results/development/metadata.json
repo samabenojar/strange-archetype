@@ -1,0 +1,50 @@
+{
+  "base_commit": "3a5177814eae31612710fb3899656bddfc3d627b",
+  "hashes": {
+    "archetypal_dynamics/lattice_motion_aware_study.py": "2107309092bd3f028d1519e45efbec50e4b37b0b1e3f88a9d90f2c779efccda2",
+    "archetypal_dynamics/lattice_motion_aware.py": "e9db4dd7d6bc5f1e6bc79d49823ac1c475be59ed0b3fe60856e73e40f4be1b01",
+    "experiments/independent-excitable-lattice/motion-aware-protocol.md": "336d52727bcd3ce2f16c92259f5243c391ba4523730fd504c18bb31fd4820177",
+    "experiments/independent-excitable-lattice/motion-transfer-freeze.json": "3942ab17c59987c9715dea92a92cc3f3585751229ac58b10e16ff556f16d398c"
+  },
+  "development_seed": 2026120201,
+  "development_runs": 24,
+  "development_min_correct": 22,
+  "confirmation_seed": 2026120202,
+  "confirmation_runs": 32,
+  "baseline": {
+    "design": "cross_frame",
+    "limits": {
+      "presence": {
+        "threshold": 0.025753317254216503,
+        "gap": 0.04437172585314363,
+        "lower_q95": 0.0035674543276446855,
+        "upper_q10": 0.04793918018078832
+      },
+      "absence": {
+        "threshold": 0.006503731375844958,
+        "gap": 0.003778051788310868,
+        "lower_q95": 0.004614705481689524,
+        "upper_q10": 0.008392757270000393
+      },
+      "end_shape": {
+        "lattice": {
+          "threshold": 0.001629698287642348,
+          "gap": 0.0011717723349286573,
+          "lower_q95": 0.0010438121201780195,
+          "upper_q10": 0.0022155844551066768
+        },
+        "movers": {
+          "threshold": 0.0019283304867892372,
+          "gap": 0.0010119270174072138,
+          "lower_q95": 0.0014223669780856303,
+          "upper_q10": 0.002434293995492844
+        }
+      }
+    },
+    "endpoint_frames": 192,
+    "gap_frames": 64,
+    "minimum_frame_lag": 8,
+    "min_match": 29,
+    "max_nonmatch": 3
+  }
+}
