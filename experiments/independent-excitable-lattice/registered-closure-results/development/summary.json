@@ -1,0 +1,579 @@
+{
+  "selected": null,
+  "candidates": {
+    "2": {
+      "eligible": false,
+      "thresholds": {
+        "lattice": {
+          "gap": 0.004530980463520734,
+          "identity": 0.00198615860673107
+        },
+        "movers": {
+          "gap": 0.00837976347914164,
+          "identity": 0.0028530314314096483
+        }
+      },
+      "margins": {
+        "lattice": {
+          "gap": {
+            "max_low_q95": 0.004208912984532422,
+            "low_cell": "return/translation/fast/axial/renewal/lattice",
+            "min_high_q10": 0.004853047942509046,
+            "high_cell": "weak/persistent/phase_drift/moderate/diagonal/partial/lattice",
+            "margin": 0.0006441349579766236,
+            "threshold": 0.004530980463520734
+          },
+          "identity": {
+            "max_low_q95": 0.0015750399694861538,
+            "low_cell": "return/translation/slow/axial/partial/lattice",
+            "min_high_q10": 0.0023972772439759863,
+            "high_cell": "phase90/stationary/zero/two_dimensional/partial/lattice",
+            "margin": 0.0008222372744898325,
+            "threshold": 0.00198615860673107
+          }
+        },
+        "movers": {
+          "gap": {
+            "max_low_q95": 0.009293211102694623,
+            "low_cell": "orientation/translation/moderate/diagonal/renewal/movers",
+            "min_high_q10": 0.007466315855588656,
+            "high_cell": "weak/persistent/phase_drift/moderate/diagonal/renewal/movers",
+            "margin": -0.001826895247105967,
+            "threshold": 0.00837976347914164
+          },
+          "identity": {
+            "max_low_q95": 0.0031631359665087633,
+            "low_cell": "return/translation/fast/axial/renewal/movers",
+            "min_high_q10": 0.002542926896310533,
+            "high_cell": "phase90/translation/slow/two_dimensional/renewal/movers",
+            "margin": -0.0006202090701982301,
+            "threshold": 0.0028530314314096483
+          }
+        }
+      },
+      "misses": [
+        {
+          "cell": "phase90/stationary/zero/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 14
+        },
+        {
+          "cell": "phase90/stationary/zero/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 14
+        },
+        {
+          "cell": "phase90/stationary/zero/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/stationary/zero/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 21
+        },
+        {
+          "cell": "phase180/stationary/zero/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 19
+        },
+        {
+          "cell": "phase180/stationary/zero/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 19
+        },
+        {
+          "cell": "phase180/stationary/zero/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 21
+        },
+        {
+          "cell": "return/translation/fast/axial/renewal/movers",
+          "metric": "combined",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 16
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 16
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 19
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 19
+        },
+        {
+          "cell": "phase90/translation/moderate/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 19
+        },
+        {
+          "cell": "phase90/translation/moderate/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 19
+        },
+        {
+          "cell": "phase90/translation/moderate/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 17
+        },
+        {
+          "cell": "phase90/translation/moderate/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 17
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 16
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 16
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 17
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 17
+        },
+        {
+          "cell": "weak/persistent/stationary/zero/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/stationary/zero/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/slow/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/slow/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/moderate/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/moderate/diagonal/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/fast/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/moderate/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 20
+        },
+        {
+          "cell": "weak/persistent/phase_drift/moderate/diagonal/partial/lattice",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/fast/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/fast/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 20
+        },
+        {
+          "cell": "weak/persistent/gap_only/moderate/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/gap_only/moderate/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        }
+      ]
+    },
+    "4": {
+      "eligible": false,
+      "thresholds": {
+        "lattice": {
+          "gap": 0.004530980463520734,
+          "identity": 0.0019976875697440676
+        },
+        "movers": {
+          "gap": 0.00837976347914164,
+          "identity": 0.002730501940928404
+        }
+      },
+      "margins": {
+        "lattice": {
+          "gap": {
+            "max_low_q95": 0.004208912984532422,
+            "low_cell": "return/translation/fast/axial/renewal/lattice",
+            "min_high_q10": 0.004853047942509046,
+            "high_cell": "weak/persistent/phase_drift/moderate/diagonal/partial/lattice",
+            "margin": 0.0006441349579766236,
+            "threshold": 0.004530980463520734
+          },
+          "identity": {
+            "max_low_q95": 0.001634241203533932,
+            "low_cell": "return/translation/slow/axial/partial/lattice",
+            "min_high_q10": 0.0023611339359542035,
+            "high_cell": "phase90/stationary/zero/two_dimensional/partial/lattice",
+            "margin": 0.0007268927324202716,
+            "threshold": 0.0019976875697440676
+          }
+        },
+        "movers": {
+          "gap": {
+            "max_low_q95": 0.009293211102694623,
+            "low_cell": "orientation/translation/moderate/diagonal/renewal/movers",
+            "min_high_q10": 0.007466315855588656,
+            "high_cell": "weak/persistent/phase_drift/moderate/diagonal/renewal/movers",
+            "margin": -0.001826895247105967,
+            "threshold": 0.00837976347914164
+          },
+          "identity": {
+            "max_low_q95": 0.0029824910885913342,
+            "low_cell": "return/translation/fast/axial/renewal/movers",
+            "min_high_q10": 0.0024785127932654737,
+            "high_cell": "phase90/stationary/zero/two_dimensional/renewal/movers",
+            "margin": -0.0005039782953258605,
+            "threshold": 0.002730501940928404
+          }
+        }
+      },
+      "misses": [
+        {
+          "cell": "phase90/stationary/zero/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/stationary/zero/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 20
+        },
+        {
+          "cell": "return/translation/fast/axial/renewal/movers",
+          "metric": "combined",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 19
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 19
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/moderate/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/translation/moderate/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 20
+        },
+        {
+          "cell": "weak/persistent/stationary/zero/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/stationary/zero/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/slow/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/slow/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/moderate/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/moderate/diagonal/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/fast/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/moderate/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 20
+        },
+        {
+          "cell": "weak/persistent/phase_drift/moderate/diagonal/partial/lattice",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/fast/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/fast/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 20
+        },
+        {
+          "cell": "weak/persistent/gap_only/moderate/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/gap_only/moderate/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        }
+      ]
+    },
+    "8": {
+      "eligible": false,
+      "thresholds": {
+        "lattice": {
+          "gap": 0.004530980463520734,
+          "identity": 0.0018880733168117293
+        },
+        "movers": {
+          "gap": 0.00837976347914164,
+          "identity": 0.0025792664143548406
+        }
+      },
+      "margins": {
+        "lattice": {
+          "gap": {
+            "max_low_q95": 0.004208912984532422,
+            "low_cell": "return/translation/fast/axial/renewal/lattice",
+            "min_high_q10": 0.004853047942509046,
+            "high_cell": "weak/persistent/phase_drift/moderate/diagonal/partial/lattice",
+            "margin": 0.0006441349579766236,
+            "threshold": 0.004530980463520734
+          },
+          "identity": {
+            "max_low_q95": 0.0014431476857095884,
+            "low_cell": "return/translation/slow/axial/partial/lattice",
+            "min_high_q10": 0.0023329989479138704,
+            "high_cell": "phase90/translation/slow/two_dimensional/partial/lattice",
+            "margin": 0.000889851262204282,
+            "threshold": 0.0018880733168117293
+          }
+        },
+        "movers": {
+          "gap": {
+            "max_low_q95": 0.009293211102694623,
+            "low_cell": "orientation/translation/moderate/diagonal/renewal/movers",
+            "min_high_q10": 0.007466315855588656,
+            "high_cell": "weak/persistent/phase_drift/moderate/diagonal/renewal/movers",
+            "margin": -0.001826895247105967,
+            "threshold": 0.00837976347914164
+          },
+          "identity": {
+            "max_low_q95": 0.002665182469708146,
+            "low_cell": "return/translation/fast/axial/renewal/movers",
+            "min_high_q10": 0.0024933503590015356,
+            "high_cell": "phase90/stationary/zero/two_dimensional/renewal/movers",
+            "margin": -0.00017183211070661035,
+            "threshold": 0.0025792664143548406
+          }
+        }
+      },
+      "misses": [
+        {
+          "cell": "phase90/stationary/zero/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/stationary/zero/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 20
+        },
+        {
+          "cell": "return/translation/fast/axial/renewal/movers",
+          "metric": "combined",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/slow/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/moderate/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/translation/moderate/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/renewal/movers",
+          "metric": "identity",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/renewal/movers",
+          "metric": "combined",
+          "correct": 20
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/partial/movers",
+          "metric": "identity",
+          "correct": 21
+        },
+        {
+          "cell": "phase90/translation/fast/two_dimensional/partial/movers",
+          "metric": "combined",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/stationary/zero/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/stationary/zero/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/slow/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/slow/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/moderate/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/moderate/diagonal/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/translation/fast/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/moderate/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 20
+        },
+        {
+          "cell": "weak/persistent/phase_drift/moderate/diagonal/partial/lattice",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/fast/axial/partial/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/phase_drift/fast/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 20
+        },
+        {
+          "cell": "weak/persistent/gap_only/moderate/axial/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        },
+        {
+          "cell": "weak/persistent/gap_only/moderate/diagonal/renewal/movers",
+          "metric": "absence",
+          "correct": 21
+        }
+      ]
+    }
+  }
+}

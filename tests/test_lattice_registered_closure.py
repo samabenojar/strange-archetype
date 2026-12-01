@@ -21,3 +21,17 @@ class RegisteredClosureTests(unittest.TestCase):
         for window, size in ((points[:-1], 8), (points, 3)):
             with self.assertRaises(ValueError):
                 registered.registered_profile(window, size)
+
+
+class StudyAllocationTests(unittest.TestCase):
+    def test_incomplete_panel_cannot_qualify(self):
+        from archetypal_dynamics import lattice_registered_study as study
+        with self.assertRaisesRegex(ValueError, 'Incomplete'):
+            study.develop([])
+
+    def test_weak_cases_cover_primary_persistence(self):
+        from archetypal_dynamics import lattice_motion_benchmark as benchmark
+        from archetypal_dynamics import lattice_registered_study as study
+        weak = {case.name for (case, is_weak), _, _, _ in study.design() if is_weak}
+        expected = {case.name for case in benchmark.CASES if case.primary and not case.genuine_gap}
+        self.assertEqual(weak, expected)
