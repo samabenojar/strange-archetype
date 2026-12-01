@@ -1,0 +1,288 @@
+{
+  "base_commit": "657d56ff8d87bd411c9789278b1d8241e864174e",
+  "hashes": {
+    "archetypal_dynamics/lattice_motion_transfer.py": "614373d62cb629cd80ff26858ec30bcbe262f442ddbcad8808d530c4544f35e6",
+    "archetypal_dynamics/lattice_motion_benchmark.py": "0a31da2499cab5e9568f7062f86c2f87d6f2877e0b2e85d9ed50bd7e2d62ea7f",
+    "experiments/independent-excitable-lattice/motion-transfer-protocol.md": "899d395a51da8053ff50b16c688f67aebe337f4f88d5b1178c866cf06d726675",
+    "experiments/independent-excitable-lattice/gap-absence-results/freeze.json": "895b177f08feee76ba131eff997bb8adade9a107774eded5ab0ba381dc10d227"
+  },
+  "holdout_seed": 2026120102,
+  "test_seed": 2026120101,
+  "runs_per_cell": 32,
+  "speeds": {
+    "slow": [
+      0.01,
+      0.025
+    ],
+    "moderate": [
+      0.035,
+      0.065
+    ],
+    "fast": [
+      0.2,
+      0.36
+    ]
+  },
+  "cases": [
+    {
+      "name": "persistent/stationary/zero",
+      "primary": true,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "return/stationary/zero",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": true,
+        "combined": true
+      }
+    },
+    {
+      "name": "phase90/stationary/zero",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "phase180/stationary/zero",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "orientation/stationary/zero",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "wavelength/stationary/zero",
+      "primary": false,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "short_persistent/stationary/zero",
+      "primary": false,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "persistent/translation/slow",
+      "primary": true,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "persistent/translation/moderate",
+      "primary": true,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "persistent/translation/fast",
+      "primary": true,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "return/translation/slow",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": true,
+        "combined": true
+      }
+    },
+    {
+      "name": "return/translation/moderate",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": true,
+        "combined": true
+      }
+    },
+    {
+      "name": "return/translation/fast",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": true,
+        "combined": true
+      }
+    },
+    {
+      "name": "phase90/translation/slow",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "phase90/translation/moderate",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "phase90/translation/fast",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "orientation/translation/moderate",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "wavelength/translation/moderate",
+      "primary": false,
+      "truth": {
+        "absence": true,
+        "identity": false,
+        "combined": false
+      }
+    },
+    {
+      "name": "persistent/phase_drift/slow",
+      "primary": true,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "persistent/phase_drift/moderate",
+      "primary": true,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "persistent/phase_drift/fast",
+      "primary": true,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "persistent/gap_only/moderate",
+      "primary": true,
+      "truth": {
+        "absence": false,
+        "identity": true,
+        "combined": false
+      }
+    },
+    {
+      "name": "return/gap_only/moderate",
+      "primary": true,
+      "truth": {
+        "absence": true,
+        "identity": true,
+        "combined": true
+      }
+    }
+  ],
+  "supports": [
+    "lattice",
+    "movers"
+  ],
+  "renderers": [
+    "renewal",
+    "partial"
+  ],
+  "geometries": [
+    "axial",
+    "diagonal",
+    "two_dimensional"
+  ],
+  "detector": {
+    "design": "cross_frame",
+    "limits": {
+      "presence": {
+        "threshold": 0.025753317254216503,
+        "gap": 0.04437172585314363,
+        "lower_q95": 0.0035674543276446855,
+        "upper_q10": 0.04793918018078832
+      },
+      "absence": {
+        "threshold": 0.006503731375844958,
+        "gap": 0.003778051788310868,
+        "lower_q95": 0.004614705481689524,
+        "upper_q10": 0.008392757270000393
+      },
+      "end_shape": {
+        "lattice": {
+          "threshold": 0.001629698287642348,
+          "gap": 0.0011717723349286573,
+          "lower_q95": 0.0010438121201780195,
+          "upper_q10": 0.0022155844551066768
+        },
+        "movers": {
+          "threshold": 0.0019283304867892372,
+          "gap": 0.0010119270174072138,
+          "lower_q95": 0.0014223669780856303,
+          "upper_q10": 0.002434293995492844
+        }
+      }
+    },
+    "endpoint_frames": 192,
+    "gap_frames": 64,
+    "minimum_frame_lag": 8,
+    "min_match": 29,
+    "max_nonmatch": 3
+  },
+  "inference": {
+    "familywise_alpha": 0.05,
+    "minimum_correct": 29
+  }
+}
