@@ -1,0 +1,100 @@
+{
+  "candidate": {
+    "measurement": "spatial:1",
+    "sign": 1
+  },
+  "counts": {
+    "spatial:1": {
+      "bernoulli": 32,
+      "fixed_count": 32
+    },
+    "spatial:2": {
+      "bernoulli": 32,
+      "fixed_count": 32
+    },
+    "spatial:4": {
+      "bernoulli": 32,
+      "fixed_count": 32
+    },
+    "spatial:8": {
+      "bernoulli": 0,
+      "fixed_count": 0
+    },
+    "spatial:12": {
+      "bernoulli": 0,
+      "fixed_count": 0
+    },
+    "temporal:1": {
+      "bernoulli": 32,
+      "fixed_count": 32
+    },
+    "temporal:2": {
+      "bernoulli": 32,
+      "fixed_count": 32
+    },
+    "temporal:4": {
+      "bernoulli": 32,
+      "fixed_count": 32
+    },
+    "temporal:8": {
+      "bernoulli": 20,
+      "fixed_count": 16
+    },
+    "temporal:16": {
+      "bernoulli": 2,
+      "fixed_count": 0
+    }
+  },
+  "holm_p": {
+    "spatial:1": {
+      "bernoulli": 2.000000000000057e-63,
+      "fixed_count": 2.000000000000057e-63
+    },
+    "spatial:2": {
+      "bernoulli": 2.000000000000057e-63,
+      "fixed_count": 2.000000000000057e-63
+    },
+    "spatial:4": {
+      "bernoulli": 2.000000000000057e-63,
+      "fixed_count": 2.000000000000057e-63
+    },
+    "spatial:8": {
+      "bernoulli": 1.0,
+      "fixed_count": 1.0
+    },
+    "spatial:12": {
+      "bernoulli": 1.0,
+      "fixed_count": 1.0
+    },
+    "temporal:1": {
+      "bernoulli": 2.000000000000057e-63,
+      "fixed_count": 2.000000000000057e-63
+    },
+    "temporal:2": {
+      "bernoulli": 2.000000000000057e-63,
+      "fixed_count": 2.000000000000057e-63
+    },
+    "temporal:4": {
+      "bernoulli": 2.000000000000057e-63,
+      "fixed_count": 2.000000000000057e-63
+    },
+    "temporal:8": {
+      "bernoulli": 1.610403385091233e-31,
+      "fixed_count": 3.616909640726899e-23
+    },
+    "temporal:16": {
+      "bernoulli": 0.2440955145164351,
+      "fixed_count": 1.0
+    }
+  },
+  "preflight_sha256": "c36322f1a6af136eef429c1b0ce7fcac03d38f985623faa44ddaff92fec7baf5",
+  "frozen_at_utc": "2026-12-01T06:43:49.971489+00:00",
+  "discovery_sha256": "a298aa2fa8b270f1cc4d355230941af815a93c355e7c88389be2d2717df17024",
+  "recognition": {
+    "confirmation_minimum_per_family": 30,
+    "null_quantile": 0.99,
+    "null_redraws": 999,
+    "discovery_minimum_per_family": 30
+  },
+  "outcome": "candidate frozen"
+}
