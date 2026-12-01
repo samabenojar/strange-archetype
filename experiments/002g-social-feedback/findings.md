@@ -6,4 +6,8 @@ When a familiar actor's opening would change a novice recipient's arrival, forci
 
 Across all familiar-actor/novice-peer transitions in the direct arm, subtracting the closed-gate arrival payoff reduced within-cell reward variance by 83.0%. This cleared the diagnostic gate together with the credit discrepancy. In the paired development comparison, the centered learner improved the mean exact repeat contrast from −0.004 to +0.012 for direct returns. The centered shuffled arm reached +0.013. No actor qualified in both windows in any of the four learner-by-return conditions. Both sampled persistence advantages were zero against the five-point advancement requirement. Centering addressed reward variability while leaving the weak one-step incentive in place.
 
+## Closure and reopening criterion
+
+Close this social-roles phase at 002G. Reopen it only with a specific change to the opening cost or feedback structure and a calculation or prior evidence showing why the expected return payoff could exceed the opening cost in the focal helping context. Further reward centering alone does not change that payoff contrast.
+
 Raw arrays and the replay settings are archived under `.research/runs/002g-social-feedback-results/develop`. [Raw array checksums](results/raw-sha256.txt)
