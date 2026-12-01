@@ -7,7 +7,7 @@ Checkpointed 2026-11-28. Branches are saved locally. This repository has no conf
 | `/home/samabenojar/projects/strange-archetypes` | `main` | Commit containing this file |
 | `/home/samabenojar/projects/strange-archetypes-002-social-roles` | `research/002-social-roles` | `0848732` |
 | `/home/samabenojar/projects/strange-archetypes-independent-excitable-lattice` | `research/independent-excitable-lattice` | `c7a3c83` |
-| `/home/samabenojar/projects/strange-archetypes-spatial-mechanism-feasibility` | `research/spatial-mechanism-feasibility` | `2a1ef42` |
+| `/home/samabenojar/projects/strange-archetypes-spatial-mechanism-feasibility` | `research/spatial-mechanism-feasibility` | `dc230af` |
 
 ## Social Roles
 
@@ -26,7 +26,8 @@ Checkpointed 2026-11-28. Branches are saved locally. This repository has no conf
 
 - **Pilot and measurement revision complete with failed gates.** The 184-point budget was incomplete on lattice paths. The 92-point budget was count-feasible, with mover dependence outside the stress panel's coverage. The revised shape detector failed development separation and passed only the diagonal fresh stratum. Scheduled recurrence accepted 32/32 lattice positives and 28/32 continuous positives against a 29/32 requirement. All negative controls were rejected.
 - **Support calibration.** The fitted support gains passed their bounds and improved the development separation gap. Fresh shape holdout passed its frozen gate. Connected recurrence passed its frozen gate. The full mechanism comparison remains pending.
-- **Next.** Review the connected recurrence outcome and follow the advancement rule in the protocol before proposing any mechanism-coverage study. See `experiments/spatial-mechanism-feasibility/support-calibration/protocol.md` and the earlier replay commands in the track's `reproduction.md`.
+- **Measurement coverage.** Both mechanisms met the 92-point count rule. Adaptive movers failed dependence coverage, and the isolated cadence pilot found no qualifying schedule. See the [coverage results](experiments/spatial-mechanism-feasibility/measurement-coverage/findings.md).
+- **Closed with failed benchmark validation.** The revised benchmark covered both archived mover cohorts, then missed the fresh labelled gates for axial shape matching and continuous connected recurrence. The fresh 32-trajectory-per-mechanism cohort stayed unopened. The spatial mechanism comparison remains unresolved and requires a separate protocol. See the [closeout](experiments/spatial-mechanism-feasibility/connected-stress/findings.md).
 
 ## Completed work on main
 

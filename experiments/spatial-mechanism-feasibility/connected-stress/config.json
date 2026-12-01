@@ -1,0 +1,17 @@
+{
+  "side": 48,
+  "count": 92,
+  "cadence": 8,
+  "frames": 64,
+  "wash_in": 256,
+  "turnover_attempt": 0.2,
+  "min_intensity": 0.8,
+  "intensity_carry": 0.5,
+  "motion_steps": [0.25, 0.16, 0.1, 0.07],
+  "min_match_accepts": 29,
+  "max_nonmatch_accepts": 3,
+  "nontriviality_floor": 0.003,
+  "regime_separation_floor": 0.004,
+  "seeds": {"development": 83013101, "shape": 83013201, "recurrence": 83013301,
+            "lattice": 83013401, "continuous": 83013402, "mechanisms": 83013501}
+}

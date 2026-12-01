@@ -1,0 +1,15 @@
+{
+  "side": 48,
+  "count": 92,
+  "support_fit": {"seed": 83011101, "records_per_field": 1536, "amplitude_scales": [0.75, 0.9, 1.04], "gain_bounds": [0.5, 2.0]},
+  "development": {"seed": 83011201, "blocks": 16},
+  "holdout": {"seed": 83011301, "blocks": 32},
+  "recurrence": {"seed": 83011401, "blocks": 32, "wash_in": 256},
+  "detector": {"cadence": 8, "frames": 64, "records": 32},
+  "motion_step": 0.5,
+  "turnover_attempt": 0.2,
+  "min_match_accepts": 29,
+  "max_nonmatch_accepts": 3,
+  "nontriviality_floor": 0.003,
+  "regime_separation_floor": 0.004
+}
