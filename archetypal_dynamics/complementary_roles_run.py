@@ -63,8 +63,11 @@ def check_config(config, ranges):
         raise ValueError("Invalid learner parameters")
     if validation["wilson_confidence_level"] != 0.95:
         raise ValueError("The scripted gates use 95% Wilson intervals")
-    if not validation["conditions"] or not set(validation["conditions"]) <= set(model.SCRIPTED_CONDITIONS):
+    conditions = validation["conditions"]
+    if not conditions or not set(conditions) <= set(model.SCRIPTED_CONDITIONS):
         raise ValueError("Unknown or empty set of scripted conditions")
+    if len(set(conditions)) != len(conditions):
+        raise ValueError("Scripted conditions must be unique")
     seed_intervals = sorted((seeds.start, seeds.stop) for seeds in ranges.values())
     if any(start < 0 or stop <= start for start, stop in seed_intervals):
         raise ValueError("Each stage needs nonnegative seeds and a positive budget")
