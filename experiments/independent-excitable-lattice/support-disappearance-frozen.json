@@ -1,0 +1,62 @@
+{
+  "frozen_at_utc": "2026-11-28T04:23:27.358786+00:00",
+  "baseline_commit": "6003a0c",
+  "side": 48,
+  "count": 92,
+  "frames": 256,
+  "epochs": [
+    [
+      0,
+      96
+    ],
+    [
+      96,
+      160
+    ],
+    [
+      160,
+      256
+    ]
+  ],
+  "retention": {
+    "lattice": 0.007982519432459683,
+    "movers": 0.3531725768626837
+  },
+  "previous_cross_support_threshold": 0.0032994135540713905,
+  "development_seed": 28201601,
+  "attribution_seed": 28201602,
+  "holdout_seed": 28201603,
+  "holdout_blocks": 32,
+  "min_match": 29,
+  "max_nonmatch": 3,
+  "limits": {
+    "presence": {
+      "threshold": 0.025753317254216503,
+      "gap": 0.04437172585314363,
+      "lower_q95": 0.0035674543276446855,
+      "upper_q10": 0.04793918018078832
+    },
+    "absence": {
+      "threshold": 0.006503731375844958,
+      "gap": 0.003778051788310868,
+      "lower_q95": 0.004614705481689524,
+      "upper_q10": 0.008392757270000393
+    },
+    "end_shape": {
+      "lattice": {
+        "threshold": 0.003406004952165866,
+        "gap": -0.0006573408930204212,
+        "lower_q95": 0.0037346753986760763,
+        "upper_q10": 0.003077334505655655
+      },
+      "movers": {
+        "threshold": 0.004806826378583238,
+        "gap": -0.0010467093038002912,
+        "lower_q95": 0.005330181030483383,
+        "upper_q10": 0.004283471726683092
+      }
+    }
+  },
+  "source_sha256": "25c6533ce5b44f3f67bc3e05647292d848def636b0dd23d80264235e4b67fb0c",
+  "development_sha256": "c5771e32d082b2afdee02f7fd379fdad49892484de2a689855c1299fc1a8518b"
+}

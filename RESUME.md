@@ -6,7 +6,7 @@ Checkpointed 2026-11-28. Branches are saved locally. This repository has no conf
 | --- | --- | --- |
 | `/home/samabenojar/projects/strange-archetypes` | `main` | Commit containing this file |
 | `/home/samabenojar/projects/strange-archetypes-002-social-roles` | `research/002-social-roles` | `0848732` |
-| `/home/samabenojar/projects/strange-archetypes-independent-excitable-lattice` | `research/independent-excitable-lattice` | `c7a3c83` |
+| `/home/samabenojar/projects/strange-archetypes/.research/closed/independent-excitable-lattice` | `research/independent-excitable-lattice` | `fd59600` (comparison) |
 | `/home/samabenojar/projects/strange-archetypes-spatial-mechanism-feasibility` | `research/spatial-mechanism-feasibility` | `dc230af` |
 
 ## Social Roles
@@ -18,9 +18,7 @@ Checkpointed 2026-11-28. Branches are saved locally. This repository has no conf
 
 ## Independent Excitable Lattice
 
-- **Feasibility and cadence work complete with failed gates.** The 184-point budget lacked enough complete lattice windows. At 92 points, dependence defeated the labelled screen. Wider spacing improved information per mover frame, and the frozen shape and recurrence candidate failed fresh validation.
-- **Support and disappearance study complete with a failed combined rule.** Conditional-distinct sampling accounted for more of the signed shift than grid placement in controlled renders. The Fourier power gate rejected all 384 continuous-persistence controls. Endpoint shape identity still missed returns and accepted a 90° two-dimensional replacement in 12/32 mover trials under both renderers.
-- **Next.** Review the recorded attribution and replacement failures in `experiments/independent-excitable-lattice/support-disappearance-results.md`. Keep the proposed mechanism comparison pending a separately frozen endpoint-identity assay and fresh labelled validation.
+- **Closed.** The frozen rule passed all 12 stationary synthetic holdout cells and missed five true returns on shape identity alone. On the small torus it called 12/12 excitable-lattice runs and 0/12 mover runs. Rigid transport also triggered the rule, so the comparison establishes a difference in Fourier coherence. Physical disappearance and broader equivalence remain unresolved. See the [closeout](experiments/independent-excitable-lattice/closeout.md).
 
 ## Spatial Mechanism Feasibility
 
@@ -40,7 +38,6 @@ cd /home/samabenojar/projects/strange-archetypes
 git worktree list
 git status --short --branch
 codex -C /home/samabenojar/projects/strange-archetypes-002-social-roles
-codex -C /home/samabenojar/projects/strange-archetypes-independent-excitable-lattice
 codex -C /home/samabenojar/projects/strange-archetypes-spatial-mechanism-feasibility
 ```
 

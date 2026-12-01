@@ -1,0 +1,211 @@
+{
+  "side": 48,
+  "sample_interval": 1.0,
+  "holdout_blocks_per_stratum": 32,
+  "min_match_accepts": 29,
+  "max_nonmatch_accepts": 3,
+  "configurations": {
+    "184": {
+      "frames": 128,
+      "threshold": 0.0032472496327168344,
+      "pilot_windows": [
+        [
+          128,
+          256
+        ],
+        [
+          256,
+          384
+        ],
+        [
+          512,
+          640
+        ]
+      ],
+      "holdout_seed": 28118401,
+      "holdout_summary": {
+        "axial": {
+          "lattice_match": {
+            "accepted_short": 28,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "continuous_match": {
+            "accepted_short": 28,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "cross_support_match": {
+            "accepted_short": 25,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "quadrature": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          },
+          "reversal": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          }
+        },
+        "diagonal": {
+          "lattice_match": {
+            "accepted_short": 23,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "continuous_match": {
+            "accepted_short": 24,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "cross_support_match": {
+            "accepted_short": 25,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "quadrature": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          },
+          "reversal": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          }
+        },
+        "two_dimensional": {
+          "lattice_match": {
+            "accepted_short": 29,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "continuous_match": {
+            "accepted_short": 31,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "cross_support_match": {
+            "accepted_short": 31,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "quadrature": {
+            "accepted_short": 1,
+            "accepted_full": 0,
+            "passed": true
+          },
+          "reversal": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          }
+        }
+      },
+      "synthetic_result_sha256": "44ccffaadc606f31b57c8dfa1d61debad12154e0f6a7d18dc5a00df1329f6759"
+    },
+    "92": {
+      "frames": 256,
+      "threshold": 0.0031464126262909595,
+      "pilot_windows": [
+        [
+          128,
+          384
+        ],
+        [
+          384,
+          640
+        ]
+      ],
+      "holdout_seed": 28109202,
+      "holdout_summary": {
+        "axial": {
+          "lattice_match": {
+            "accepted_short": 28,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "continuous_match": {
+            "accepted_short": 28,
+            "accepted_full": 31,
+            "passed": true
+          },
+          "cross_support_match": {
+            "accepted_short": 31,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "quadrature": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          },
+          "reversal": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          }
+        },
+        "diagonal": {
+          "lattice_match": {
+            "accepted_short": 31,
+            "accepted_full": 31,
+            "passed": true
+          },
+          "continuous_match": {
+            "accepted_short": 29,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "cross_support_match": {
+            "accepted_short": 28,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "quadrature": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          },
+          "reversal": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          }
+        },
+        "two_dimensional": {
+          "lattice_match": {
+            "accepted_short": 31,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "continuous_match": {
+            "accepted_short": 27,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "cross_support_match": {
+            "accepted_short": 32,
+            "accepted_full": 32,
+            "passed": true
+          },
+          "quadrature": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          },
+          "reversal": {
+            "accepted_short": 0,
+            "accepted_full": 0,
+            "passed": true
+          }
+        }
+      },
+      "synthetic_result_sha256": "6a6922e80e9113c137d7febd582fe3e51113e82d53be91a1d7ae1dcbf9826855"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "baseline_commit": "c7a3c83",
+  "development_seed": 28201701,
+  "holdout_seed": 28201702,
+  "blocks": 32,
+  "min_match": 29,
+  "max_nonmatch": 3,
+  "holdout_fields": {
+    "axial": [
+      [
+        0.485,
+        0.175
+      ],
+      null
+    ],
+    "diagonal": [
+      [
+        0.495,
+        0.167
+      ],
+      null
+    ],
+    "two_dimensional": [
+      [
+        0.35,
+        0.39,
+        0.17,
+        0.06
+      ],
+      [
+        [
+          1,
+          4
+        ],
+        0.53
+      ]
+    ]
+  },
+  "historical_freeze_sha256": "f011d311f95ea6677bc2bde2b8bad2fdeb42443215c74db8842a0044f1d5bd08",
+  "source_sha256": {
+    "lattice_endpoint_identity.py": "a6a41afdae0717dd301d2af0556960dccd73786e20d63075e6035080791489bb",
+    "lattice_support.py": "2c3d94f2597bd48b9389c6c73507844702f431fd32293c2fe972626f014d3c46",
+    "lattice_bispectrum.py": "429ba3a0ebff8c8b63d142c4742b8d50602b3f8fe81c8085425d91e42974df32",
+    "lattice_recurrence.py": "f5c343d1bc5d65eeff1254d8262a3836ca339cef2f1fb33c5581371731830f11"
+  },
+  "development_sha256": "8ed66d4974a153388292a6054152b81ba3813b27744045c82d1fa88df9283693",
+  "limits": {
+    "lattice": {
+      "threshold": 0.0019070676722020177,
+      "gap": 0.0007583976035904112,
+      "lower_q95": 0.001527868870406812,
+      "upper_q10": 0.0022862664739972233
+    },
+    "movers": {
+      "threshold": 0.00215770480419484,
+      "gap": 0.0002427209431563786,
+      "lower_q95": 0.0020363443326166506,
+      "upper_q10": 0.0022790652757730292
+    }
+  }
+}

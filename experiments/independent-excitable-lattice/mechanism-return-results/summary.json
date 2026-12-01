@@ -1,0 +1,548 @@
+{
+  "by_mechanism": {
+    "lattice": {
+      "native_counts": [
+        133,
+        344
+      ],
+      "by_start": {
+        "uniform": {
+          "records": 4,
+          "scorable": 4,
+          "called": 4,
+          "both_endpoints_present": 4,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 3,
+          "gates": {
+            "early_present": 4,
+            "late_present": 4,
+            "gap_absent": 4,
+            "shape_matches": 4
+          },
+          "score_ranges": {
+            "early_power": [
+              0.03295586359758812,
+              0.038641144870372846
+            ],
+            "late_power": [
+              0.03450174521400173,
+              0.03962800880876236
+            ],
+            "coherent_gap_power": [
+              0.00020085494130333453,
+              0.002882194796028831
+            ],
+            "within_frame_gap_power": [
+              0.020987396719741605,
+              0.04310039231155453
+            ],
+            "shape_distance": [
+              5.721888084212017e-06,
+              3.65459538562678e-05
+            ]
+          }
+        },
+        "compact": {
+          "records": 4,
+          "scorable": 4,
+          "called": 4,
+          "both_endpoints_present": 4,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 4,
+          "gates": {
+            "early_present": 4,
+            "late_present": 4,
+            "gap_absent": 4,
+            "shape_matches": 4
+          },
+          "score_ranges": {
+            "early_power": [
+              0.031514138723659844,
+              0.04006246436069849
+            ],
+            "late_power": [
+              0.03149023826026769,
+              0.03658289558448318
+            ],
+            "coherent_gap_power": [
+              -0.0009650003823268405,
+              0.0027038299094345806
+            ],
+            "within_frame_gap_power": [
+              0.03046111694060209,
+              0.0423526636949516
+            ],
+            "shape_distance": [
+              1.0475164387738272e-05,
+              1.9494260076802142e-05
+            ]
+          }
+        },
+        "dispersed": {
+          "records": 4,
+          "scorable": 4,
+          "called": 4,
+          "both_endpoints_present": 4,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 3,
+          "gates": {
+            "early_present": 4,
+            "late_present": 4,
+            "gap_absent": 4,
+            "shape_matches": 4
+          },
+          "score_ranges": {
+            "early_power": [
+              0.03433426874193626,
+              0.039481837755236435
+            ],
+            "late_power": [
+              0.03239021158704352,
+              0.04139353953018083
+            ],
+            "coherent_gap_power": [
+              0.0007074744133714134,
+              0.003001156438216517
+            ],
+            "within_frame_gap_power": [
+              0.024360128329417384,
+              0.04226105612878264
+            ],
+            "shape_distance": [
+              1.2103197490386184e-05,
+              5.679837445208891e-05
+            ]
+          }
+        }
+      },
+      "controls": {
+        "native": {
+          "records": 12,
+          "scorable": 12,
+          "called": 12,
+          "both_endpoints_present": 12,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 10,
+          "gates": {
+            "early_present": 12,
+            "late_present": 12,
+            "gap_absent": 12,
+            "shape_matches": 12
+          },
+          "score_ranges": {
+            "early_power": [
+              0.031514138723659844,
+              0.04006246436069849
+            ],
+            "late_power": [
+              0.03149023826026769,
+              0.04139353953018083
+            ],
+            "coherent_gap_power": [
+              -0.0009650003823268405,
+              0.003001156438216517
+            ],
+            "within_frame_gap_power": [
+              0.020987396719741605,
+              0.04310039231155453
+            ],
+            "shape_distance": [
+              5.721888084212017e-06,
+              5.679837445208891e-05
+            ]
+          }
+        },
+        "uniform": {
+          "records": 12,
+          "scorable": 12,
+          "called": 0,
+          "both_endpoints_present": 0,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 0,
+          "gates": {
+            "early_present": 0,
+            "late_present": 0,
+            "gap_absent": 12,
+            "shape_matches": 12
+          },
+          "score_ranges": {
+            "early_power": [
+              -0.0034050640915645742,
+              0.0003832961312883339
+            ],
+            "late_power": [
+              -0.004046285447457704,
+              0.0006061572368768601
+            ],
+            "coherent_gap_power": [
+              1.826329860879467e-05,
+              0.005377746885186777
+            ],
+            "within_frame_gap_power": [
+              -0.010629975495217157,
+              -9.647854382191816e-05
+            ],
+            "shape_distance": [
+              6.26457397591249e-06,
+              6.080518447161852e-05
+            ]
+          }
+        },
+        "static": {
+          "records": 12,
+          "scorable": 12,
+          "called": 0,
+          "both_endpoints_present": 6,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 0,
+          "gates": {
+            "early_present": 6,
+            "late_present": 6,
+            "gap_absent": 0,
+            "shape_matches": 12
+          },
+          "score_ranges": {
+            "early_power": [
+              -0.009604752104872629,
+              0.18296979065524807
+            ],
+            "late_power": [
+              -0.009604752104872629,
+              0.18296979065524807
+            ],
+            "coherent_gap_power": [
+              0.03397790824409336,
+              0.2244592494524737
+            ],
+            "within_frame_gap_power": [
+              -0.009604752104872627,
+              0.18296979065524807
+            ],
+            "shape_distance": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "transport": {
+          "records": 12,
+          "scorable": 12,
+          "called": 6,
+          "both_endpoints_present": 6,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 6,
+          "gates": {
+            "early_present": 6,
+            "late_present": 6,
+            "gap_absent": 12,
+            "shape_matches": 12
+          },
+          "score_ranges": {
+            "early_power": [
+              -0.009604752104872629,
+              0.18296979065524807
+            ],
+            "late_power": [
+              -0.009604752104872629,
+              0.18296979065524807
+            ],
+            "coherent_gap_power": [
+              -0.007694688890364506,
+              0.0016417936921658848
+            ],
+            "within_frame_gap_power": [
+              -0.009604752104872556,
+              0.18296979065524804
+            ],
+            "shape_distance": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "movers": {
+      "native_counts": [
+        461,
+        461
+      ],
+      "by_start": {
+        "uniform": {
+          "records": 4,
+          "scorable": 4,
+          "called": 0,
+          "both_endpoints_present": 4,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 0,
+          "gates": {
+            "early_present": 4,
+            "late_present": 4,
+            "gap_absent": 0,
+            "shape_matches": 1
+          },
+          "score_ranges": {
+            "early_power": [
+              0.15819126299970146,
+              0.19286378366676016
+            ],
+            "late_power": [
+              0.1351574549906684,
+              0.1597043366603876
+            ],
+            "coherent_gap_power": [
+              0.058856969339566974,
+              0.209128331993334
+            ],
+            "within_frame_gap_power": [
+              0.11773235872013536,
+              0.2748049095880296
+            ],
+            "shape_distance": [
+              0.0009764566212661046,
+              0.002938708021098306
+            ]
+          }
+        },
+        "compact": {
+          "records": 4,
+          "scorable": 4,
+          "called": 0,
+          "both_endpoints_present": 4,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 0,
+          "gates": {
+            "early_present": 4,
+            "late_present": 4,
+            "gap_absent": 0,
+            "shape_matches": 2
+          },
+          "score_ranges": {
+            "early_power": [
+              0.1337162069270003,
+              0.17854869744721422
+            ],
+            "late_power": [
+              0.13904017323827497,
+              0.16068046864615776
+            ],
+            "coherent_gap_power": [
+              0.03604928956023239,
+              0.13715124254307554
+            ],
+            "within_frame_gap_power": [
+              0.11157060691219337,
+              0.1773886289743398
+            ],
+            "shape_distance": [
+              0.0011211408809139523,
+              0.002286717184886784
+            ]
+          }
+        },
+        "dispersed": {
+          "records": 4,
+          "scorable": 4,
+          "called": 0,
+          "both_endpoints_present": 4,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 0,
+          "gates": {
+            "early_present": 4,
+            "late_present": 4,
+            "gap_absent": 0,
+            "shape_matches": 2
+          },
+          "score_ranges": {
+            "early_power": [
+              0.15606299406942128,
+              0.21311734202657942
+            ],
+            "late_power": [
+              0.1363488598381332,
+              0.16372607390387808
+            ],
+            "coherent_gap_power": [
+              0.07969634706513658,
+              0.1272207641163643
+            ],
+            "within_frame_gap_power": [
+              0.13635863985342053,
+              0.1788317729876137
+            ],
+            "shape_distance": [
+              0.0015511468105855867,
+              0.0037837244700797876
+            ]
+          }
+        }
+      },
+      "controls": {
+        "native": {
+          "records": 12,
+          "scorable": 12,
+          "called": 0,
+          "both_endpoints_present": 12,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 0,
+          "gates": {
+            "early_present": 12,
+            "late_present": 12,
+            "gap_absent": 0,
+            "shape_matches": 5
+          },
+          "score_ranges": {
+            "early_power": [
+              0.1337162069270003,
+              0.21311734202657942
+            ],
+            "late_power": [
+              0.1351574549906684,
+              0.16372607390387808
+            ],
+            "coherent_gap_power": [
+              0.03604928956023239,
+              0.209128331993334
+            ],
+            "within_frame_gap_power": [
+              0.11157060691219337,
+              0.2748049095880296
+            ],
+            "shape_distance": [
+              0.0009764566212661046,
+              0.0037837244700797876
+            ]
+          }
+        },
+        "uniform": {
+          "records": 12,
+          "scorable": 12,
+          "called": 0,
+          "both_endpoints_present": 0,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 0,
+          "gates": {
+            "early_present": 0,
+            "late_present": 0,
+            "gap_absent": 12,
+            "shape_matches": 12
+          },
+          "score_ranges": {
+            "early_power": [
+              -0.001055526223945299,
+              0.002325851881179955
+            ],
+            "late_power": [
+              -0.002558023694165804,
+              0.0014293156898322367
+            ],
+            "coherent_gap_power": [
+              -0.0005170755522316033,
+              0.00038493858987598707
+            ],
+            "within_frame_gap_power": [
+              -0.004769054351640843,
+              0.0036951293969306196
+            ],
+            "shape_distance": [
+              4.47850443032492e-07,
+              2.326497402419369e-06
+            ]
+          }
+        },
+        "static": {
+          "records": 12,
+          "scorable": 12,
+          "called": 0,
+          "both_endpoints_present": 9,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 0,
+          "gates": {
+            "early_present": 9,
+            "late_present": 9,
+            "gap_absent": 0,
+            "shape_matches": 12
+          },
+          "score_ranges": {
+            "early_power": [
+              -0.014197552029712597,
+              0.2500597649867484
+            ],
+            "late_power": [
+              -0.014197552029712597,
+              0.2500597649867484
+            ],
+            "coherent_gap_power": [
+              0.029435030057566876,
+              0.2908199849325445
+            ],
+            "within_frame_gap_power": [
+              -0.0141975520297126,
+              0.2500597649867484
+            ],
+            "shape_distance": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "transport": {
+          "records": 12,
+          "scorable": 12,
+          "called": 9,
+          "both_endpoints_present": 9,
+          "coherence_gap_with_within_frame_power_above_presence_floor": 9,
+          "gates": {
+            "early_present": 9,
+            "late_present": 9,
+            "gap_absent": 12,
+            "shape_matches": 12
+          },
+          "score_ranges": {
+            "early_power": [
+              -0.014197552029712597,
+              0.2500597649867484
+            ],
+            "late_power": [
+              -0.014197552029712597,
+              0.2500597649867484
+            ],
+            "coherent_gap_power": [
+              -0.010520310030090392,
+              0.001270911619274132
+            ],
+            "within_frame_gap_power": [
+              -0.0141975520297126,
+              0.25005976498674826
+            ],
+            "shape_distance": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "paired_blocks": [
+    {
+      "block": 0,
+      "called_by_mechanism": {
+        "lattice": 3,
+        "movers": 0
+      },
+      "movers_minus_lattice_fraction": -1.0
+    },
+    {
+      "block": 1,
+      "called_by_mechanism": {
+        "lattice": 3,
+        "movers": 0
+      },
+      "movers_minus_lattice_fraction": -1.0
+    },
+    {
+      "block": 2,
+      "called_by_mechanism": {
+        "lattice": 3,
+        "movers": 0
+      },
+      "movers_minus_lattice_fraction": -1.0
+    },
+    {
+      "block": 3,
+      "called_by_mechanism": {
+        "lattice": 3,
+        "movers": 0
+      },
+      "movers_minus_lattice_fraction": -1.0
+    }
+  ]
+}
