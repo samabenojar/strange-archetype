@@ -1,0 +1,21 @@
+{
+  "candidate_sha256": "26fe41e2a00e7e67285619db7fa4e117a2539298acbde282a6cf0e0687f233e3",
+  "candidate": {
+    "measurement": "spatial:1",
+    "sign": 1
+  },
+  "confirmation_sha256": "d0662b5bfa87e294df78617ad1fab4c2cf1fbf28d28298d164ae2f588b1bc115",
+  "families": {
+    "bernoulli": {
+      "recognized": 32,
+      "runs": 32,
+      "lower_97_5_percent": 0.8911188393206471
+    },
+    "fixed_count": {
+      "recognized": 32,
+      "runs": 32,
+      "lower_97_5_percent": 0.8911188393206471
+    }
+  },
+  "outcome": "confirmed recurrence"
+}
