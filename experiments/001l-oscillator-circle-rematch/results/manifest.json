@@ -1,0 +1,16 @@
+{
+  "protocol": "d1a285d54ae38358702c1102e24bfce1156523ddb17090ff0b3fbe2cfe300a0d",
+  "source": "b5b2b4db9f5c09199b48fad00b926c022069905590d8c9e43cb2d8679e5cbf97",
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "longdouble_bits": 64,
+  "artifacts": {
+    "block-scores.npz": "c33f3a313b412229ad348282e82d0bbabd5c3a0e493cd1c8c0c77080fdec5810",
+    "challenge-starts.npz": "9003e2622eb01a2c8d4338cbce97142343099fe0f8c423ea7b607e268911f391",
+    "curves.npz": "e18917cee66bb6ca43c1189d2562c4e03050e3770fe41376d83793e76ac55ab9",
+    "natural-validation.npz": "8dee24fb18278e934dab7eabd904ffff92c883c54896c8725b81a8ecb9499128",
+    "primary.json": "66fbc55188309fe0caaa79e5868f975138e3412eef1bbd1ac3eafe62d32df9aa",
+    "probe-responses.npz": "b677b4502320ed0c4080bbd077e8660fa1e2f88fa2485c59c54ece5366276518",
+    "validation.json": "ebf9151e4a0c9d6a836752e3cc100917bfce3c220f116476fd3a0ed0600a76ff"
+  }
+}

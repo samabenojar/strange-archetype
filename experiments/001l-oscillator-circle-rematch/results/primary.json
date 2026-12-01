@@ -1,0 +1,67 @@
+{
+  "seed": 4171800569,
+  "blocks": 1024,
+  "phases": 16,
+  "steps": 1024,
+  "unique_innovations": true,
+  "innovations_sha256": "2a7dd1d43aac39e6b7f116d3e7dee218ea8339ef1f3e56cab4313b1663127044",
+  "checks": {
+    "candidate": {
+      "gates": {
+        "kick": true,
+        "zero_kick": true,
+        "precision": true,
+        "finite": true
+      },
+      "precision": {
+        "valid": true,
+        "state_max": 1.2689857302981833e-13,
+        "eligible_equal": true,
+        "clamp_equal": true
+      }
+    },
+    "revised": {
+      "gates": {
+        "kick": true,
+        "zero_kick": true,
+        "precision": true,
+        "finite": true,
+        "positive_radii": true
+      },
+      "precision": {
+        "valid": true,
+        "state_max": 1.1284544262565865e-13,
+        "eligible_equal": true,
+        "positive_radii": true
+      }
+    }
+  },
+  "primary": {
+    "decision": "equivalence",
+    "intervals": {
+      "contrast": {
+        "mean": 0.03671363684173427,
+        "lower": 0.01741869651175707,
+        "upper": 0.05588064299361343,
+        "sd": 0.25643666130905196
+      },
+      "candidate_amplitude": {
+        "mean": 0.022567465963487878,
+        "lower": 0.021833792352337525,
+        "upper": 0.023312295390201427,
+        "sd": 0.009863342105670438
+      },
+      "revised_amplitude": {
+        "mean": 0.011447094603939351,
+        "lower": 0.010994293172321092,
+        "upper": 0.011906594118982948,
+        "sd": 0.0060955491785188295
+      }
+    },
+    "minimum_eligibility": {
+      "candidate": 0.9974365234375,
+      "joint": 0.9974365234375
+    },
+    "failed_gates": []
+  }
+}
