@@ -1,0 +1,66 @@
+{
+  "task": {
+    "agents_per_pair": 2,
+    "rounds": 1000,
+    "actions": ["A", "B"],
+    "cost_per_action": 1,
+    "gross_reward_per_agent": {
+      "joint_production": {
+        "different_actions": 3,
+        "same_action": 0
+      },
+      "control": {
+        "different_actions": 1.5,
+        "same_action": 1.5
+      }
+    }
+  },
+  "learner": {
+    "initial_action_value": 0,
+    "softmax_temperature": 0.25,
+    "learning_rate": 0.1,
+    "random_bit_generator": "PCG64",
+    "match_action_uniforms_across_arms": true
+  },
+  "measurement": {
+    "windows_1_indexed_inclusive": [[801, 900], [901, 1000]],
+    "minimum_assigned_action_fraction_inclusive": 0.8
+  },
+  "validation": {
+    "conditions": [
+      "fixed_ab",
+      "fixed_ba",
+      "noisy_ab",
+      "noisy_ba",
+      "alternating",
+      "independent_fair"
+    ],
+    "noisy_specialist_assignment_probability": 0.9,
+    "development": {
+      "seed_base": 310000,
+      "pairs_per_condition": 2500
+    },
+    "holdout": {
+      "seed_base": 320000,
+      "pairs_per_condition": 2500
+    },
+    "seed_stride_per_condition": 100000,
+    "wilson_confidence_level": 0.95,
+    "positive_lower_bound_strictly_above": 0.9,
+    "negative_upper_bound_strictly_below": 0.05
+  },
+  "comparison": {
+    "development": {
+      "seed_base": 330000,
+      "pairs_per_arm": 256,
+      "minimum_observed_rate_difference_inclusive": 0.1
+    },
+    "confirmation": {
+      "seed_base": 340000,
+      "pairs_per_arm": 1024,
+      "minimum_observed_rate_difference_inclusive": 0.1,
+      "discordant_fraction_clopper_pearson_confidence_level": 0.975,
+      "paired_interval_lower_bound_strictly_above": 0
+    }
+  }
+}
