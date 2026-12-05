@@ -1,0 +1,26 @@
+{
+  "training_rounds": 800,
+  "partner_reliability": 0.9,
+  "challenge_rounds": 200,
+  "primary_rounds": 25,
+  "prechange_rounds": 8,
+  "late_rounds": 50,
+  "development": {
+    "seed": 390000,
+    "blocks": 128,
+    "candidates": [[100, 10, 12], [100, 5, 12], [100, 20, 12], [200, 10, 12], [100, 10, 8], [100, 10, 16]],
+    "slow_reversal_failure_range": [5, 22],
+    "minimum_late_production": 0.82,
+    "minimum_prechange_production": 0.55,
+    "minimum_absolute_gap_difference": 0.15,
+    "minimum_absolute_level_difference": 0.1
+  },
+  "confirmation": {
+    "seed": 391000,
+    "blocks": 768,
+    "bootstrap_seed": 392000,
+    "bootstrap_draws": 10000,
+    "minimum_reversal_benefit": 1.0,
+    "maximum_unchanged_cost": 1.0
+  }
+}
