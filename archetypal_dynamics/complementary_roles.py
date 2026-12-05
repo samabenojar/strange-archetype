@@ -48,15 +48,32 @@ def action_uniforms(seeds: Sequence[int], rounds: int) -> np.ndarray:
 def learner_actions(
     uniforms: np.ndarray, learner: dict, different_payoff: float, same_payoff: float,
 ) -> np.ndarray:
-    """Learn from each pair's simultaneous choices and their resulting payoff."""
-    pairs, rounds, _ = uniforms.shape
-    values = np.full((pairs, 2, 2), learner["initial_action_value"], dtype=float)
+    """Learn from fresh values and return the action histories."""
+    actions, _ = learn_pairs(uniforms, learner, different_payoff, same_payoff)
+    return actions
+
+
+def learn_pairs(
+    uniforms: np.ndarray,
+    learner: dict,
+    different_payoff: float,
+    same_payoff: float,
+    initial_values: np.ndarray | None = None,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Return actions and terminal values for each pair's two agents."""
+    pairs = uniforms.shape[0]
+    if initial_values is None:
+        values = np.full((pairs, 2, 2), learner["initial_action_value"], dtype=float)
+    else:
+        values = np.array(initial_values, dtype=float, copy=True)
+        if values.shape != (pairs, 2, 2):
+            raise ValueError("Initial values must contain two actions for each agent in each pair")
     actions = np.empty(uniforms.shape, dtype=np.uint8)
     pair_index = np.arange(pairs)[:, None]
     agent_index = np.arange(2)
     temperature = learner["softmax_temperature"]
     learning_rate = learner["learning_rate"]
-    for round_index in range(rounds):
+    for round_index in range(uniforms.shape[1]):
         log_odds = (values[:, :, 0] - values[:, :, 1]) / temperature
         probability_a = np.exp(-np.logaddexp(0, -log_odds))
         chosen = (uniforms[:, round_index] >= probability_a).astype(np.uint8)
@@ -64,7 +81,7 @@ def learner_actions(
         payoff = np.where(chosen[:, 0] != chosen[:, 1], different_payoff, same_payoff)
         old = values[pair_index, agent_index, chosen]
         values[pair_index, agent_index, chosen] = old + learning_rate * (payoff[:, None] - old)
-    return actions
+    return actions, values
 
 
 def scripted_actions(condition: str, seeds: Sequence[int], rounds: int, accuracy: float) -> np.ndarray:
