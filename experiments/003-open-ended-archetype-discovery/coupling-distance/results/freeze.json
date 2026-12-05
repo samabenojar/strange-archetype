@@ -1,0 +1,29 @@
+{
+  "protocol_commit": "f4e7f42863d74bd846ad1269e89995426d65d563",
+  "source_hashes": {
+    "experiments/003-open-ended-archetype-discovery/coupling-distance/protocol.md": "5a298cfae0b49957f8bceeddd112602bdf8e72933ac45d915a17360da67a62a4",
+    "experiments/003-open-ended-archetype-discovery/coupling-distance/config.json": "731522413d200595e8bb865f2116a6aff38d1fa3295a26ee9cf6aecdba7b47bd",
+    "experiments/003-open-ended-archetype-discovery/config.json": "f4ab2acc4dc0cdb3081e1af93a9691cd06a5b4949a1489b6822de50d3df66252",
+    "archetypal_dynamics/lattice_coupling_distance.py": "e59098b1cd94381b32c465dd31f24c261eaf6e9e90aeec47a30a1d2c6517cd37",
+    "archetypal_dynamics/lattice_coupling_intervention.py": "6472d8328e52610941d81efddc6cfa936d9670351e5dbe448f44eda410e8b61e",
+    "archetypal_dynamics/lattice_discovery.py": "2e51dba772eafc647a8ccfbd90ff0fc2f5e8cba052641c0d941ac3c4204f97bc",
+    "archetypal_dynamics/lattice_discovery_metrics.py": "4f0f40dc2511c28db8250e7fa7587f757f90899a8795454cdbbe7dad74a5fccc",
+    "archetypal_dynamics/lattice_pilot.cpp": "baa05dcd7df87282eaaa90c46ce6f17b72bbcb6ae82bceb852c6a118365c2aae",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82"
+  },
+  "frozen_at_utc": "2026-12-05T05:30:23.862074+00:00",
+  "binary_sha256": "33a0527ec967d36ed34198dc328960a0e4d1264adebdffc68b46b3187a985ef1",
+  "validation": {
+    "toy_side": 9,
+    "toy_pairs": [
+      1,
+      2,
+      2
+    ],
+    "distance_1_archives_verified": 64
+  },
+  "calibration_sha256": "75c8c8f47936bae8b9097404b5a3a21e18f58afddeb0dc7af6b530c12736e33f",
+  "matched_drive": 0.26684882506592184,
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "numpy": "2.5.5"
+}
