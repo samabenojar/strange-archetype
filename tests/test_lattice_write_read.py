@@ -88,4 +88,3 @@ int main() {
         self.assertEqual(analyze(-1, 0)["selection"], {"delay":20, "direction":-1})
         self.assertIsNone(analyze(0, 0)["selection"])
         self.assertIsNone(analyze(1, 1)["selection"])
-
