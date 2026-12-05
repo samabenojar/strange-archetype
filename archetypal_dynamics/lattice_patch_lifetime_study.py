@@ -4,6 +4,7 @@ import argparse
 from collections import Counter
 import gzip
 import hashlib
+from io import BytesIO
 import json
 from pathlib import Path
 
@@ -52,13 +53,14 @@ def verify_archive(fields):
             raise ValueError(f"Unexpected confirmation record for {key}")
         path = fields / filename
         checksum = record["active_fields_sha256"]
-        if digest(path) != checksum:
+        payload = path.read_bytes()
+        if hashlib.sha256(payload).hexdigest() != checksum:
             raise ValueError(f"{path}: does not match the recorded field digest")
-        with np.load(path, allow_pickle=False) as archive:
+        with np.load(BytesIO(payload), allow_pickle=False) as archive:
             packed = archive["active_bits"]
         if packed.shape != shape or packed.dtype != np.uint8:
             raise ValueError(f"{path}: expected uint8 active_bits with shape {shape}")
-        records[key] = (path, packed, checksum)
+        records[key] = (packed, checksum)
     if expected != records.keys():
         raise ValueError(f"Missing confirmation runs: {sorted(expected - records.keys())}")
     return config, records_digest, records
@@ -150,7 +152,7 @@ def run_study(fields, out):
     sampling = config["sampling"]
     runs = []
     examples = {}
-    for (family, seed), (_, packed, checksum) in sorted(records.items()):
+    for (family, seed), (packed, checksum) in sorted(records.items()):
         example_indices = EXAMPLE_FRAMES if family not in examples else ()
         frames = np.unpackbits(packed, axis=1, count=side**2).reshape(-1, side, side)
         tracks, labels = track_patches(frames, example_indices)
@@ -191,7 +193,7 @@ def main():
             config, checksum, records = verify_archive(args.fields)
             print(json.dumps({"confirmation_sha256": checksum, "verified_runs": len(records),
                               "sampling": config["sampling"],
-                              "field_shape": list(next(iter(records.values()))[1].shape)}))
+                              "field_shape": list(next(iter(records.values()))[0].shape)}))
         else:
             run_study(args.fields, args.out)
     except (OSError, ValueError) as exc:

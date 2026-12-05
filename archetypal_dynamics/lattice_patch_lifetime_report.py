@@ -6,6 +6,7 @@ from matplotlib.figure import Figure
 from matplotlib.ticker import PercentFormatter
 import numpy as np
 
+GROUP_LABELS = {"multi_site": "Multi-site", "singleton": "Singleton"}
 FAMILY_LABELS = {"bernoulli": "Bernoulli", "fixed_count": "Fixed count"}
 
 
@@ -45,13 +46,17 @@ def write_survival(path, sampling, summaries):
         axes, (("multi_site", "Born with at least two sites"), ("singleton", "Born as a singleton")),
         strict=True,
     ):
-        for (family, groups), color in zip(summaries.items(), ("#146a79", "#b25422"), strict=True):
+        styles = (("#146a79", "-", "o"), ("#b25422", "--", "s"))
+        for (family, groups), (color, linestyle, marker) in zip(
+            summaries.items(), styles, strict=True,
+        ):
             curve = groups[group]["survival"]
             frames = [row["frames_at_least"] for row in curve if row["frames_at_least"] <= 8]
             values = [row["probability"] for row in curve[:len(frames)]]
             intervals = [row["ci95"] for row in curve[:len(frames)]]
             lower, upper = zip(*intervals, strict=True)
-            ax.step(frames, values, where="post", marker="o", ms=3, color=color,
+            ax.step(frames, values, where="post", marker=marker, ms=4, color=color,
+                    linestyle=linestyle, markerfacecolor="white",
                     label=FAMILY_LABELS[family])
             ax.fill_between(frames, lower, upper, step="post", color=color, alpha=0.22)
         ax.set(title=title, xticks=range(1, 9), ylim=(-0.025, 1.04),
@@ -67,6 +72,12 @@ def write_survival(path, sampling, summaries):
     axes[0].set_ylabel("Tracks seen for at least this long")
     axes[1].legend(frameon=False)
     figure.savefig(path, dpi=160)
+
+
+def format_percent(probability):
+    if 0 < probability < 0.001:
+        return f"{100 * probability:.3g}%"
+    return f"{probability:.2%}"
 
 
 def write_report(out, sampling, runs, summaries, examples, example_frames, follow_up):
@@ -99,7 +110,8 @@ def write_report(out, sampling, runs, summaries, examples, example_frames, follo
                     continue
                 row = curve[length - 1]
                 lo, hi = row["ci95"]
-                cells.append(f"{row['probability']:.2%} [{lo:.2%}, {hi:.2%}]")
+                estimate = format_percent(row["probability"])
+            cells.append(f"{estimate} [{format_percent(lo)}, {format_percent(hi)}]")
         lines.append(f"| {length} | {(length - 1) * cadence:g} | " + " | ".join(cells) + " |")
     lines += [
         "", "| Start | First patch | Median | 90th percentile | 99th percentile | Longest seen |",
@@ -110,7 +122,7 @@ def write_report(out, sampling, runs, summaries, examples, example_frames, follo
             lengths = [*stats["quantiles_frames"].values(), stats["largest_observed_frames"]]
             cells = ["Unsupported" if n is None else f"{n} ({(n - 1) * cadence:g})"
                      for n in lengths]
-            lines.append(f"| {FAMILY_LABELS[family]} | {group.replace('_', ' ')} | "
+            lines.append(f"| {FAMILY_LABELS[family]} | {GROUP_LABELS[group]} | "
                          + " | ".join(cells) + " |")
     lines += [
         "", "Lengths are given in frames, with the observed simulation-time span in parentheses.",
@@ -126,14 +138,15 @@ def write_report(out, sampling, runs, summaries, examples, example_frames, follo
             values = [stats["counts"].get(end, 0)
                       for end in ("no overlap", "ambiguous overlap", "window")]
             cells = " | ".join(f"{count:,}" for count in [*values, initial_count, throughout])
-            lines.append(f"| {FAMILY_LABELS[family]} | {group.replace('_', ' ')} | {cells} |")
+            lines.append(f"| {FAMILY_LABELS[family]} | {GROUP_LABELS[group]} | {cells} |")
     lines += [
         "", "![Selected consecutive patch examples, aligned on frame 32](examples.png)", "",
         "Each row follows the patch selected at frame 32 by the frozen size and tie rule.",
         "Teal follows its track ID. Orange in frame 33 marks any new patches that share",
         "sites with a selected patch whose track ended. Gray shows the other active sites.",
-        "", "A length of one frame means the patch has no unambiguous continuation into",
-        "the next recorded frame. Events within the one-unit interval are unresolved.",
+        "", "A track that ends after one frame has no unambiguous continuation into the next",
+        "recorded frame. Tracks still present in the final frame have an unknown end.",
+        "Events within a one-unit interval are unresolved.",
         "Fast transport with no shared site and a nearby replacement receive the same",
         "treatment. A one-to-one overlap can also hide a replacement, a site turning",
         "off and on, or a split followed by a reunion between observations. The estimate",
