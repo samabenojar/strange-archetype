@@ -1,0 +1,17 @@
+{
+  "learner": {
+    "initial_action_value": 0.0, "softmax_temperature": 0.25, "learning_rate": 0.1,
+    "success_payoff": 2.0, "failure_payoff": -1.0
+  },
+  "sweeps": 1024, "late_sweeps": 256,
+  "discovery": {"sizes": [32], "schedules": ["uniform"], "rings": 48, "seed": 742001},
+  "confirmation": {"sizes": [32, 64], "schedules": ["uniform", "balanced"], "rings": 96, "seed": 742002},
+  "recognition": {
+    "single_fraction": 0.75, "fixed_modal_fraction": 0.90, "moving_modal_ceiling": 0.75,
+    "moving_min_sites": 3, "moving_min_neighbor_moves": 4,
+    "diffuse_fraction": 0.75, "diffuse_flips_per_sweep": 0.25
+  },
+  "discovery_gate_rings": 32,
+  "confirmation_min_rate": 0.5,
+  "localization_permutations": 9999
+}
