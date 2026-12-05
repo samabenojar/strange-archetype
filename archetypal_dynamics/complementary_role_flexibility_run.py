@@ -17,6 +17,8 @@ from .lattice_discovery import digest, read_json, write_json
 STUDY = Path("experiments/complementary-role-flexibility-specialization")
 ORIGINAL = Path("experiments/complementary-role-specialization/config.json")
 SOURCES = (STUDY / "config.json", STUDY / "protocol.md", ORIGINAL, Path("uv.lock"),
+           Path("archetypal_dynamics/complementary_roles.py"),
+           Path("archetypal_dynamics/lattice_discovery.py"),
            *(Path("archetypal_dynamics") / f"complementary_role_flexibility{suffix}.py"
              for suffix in ("", "_metrics", "_run")))
 

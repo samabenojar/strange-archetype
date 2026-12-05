@@ -21,6 +21,7 @@ def metrics(result, config):
                 "training_favored_choice": (trained.choices == favored).mean(axis=1),
                 "prechange_production": trained.production[:, -prechange:].mean(axis=1),
                 "gap": trained.values[blocks, terminal] - trained.values[blocks, 1 - terminal],
+                "absolute_gap": np.abs(trained.values[:, 0] - trained.values[:, 1]),
                 "level": trained.values.mean(axis=1),
             }
             curves[endpoint][history] = {}

@@ -26,17 +26,17 @@ alternating schedules start by favoring the opposite role. This mirrors the
 roles and action labels across equal numbers of independent blocks. Within
 each block train fresh copies from the same initial state with shared focal
 uniforms and reliability draws. Every alternating history divides its two
-400-round budgets into (400/m) regimes per role, where (m) is nominal
+400-round budgets into `400 / m` regimes per role, where `m` is the nominal
 length. For matched endpoints reserve the last favored regime at length
-(L), spreading the remaining budget over the other regimes for that role.
+`L`, spreading the remaining budget over the other regimes for that role.
 For natural endpoints spread the full 400 rounds across each role's regimes.
 The budget base lengths differ by at most one round before jitter. Randomly
-permute signed offsets formed as pairs ((+x,-x)), drawing independent
-integer (x) from ([0,lfloor m/3floor]) and adding a zero for an odd
+permute signed offsets in pairs `(+x, -x)`, drawing each integer `x` uniformly
+from zero through one third of `m` rounded down, and add a zero for an odd
 number of variable regimes. Base lengths are also randomly permuted. This
 preserves exact exposure while randomizing the transition times. The final
 matched regime follows an opposite regime, so its uninterrupted duration is
-exactly (L). Both endpoint versions have 800 rounds and share the random
+exactly `L`. Both endpoint versions have 800 rounds and share the random
 quantiles for the learner and partner.
 
 The shuffled diagnostic is a uniform round-level permutation of the 800
@@ -76,8 +76,11 @@ rounds 151–200, training-wide production and proficiency in the last eight
 training rounds. Report the training-wide match to the favored action and
 per-round challenge choice of the favored action.
 
-For each history report the signed gap (Q(\text{terminal favored}) -
-Q(\text{other})) and level ((Q(A)+Q(B))/2) and their paired contrasts.
+For each history report the terminal favored value minus the other value, the
+absolute gap between the two values, and their average level. Report paired
+contrasts. The absolute gap, added as a descriptive readout after development,
+measures separation regardless of which action the learner favors. The
+development gate uses the signed gap as originally specified.
 Swap the whole vectors between slow and fast resident copies and replay with
 their identical partner actions and choice draws. Require identical choices,
 rewards, and post-update value trajectories to the matching source-state
