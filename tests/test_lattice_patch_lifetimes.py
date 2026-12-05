@@ -1,8 +1,11 @@
 import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
 import numpy as np
 
+from archetypal_dynamics.lattice_patch_lifetime_report import write_report
 from archetypal_dynamics.lattice_patch_lifetime_study import summarize, tally_tracks
 from archetypal_dynamics.lattice_patch_lifetimes import survival_curve, track_patches
 
@@ -66,3 +69,33 @@ class PatchTrackingTests(unittest.TestCase):
         self.assertEqual(decoded["quantiles_frames"], {"50": 1, "90": 1, "99": 1})
         self.assertEqual(decoded["survival"][1]["frames_at_least"], 2)
         self.assertEqual(decoded["survival"][1]["probability"], 0)
+
+
+    def test_report_lists_each_family_and_patch_group(self):
+        summaries = {}
+        for family, multi_site, singleton in (
+            ("bernoulli", 0.51, 0.31), ("fixed_count", 0.52, 0.32),
+        ):
+            summaries[family] = {}
+            for group, probability in (("multi_site", multi_site), ("singleton", singleton)):
+                summaries[family][group] = {
+                    "survival": [
+                        {"frames_at_least": 1, "probability": 1.0, "ci95": [1.0, 1.0]},
+                        {"frames_at_least": 2, "probability": probability,
+                         "ci95": [probability - 0.01, probability + 0.01]},
+                    ],
+                    "largest_observed_frames": 2,
+                    "quantiles_frames": {"50": 2, "90": 2, "99": 2},
+                    "counts": {},
+                }
+        with TemporaryDirectory() as directory:
+            out = Path(directory)
+            write_report(out, {"cadence": 1, "burn_in": 1024}, [], summaries, {},
+                         (31, 32, 33, 34), (2, 3))
+            report = (out / "findings.md").read_text()
+        self.assertIn(
+            "| 2 | 1 | 51.00% [50.00%, 52.00%] | 52.00% [51.00%, 53.00%] | "
+            "31.00% [30.00%, 32.00%] | 32.00% [31.00%, 33.00%] |",
+            report,
+        )
+        self.assertIn("| 3 | 2 | Unsupported | Unsupported | Unsupported | Unsupported |", report)

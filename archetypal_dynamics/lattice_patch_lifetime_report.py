@@ -111,7 +111,7 @@ def write_report(out, sampling, runs, summaries, examples, example_frames, follo
                 row = curve[length - 1]
                 lo, hi = row["ci95"]
                 estimate = format_percent(row["probability"])
-            cells.append(f"{estimate} [{format_percent(lo)}, {format_percent(hi)}]")
+                cells.append(f"{estimate} [{format_percent(lo)}, {format_percent(hi)}]")
         lines.append(f"| {length} | {(length - 1) * cadence:g} | " + " | ".join(cells) + " |")
     lines += [
         "", "| Start | First patch | Median | 90th percentile | 99th percentile | Longest seen |",
