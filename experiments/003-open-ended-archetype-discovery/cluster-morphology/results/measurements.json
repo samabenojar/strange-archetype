@@ -1,0 +1,6597 @@
+{
+  "confirmation_sha256": "d0662b5bfa87e294df78617ad1fab4c2cf1fbf28d28298d164ae2f588b1bc115",
+  "runs": [
+    {
+      "family": "bernoulli",
+      "seed": 300320000,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 233,
+          "largest_size": 15,
+          "largest_share": 0.06437768240343347
+        },
+        {
+          "frame_index": 96,
+          "active_count": 249,
+          "largest_size": 16,
+          "largest_share": 0.0642570281124498
+        },
+        {
+          "frame_index": 160,
+          "active_count": 213,
+          "largest_size": 11,
+          "largest_share": 0.051643192488262914
+        },
+        {
+          "frame_index": 224,
+          "active_count": 274,
+          "largest_size": 9,
+          "largest_share": 0.032846715328467155
+        },
+        {
+          "frame_index": 288,
+          "active_count": 238,
+          "largest_size": 16,
+          "largest_share": 0.06722689075630252
+        },
+        {
+          "frame_index": 352,
+          "active_count": 244,
+          "largest_size": 8,
+          "largest_share": 0.03278688524590164
+        },
+        {
+          "frame_index": 416,
+          "active_count": 228,
+          "largest_size": 10,
+          "largest_share": 0.043859649122807015
+        },
+        {
+          "frame_index": 480,
+          "active_count": 277,
+          "largest_size": 21,
+          "largest_share": 0.07581227436823104
+        },
+        {
+          "frame_index": 544,
+          "active_count": 228,
+          "largest_size": 13,
+          "largest_share": 0.05701754385964912
+        },
+        {
+          "frame_index": 608,
+          "active_count": 215,
+          "largest_size": 7,
+          "largest_share": 0.03255813953488372
+        },
+        {
+          "frame_index": 672,
+          "active_count": 235,
+          "largest_size": 16,
+          "largest_share": 0.06808510638297872
+        },
+        {
+          "frame_index": 736,
+          "active_count": 298,
+          "largest_size": 11,
+          "largest_share": 0.03691275167785235
+        },
+        {
+          "frame_index": 800,
+          "active_count": 252,
+          "largest_size": 22,
+          "largest_share": 0.0873015873015873
+        },
+        {
+          "frame_index": 864,
+          "active_count": 245,
+          "largest_size": 21,
+          "largest_share": 0.08571428571428572
+        },
+        {
+          "frame_index": 928,
+          "active_count": 222,
+          "largest_size": 14,
+          "largest_share": 0.06306306306306306
+        },
+        {
+          "frame_index": 992,
+          "active_count": 270,
+          "largest_size": 9,
+          "largest_share": 0.03333333333333333
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320001,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 208,
+          "largest_size": 11,
+          "largest_share": 0.052884615384615384
+        },
+        {
+          "frame_index": 96,
+          "active_count": 259,
+          "largest_size": 16,
+          "largest_share": 0.06177606177606178
+        },
+        {
+          "frame_index": 160,
+          "active_count": 196,
+          "largest_size": 11,
+          "largest_share": 0.05612244897959184
+        },
+        {
+          "frame_index": 224,
+          "active_count": 238,
+          "largest_size": 12,
+          "largest_share": 0.05042016806722689
+        },
+        {
+          "frame_index": 288,
+          "active_count": 219,
+          "largest_size": 9,
+          "largest_share": 0.0410958904109589
+        },
+        {
+          "frame_index": 352,
+          "active_count": 214,
+          "largest_size": 10,
+          "largest_share": 0.04672897196261682
+        },
+        {
+          "frame_index": 416,
+          "active_count": 248,
+          "largest_size": 10,
+          "largest_share": 0.04032258064516129
+        },
+        {
+          "frame_index": 480,
+          "active_count": 230,
+          "largest_size": 15,
+          "largest_share": 0.06521739130434782
+        },
+        {
+          "frame_index": 544,
+          "active_count": 229,
+          "largest_size": 21,
+          "largest_share": 0.09170305676855896
+        },
+        {
+          "frame_index": 608,
+          "active_count": 171,
+          "largest_size": 18,
+          "largest_share": 0.10526315789473684
+        },
+        {
+          "frame_index": 672,
+          "active_count": 254,
+          "largest_size": 10,
+          "largest_share": 0.03937007874015748
+        },
+        {
+          "frame_index": 736,
+          "active_count": 255,
+          "largest_size": 16,
+          "largest_share": 0.06274509803921569
+        },
+        {
+          "frame_index": 800,
+          "active_count": 235,
+          "largest_size": 14,
+          "largest_share": 0.059574468085106386
+        },
+        {
+          "frame_index": 864,
+          "active_count": 214,
+          "largest_size": 13,
+          "largest_share": 0.06074766355140187
+        },
+        {
+          "frame_index": 928,
+          "active_count": 210,
+          "largest_size": 12,
+          "largest_share": 0.05714285714285714
+        },
+        {
+          "frame_index": 992,
+          "active_count": 250,
+          "largest_size": 14,
+          "largest_share": 0.056
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320002,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 209,
+          "largest_size": 11,
+          "largest_share": 0.05263157894736842
+        },
+        {
+          "frame_index": 96,
+          "active_count": 174,
+          "largest_size": 13,
+          "largest_share": 0.07471264367816093
+        },
+        {
+          "frame_index": 160,
+          "active_count": 185,
+          "largest_size": 7,
+          "largest_share": 0.03783783783783784
+        },
+        {
+          "frame_index": 224,
+          "active_count": 217,
+          "largest_size": 9,
+          "largest_share": 0.041474654377880185
+        },
+        {
+          "frame_index": 288,
+          "active_count": 276,
+          "largest_size": 15,
+          "largest_share": 0.05434782608695652
+        },
+        {
+          "frame_index": 352,
+          "active_count": 273,
+          "largest_size": 9,
+          "largest_share": 0.03296703296703297
+        },
+        {
+          "frame_index": 416,
+          "active_count": 262,
+          "largest_size": 12,
+          "largest_share": 0.04580152671755725
+        },
+        {
+          "frame_index": 480,
+          "active_count": 244,
+          "largest_size": 12,
+          "largest_share": 0.04918032786885246
+        },
+        {
+          "frame_index": 544,
+          "active_count": 244,
+          "largest_size": 13,
+          "largest_share": 0.05327868852459016
+        },
+        {
+          "frame_index": 608,
+          "active_count": 232,
+          "largest_size": 9,
+          "largest_share": 0.03879310344827586
+        },
+        {
+          "frame_index": 672,
+          "active_count": 203,
+          "largest_size": 8,
+          "largest_share": 0.03940886699507389
+        },
+        {
+          "frame_index": 736,
+          "active_count": 179,
+          "largest_size": 12,
+          "largest_share": 0.0670391061452514
+        },
+        {
+          "frame_index": 800,
+          "active_count": 249,
+          "largest_size": 9,
+          "largest_share": 0.03614457831325301
+        },
+        {
+          "frame_index": 864,
+          "active_count": 230,
+          "largest_size": 11,
+          "largest_share": 0.04782608695652174
+        },
+        {
+          "frame_index": 928,
+          "active_count": 236,
+          "largest_size": 14,
+          "largest_share": 0.059322033898305086
+        },
+        {
+          "frame_index": 992,
+          "active_count": 201,
+          "largest_size": 9,
+          "largest_share": 0.04477611940298507
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320003,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 282,
+          "largest_size": 10,
+          "largest_share": 0.03546099290780142
+        },
+        {
+          "frame_index": 96,
+          "active_count": 220,
+          "largest_size": 7,
+          "largest_share": 0.031818181818181815
+        },
+        {
+          "frame_index": 160,
+          "active_count": 266,
+          "largest_size": 19,
+          "largest_share": 0.07142857142857142
+        },
+        {
+          "frame_index": 224,
+          "active_count": 219,
+          "largest_size": 11,
+          "largest_share": 0.0502283105022831
+        },
+        {
+          "frame_index": 288,
+          "active_count": 205,
+          "largest_size": 13,
+          "largest_share": 0.06341463414634146
+        },
+        {
+          "frame_index": 352,
+          "active_count": 260,
+          "largest_size": 7,
+          "largest_share": 0.026923076923076925
+        },
+        {
+          "frame_index": 416,
+          "active_count": 263,
+          "largest_size": 14,
+          "largest_share": 0.053231939163498096
+        },
+        {
+          "frame_index": 480,
+          "active_count": 232,
+          "largest_size": 10,
+          "largest_share": 0.04310344827586207
+        },
+        {
+          "frame_index": 544,
+          "active_count": 212,
+          "largest_size": 13,
+          "largest_share": 0.06132075471698113
+        },
+        {
+          "frame_index": 608,
+          "active_count": 210,
+          "largest_size": 11,
+          "largest_share": 0.05238095238095238
+        },
+        {
+          "frame_index": 672,
+          "active_count": 199,
+          "largest_size": 12,
+          "largest_share": 0.06030150753768844
+        },
+        {
+          "frame_index": 736,
+          "active_count": 244,
+          "largest_size": 12,
+          "largest_share": 0.04918032786885246
+        },
+        {
+          "frame_index": 800,
+          "active_count": 252,
+          "largest_size": 17,
+          "largest_share": 0.06746031746031746
+        },
+        {
+          "frame_index": 864,
+          "active_count": 234,
+          "largest_size": 10,
+          "largest_share": 0.042735042735042736
+        },
+        {
+          "frame_index": 928,
+          "active_count": 248,
+          "largest_size": 9,
+          "largest_share": 0.036290322580645164
+        },
+        {
+          "frame_index": 992,
+          "active_count": 219,
+          "largest_size": 11,
+          "largest_share": 0.0502283105022831
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320004,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 190,
+          "largest_size": 10,
+          "largest_share": 0.05263157894736842
+        },
+        {
+          "frame_index": 96,
+          "active_count": 249,
+          "largest_size": 24,
+          "largest_share": 0.0963855421686747
+        },
+        {
+          "frame_index": 160,
+          "active_count": 236,
+          "largest_size": 12,
+          "largest_share": 0.05084745762711865
+        },
+        {
+          "frame_index": 224,
+          "active_count": 239,
+          "largest_size": 16,
+          "largest_share": 0.06694560669456066
+        },
+        {
+          "frame_index": 288,
+          "active_count": 277,
+          "largest_size": 12,
+          "largest_share": 0.04332129963898917
+        },
+        {
+          "frame_index": 352,
+          "active_count": 241,
+          "largest_size": 11,
+          "largest_share": 0.04564315352697095
+        },
+        {
+          "frame_index": 416,
+          "active_count": 251,
+          "largest_size": 10,
+          "largest_share": 0.0398406374501992
+        },
+        {
+          "frame_index": 480,
+          "active_count": 262,
+          "largest_size": 15,
+          "largest_share": 0.05725190839694656
+        },
+        {
+          "frame_index": 544,
+          "active_count": 271,
+          "largest_size": 10,
+          "largest_share": 0.03690036900369004
+        },
+        {
+          "frame_index": 608,
+          "active_count": 217,
+          "largest_size": 14,
+          "largest_share": 0.06451612903225806
+        },
+        {
+          "frame_index": 672,
+          "active_count": 217,
+          "largest_size": 11,
+          "largest_share": 0.05069124423963134
+        },
+        {
+          "frame_index": 736,
+          "active_count": 242,
+          "largest_size": 17,
+          "largest_share": 0.07024793388429752
+        },
+        {
+          "frame_index": 800,
+          "active_count": 232,
+          "largest_size": 12,
+          "largest_share": 0.05172413793103448
+        },
+        {
+          "frame_index": 864,
+          "active_count": 230,
+          "largest_size": 14,
+          "largest_share": 0.06086956521739131
+        },
+        {
+          "frame_index": 928,
+          "active_count": 268,
+          "largest_size": 13,
+          "largest_share": 0.048507462686567165
+        },
+        {
+          "frame_index": 992,
+          "active_count": 240,
+          "largest_size": 11,
+          "largest_share": 0.04583333333333333
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320005,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 238,
+          "largest_size": 11,
+          "largest_share": 0.046218487394957986
+        },
+        {
+          "frame_index": 96,
+          "active_count": 253,
+          "largest_size": 15,
+          "largest_share": 0.05928853754940711
+        },
+        {
+          "frame_index": 160,
+          "active_count": 239,
+          "largest_size": 11,
+          "largest_share": 0.04602510460251046
+        },
+        {
+          "frame_index": 224,
+          "active_count": 224,
+          "largest_size": 11,
+          "largest_share": 0.049107142857142856
+        },
+        {
+          "frame_index": 288,
+          "active_count": 227,
+          "largest_size": 8,
+          "largest_share": 0.03524229074889868
+        },
+        {
+          "frame_index": 352,
+          "active_count": 255,
+          "largest_size": 9,
+          "largest_share": 0.03529411764705882
+        },
+        {
+          "frame_index": 416,
+          "active_count": 235,
+          "largest_size": 11,
+          "largest_share": 0.04680851063829787
+        },
+        {
+          "frame_index": 480,
+          "active_count": 204,
+          "largest_size": 11,
+          "largest_share": 0.05392156862745098
+        },
+        {
+          "frame_index": 544,
+          "active_count": 233,
+          "largest_size": 16,
+          "largest_share": 0.06866952789699571
+        },
+        {
+          "frame_index": 608,
+          "active_count": 227,
+          "largest_size": 14,
+          "largest_share": 0.06167400881057269
+        },
+        {
+          "frame_index": 672,
+          "active_count": 203,
+          "largest_size": 12,
+          "largest_share": 0.059113300492610835
+        },
+        {
+          "frame_index": 736,
+          "active_count": 218,
+          "largest_size": 8,
+          "largest_share": 0.03669724770642202
+        },
+        {
+          "frame_index": 800,
+          "active_count": 247,
+          "largest_size": 18,
+          "largest_share": 0.0728744939271255
+        },
+        {
+          "frame_index": 864,
+          "active_count": 216,
+          "largest_size": 10,
+          "largest_share": 0.046296296296296294
+        },
+        {
+          "frame_index": 928,
+          "active_count": 253,
+          "largest_size": 13,
+          "largest_share": 0.05138339920948617
+        },
+        {
+          "frame_index": 992,
+          "active_count": 211,
+          "largest_size": 17,
+          "largest_share": 0.08056872037914692
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320006,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 239,
+          "largest_size": 10,
+          "largest_share": 0.04184100418410042
+        },
+        {
+          "frame_index": 96,
+          "active_count": 223,
+          "largest_size": 14,
+          "largest_share": 0.06278026905829596
+        },
+        {
+          "frame_index": 160,
+          "active_count": 246,
+          "largest_size": 17,
+          "largest_share": 0.06910569105691057
+        },
+        {
+          "frame_index": 224,
+          "active_count": 214,
+          "largest_size": 12,
+          "largest_share": 0.056074766355140186
+        },
+        {
+          "frame_index": 288,
+          "active_count": 262,
+          "largest_size": 13,
+          "largest_share": 0.04961832061068702
+        },
+        {
+          "frame_index": 352,
+          "active_count": 215,
+          "largest_size": 12,
+          "largest_share": 0.05581395348837209
+        },
+        {
+          "frame_index": 416,
+          "active_count": 236,
+          "largest_size": 9,
+          "largest_share": 0.038135593220338986
+        },
+        {
+          "frame_index": 480,
+          "active_count": 243,
+          "largest_size": 9,
+          "largest_share": 0.037037037037037035
+        },
+        {
+          "frame_index": 544,
+          "active_count": 273,
+          "largest_size": 10,
+          "largest_share": 0.03663003663003663
+        },
+        {
+          "frame_index": 608,
+          "active_count": 236,
+          "largest_size": 10,
+          "largest_share": 0.0423728813559322
+        },
+        {
+          "frame_index": 672,
+          "active_count": 257,
+          "largest_size": 13,
+          "largest_share": 0.05058365758754864
+        },
+        {
+          "frame_index": 736,
+          "active_count": 199,
+          "largest_size": 8,
+          "largest_share": 0.04020100502512563
+        },
+        {
+          "frame_index": 800,
+          "active_count": 227,
+          "largest_size": 15,
+          "largest_share": 0.06607929515418502
+        },
+        {
+          "frame_index": 864,
+          "active_count": 256,
+          "largest_size": 11,
+          "largest_share": 0.04296875
+        },
+        {
+          "frame_index": 928,
+          "active_count": 212,
+          "largest_size": 17,
+          "largest_share": 0.08018867924528301
+        },
+        {
+          "frame_index": 992,
+          "active_count": 253,
+          "largest_size": 13,
+          "largest_share": 0.05138339920948617
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320007,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 220,
+          "largest_size": 10,
+          "largest_share": 0.045454545454545456
+        },
+        {
+          "frame_index": 96,
+          "active_count": 186,
+          "largest_size": 6,
+          "largest_share": 0.03225806451612903
+        },
+        {
+          "frame_index": 160,
+          "active_count": 218,
+          "largest_size": 22,
+          "largest_share": 0.10091743119266056
+        },
+        {
+          "frame_index": 224,
+          "active_count": 296,
+          "largest_size": 14,
+          "largest_share": 0.0472972972972973
+        },
+        {
+          "frame_index": 288,
+          "active_count": 270,
+          "largest_size": 15,
+          "largest_share": 0.05555555555555555
+        },
+        {
+          "frame_index": 352,
+          "active_count": 235,
+          "largest_size": 10,
+          "largest_share": 0.0425531914893617
+        },
+        {
+          "frame_index": 416,
+          "active_count": 218,
+          "largest_size": 15,
+          "largest_share": 0.06880733944954129
+        },
+        {
+          "frame_index": 480,
+          "active_count": 239,
+          "largest_size": 12,
+          "largest_share": 0.0502092050209205
+        },
+        {
+          "frame_index": 544,
+          "active_count": 214,
+          "largest_size": 13,
+          "largest_share": 0.06074766355140187
+        },
+        {
+          "frame_index": 608,
+          "active_count": 295,
+          "largest_size": 15,
+          "largest_share": 0.05084745762711865
+        },
+        {
+          "frame_index": 672,
+          "active_count": 197,
+          "largest_size": 11,
+          "largest_share": 0.05583756345177665
+        },
+        {
+          "frame_index": 736,
+          "active_count": 223,
+          "largest_size": 10,
+          "largest_share": 0.04484304932735426
+        },
+        {
+          "frame_index": 800,
+          "active_count": 257,
+          "largest_size": 9,
+          "largest_share": 0.03501945525291829
+        },
+        {
+          "frame_index": 864,
+          "active_count": 230,
+          "largest_size": 16,
+          "largest_share": 0.06956521739130435
+        },
+        {
+          "frame_index": 928,
+          "active_count": 189,
+          "largest_size": 7,
+          "largest_share": 0.037037037037037035
+        },
+        {
+          "frame_index": 992,
+          "active_count": 229,
+          "largest_size": 15,
+          "largest_share": 0.06550218340611354
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320008,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 240,
+          "largest_size": 14,
+          "largest_share": 0.058333333333333334
+        },
+        {
+          "frame_index": 96,
+          "active_count": 196,
+          "largest_size": 17,
+          "largest_share": 0.08673469387755102
+        },
+        {
+          "frame_index": 160,
+          "active_count": 209,
+          "largest_size": 16,
+          "largest_share": 0.07655502392344497
+        },
+        {
+          "frame_index": 224,
+          "active_count": 260,
+          "largest_size": 10,
+          "largest_share": 0.038461538461538464
+        },
+        {
+          "frame_index": 288,
+          "active_count": 266,
+          "largest_size": 18,
+          "largest_share": 0.06766917293233082
+        },
+        {
+          "frame_index": 352,
+          "active_count": 241,
+          "largest_size": 15,
+          "largest_share": 0.06224066390041494
+        },
+        {
+          "frame_index": 416,
+          "active_count": 207,
+          "largest_size": 13,
+          "largest_share": 0.06280193236714976
+        },
+        {
+          "frame_index": 480,
+          "active_count": 196,
+          "largest_size": 9,
+          "largest_share": 0.04591836734693878
+        },
+        {
+          "frame_index": 544,
+          "active_count": 261,
+          "largest_size": 12,
+          "largest_share": 0.04597701149425287
+        },
+        {
+          "frame_index": 608,
+          "active_count": 242,
+          "largest_size": 13,
+          "largest_share": 0.05371900826446281
+        },
+        {
+          "frame_index": 672,
+          "active_count": 280,
+          "largest_size": 12,
+          "largest_share": 0.04285714285714286
+        },
+        {
+          "frame_index": 736,
+          "active_count": 298,
+          "largest_size": 16,
+          "largest_share": 0.053691275167785234
+        },
+        {
+          "frame_index": 800,
+          "active_count": 233,
+          "largest_size": 18,
+          "largest_share": 0.07725321888412018
+        },
+        {
+          "frame_index": 864,
+          "active_count": 285,
+          "largest_size": 20,
+          "largest_share": 0.07017543859649122
+        },
+        {
+          "frame_index": 928,
+          "active_count": 224,
+          "largest_size": 17,
+          "largest_share": 0.07589285714285714
+        },
+        {
+          "frame_index": 992,
+          "active_count": 268,
+          "largest_size": 11,
+          "largest_share": 0.041044776119402986
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320009,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 197,
+          "largest_size": 12,
+          "largest_share": 0.06091370558375635
+        },
+        {
+          "frame_index": 96,
+          "active_count": 200,
+          "largest_size": 10,
+          "largest_share": 0.05
+        },
+        {
+          "frame_index": 160,
+          "active_count": 241,
+          "largest_size": 11,
+          "largest_share": 0.04564315352697095
+        },
+        {
+          "frame_index": 224,
+          "active_count": 209,
+          "largest_size": 10,
+          "largest_share": 0.04784688995215311
+        },
+        {
+          "frame_index": 288,
+          "active_count": 265,
+          "largest_size": 11,
+          "largest_share": 0.04150943396226415
+        },
+        {
+          "frame_index": 352,
+          "active_count": 187,
+          "largest_size": 8,
+          "largest_share": 0.0427807486631016
+        },
+        {
+          "frame_index": 416,
+          "active_count": 214,
+          "largest_size": 12,
+          "largest_share": 0.056074766355140186
+        },
+        {
+          "frame_index": 480,
+          "active_count": 271,
+          "largest_size": 10,
+          "largest_share": 0.03690036900369004
+        },
+        {
+          "frame_index": 544,
+          "active_count": 243,
+          "largest_size": 10,
+          "largest_share": 0.0411522633744856
+        },
+        {
+          "frame_index": 608,
+          "active_count": 227,
+          "largest_size": 18,
+          "largest_share": 0.07929515418502203
+        },
+        {
+          "frame_index": 672,
+          "active_count": 246,
+          "largest_size": 11,
+          "largest_share": 0.044715447154471545
+        },
+        {
+          "frame_index": 736,
+          "active_count": 189,
+          "largest_size": 10,
+          "largest_share": 0.05291005291005291
+        },
+        {
+          "frame_index": 800,
+          "active_count": 230,
+          "largest_size": 10,
+          "largest_share": 0.043478260869565216
+        },
+        {
+          "frame_index": 864,
+          "active_count": 215,
+          "largest_size": 13,
+          "largest_share": 0.06046511627906977
+        },
+        {
+          "frame_index": 928,
+          "active_count": 208,
+          "largest_size": 7,
+          "largest_share": 0.03365384615384615
+        },
+        {
+          "frame_index": 992,
+          "active_count": 246,
+          "largest_size": 13,
+          "largest_share": 0.052845528455284556
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320010,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 241,
+          "largest_size": 10,
+          "largest_share": 0.04149377593360996
+        },
+        {
+          "frame_index": 96,
+          "active_count": 273,
+          "largest_size": 14,
+          "largest_share": 0.05128205128205128
+        },
+        {
+          "frame_index": 160,
+          "active_count": 251,
+          "largest_size": 10,
+          "largest_share": 0.0398406374501992
+        },
+        {
+          "frame_index": 224,
+          "active_count": 196,
+          "largest_size": 10,
+          "largest_share": 0.05102040816326531
+        },
+        {
+          "frame_index": 288,
+          "active_count": 202,
+          "largest_size": 13,
+          "largest_share": 0.06435643564356436
+        },
+        {
+          "frame_index": 352,
+          "active_count": 233,
+          "largest_size": 15,
+          "largest_share": 0.06437768240343347
+        },
+        {
+          "frame_index": 416,
+          "active_count": 271,
+          "largest_size": 25,
+          "largest_share": 0.09225092250922509
+        },
+        {
+          "frame_index": 480,
+          "active_count": 257,
+          "largest_size": 13,
+          "largest_share": 0.05058365758754864
+        },
+        {
+          "frame_index": 544,
+          "active_count": 245,
+          "largest_size": 11,
+          "largest_share": 0.044897959183673466
+        },
+        {
+          "frame_index": 608,
+          "active_count": 234,
+          "largest_size": 9,
+          "largest_share": 0.038461538461538464
+        },
+        {
+          "frame_index": 672,
+          "active_count": 223,
+          "largest_size": 11,
+          "largest_share": 0.04932735426008968
+        },
+        {
+          "frame_index": 736,
+          "active_count": 294,
+          "largest_size": 12,
+          "largest_share": 0.04081632653061224
+        },
+        {
+          "frame_index": 800,
+          "active_count": 260,
+          "largest_size": 11,
+          "largest_share": 0.04230769230769231
+        },
+        {
+          "frame_index": 864,
+          "active_count": 225,
+          "largest_size": 9,
+          "largest_share": 0.04
+        },
+        {
+          "frame_index": 928,
+          "active_count": 244,
+          "largest_size": 12,
+          "largest_share": 0.04918032786885246
+        },
+        {
+          "frame_index": 992,
+          "active_count": 270,
+          "largest_size": 18,
+          "largest_share": 0.06666666666666667
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320011,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 209,
+          "largest_size": 17,
+          "largest_share": 0.08133971291866028
+        },
+        {
+          "frame_index": 96,
+          "active_count": 243,
+          "largest_size": 9,
+          "largest_share": 0.037037037037037035
+        },
+        {
+          "frame_index": 160,
+          "active_count": 230,
+          "largest_size": 11,
+          "largest_share": 0.04782608695652174
+        },
+        {
+          "frame_index": 224,
+          "active_count": 252,
+          "largest_size": 13,
+          "largest_share": 0.051587301587301584
+        },
+        {
+          "frame_index": 288,
+          "active_count": 281,
+          "largest_size": 11,
+          "largest_share": 0.03914590747330961
+        },
+        {
+          "frame_index": 352,
+          "active_count": 218,
+          "largest_size": 9,
+          "largest_share": 0.04128440366972477
+        },
+        {
+          "frame_index": 416,
+          "active_count": 322,
+          "largest_size": 18,
+          "largest_share": 0.055900621118012424
+        },
+        {
+          "frame_index": 480,
+          "active_count": 182,
+          "largest_size": 11,
+          "largest_share": 0.06043956043956044
+        },
+        {
+          "frame_index": 544,
+          "active_count": 231,
+          "largest_size": 12,
+          "largest_share": 0.05194805194805195
+        },
+        {
+          "frame_index": 608,
+          "active_count": 230,
+          "largest_size": 8,
+          "largest_share": 0.034782608695652174
+        },
+        {
+          "frame_index": 672,
+          "active_count": 264,
+          "largest_size": 12,
+          "largest_share": 0.045454545454545456
+        },
+        {
+          "frame_index": 736,
+          "active_count": 238,
+          "largest_size": 10,
+          "largest_share": 0.04201680672268908
+        },
+        {
+          "frame_index": 800,
+          "active_count": 233,
+          "largest_size": 25,
+          "largest_share": 0.1072961373390558
+        },
+        {
+          "frame_index": 864,
+          "active_count": 251,
+          "largest_size": 17,
+          "largest_share": 0.06772908366533864
+        },
+        {
+          "frame_index": 928,
+          "active_count": 210,
+          "largest_size": 10,
+          "largest_share": 0.047619047619047616
+        },
+        {
+          "frame_index": 992,
+          "active_count": 225,
+          "largest_size": 8,
+          "largest_share": 0.035555555555555556
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320012,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 280,
+          "largest_size": 9,
+          "largest_share": 0.03214285714285714
+        },
+        {
+          "frame_index": 96,
+          "active_count": 204,
+          "largest_size": 11,
+          "largest_share": 0.05392156862745098
+        },
+        {
+          "frame_index": 160,
+          "active_count": 181,
+          "largest_size": 8,
+          "largest_share": 0.04419889502762431
+        },
+        {
+          "frame_index": 224,
+          "active_count": 197,
+          "largest_size": 14,
+          "largest_share": 0.07106598984771574
+        },
+        {
+          "frame_index": 288,
+          "active_count": 298,
+          "largest_size": 11,
+          "largest_share": 0.03691275167785235
+        },
+        {
+          "frame_index": 352,
+          "active_count": 229,
+          "largest_size": 19,
+          "largest_share": 0.08296943231441048
+        },
+        {
+          "frame_index": 416,
+          "active_count": 183,
+          "largest_size": 9,
+          "largest_share": 0.04918032786885246
+        },
+        {
+          "frame_index": 480,
+          "active_count": 273,
+          "largest_size": 12,
+          "largest_share": 0.04395604395604396
+        },
+        {
+          "frame_index": 544,
+          "active_count": 257,
+          "largest_size": 9,
+          "largest_share": 0.03501945525291829
+        },
+        {
+          "frame_index": 608,
+          "active_count": 214,
+          "largest_size": 12,
+          "largest_share": 0.056074766355140186
+        },
+        {
+          "frame_index": 672,
+          "active_count": 229,
+          "largest_size": 18,
+          "largest_share": 0.07860262008733625
+        },
+        {
+          "frame_index": 736,
+          "active_count": 216,
+          "largest_size": 21,
+          "largest_share": 0.09722222222222222
+        },
+        {
+          "frame_index": 800,
+          "active_count": 214,
+          "largest_size": 10,
+          "largest_share": 0.04672897196261682
+        },
+        {
+          "frame_index": 864,
+          "active_count": 227,
+          "largest_size": 9,
+          "largest_share": 0.039647577092511016
+        },
+        {
+          "frame_index": 928,
+          "active_count": 277,
+          "largest_size": 9,
+          "largest_share": 0.032490974729241874
+        },
+        {
+          "frame_index": 992,
+          "active_count": 203,
+          "largest_size": 8,
+          "largest_share": 0.03940886699507389
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320013,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 137,
+          "largest_size": 10,
+          "largest_share": 0.072992700729927
+        },
+        {
+          "frame_index": 96,
+          "active_count": 186,
+          "largest_size": 10,
+          "largest_share": 0.053763440860215055
+        },
+        {
+          "frame_index": 160,
+          "active_count": 263,
+          "largest_size": 15,
+          "largest_share": 0.057034220532319393
+        },
+        {
+          "frame_index": 224,
+          "active_count": 219,
+          "largest_size": 14,
+          "largest_share": 0.0639269406392694
+        },
+        {
+          "frame_index": 288,
+          "active_count": 204,
+          "largest_size": 8,
+          "largest_share": 0.0392156862745098
+        },
+        {
+          "frame_index": 352,
+          "active_count": 290,
+          "largest_size": 13,
+          "largest_share": 0.04482758620689655
+        },
+        {
+          "frame_index": 416,
+          "active_count": 219,
+          "largest_size": 9,
+          "largest_share": 0.0410958904109589
+        },
+        {
+          "frame_index": 480,
+          "active_count": 256,
+          "largest_size": 11,
+          "largest_share": 0.04296875
+        },
+        {
+          "frame_index": 544,
+          "active_count": 196,
+          "largest_size": 13,
+          "largest_share": 0.0663265306122449
+        },
+        {
+          "frame_index": 608,
+          "active_count": 230,
+          "largest_size": 14,
+          "largest_share": 0.06086956521739131
+        },
+        {
+          "frame_index": 672,
+          "active_count": 220,
+          "largest_size": 16,
+          "largest_share": 0.07272727272727272
+        },
+        {
+          "frame_index": 736,
+          "active_count": 237,
+          "largest_size": 15,
+          "largest_share": 0.06329113924050633
+        },
+        {
+          "frame_index": 800,
+          "active_count": 265,
+          "largest_size": 12,
+          "largest_share": 0.045283018867924525
+        },
+        {
+          "frame_index": 864,
+          "active_count": 225,
+          "largest_size": 8,
+          "largest_share": 0.035555555555555556
+        },
+        {
+          "frame_index": 928,
+          "active_count": 237,
+          "largest_size": 15,
+          "largest_share": 0.06329113924050633
+        },
+        {
+          "frame_index": 992,
+          "active_count": 256,
+          "largest_size": 11,
+          "largest_share": 0.04296875
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320014,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 260,
+          "largest_size": 11,
+          "largest_share": 0.04230769230769231
+        },
+        {
+          "frame_index": 96,
+          "active_count": 205,
+          "largest_size": 11,
+          "largest_share": 0.05365853658536585
+        },
+        {
+          "frame_index": 160,
+          "active_count": 234,
+          "largest_size": 10,
+          "largest_share": 0.042735042735042736
+        },
+        {
+          "frame_index": 224,
+          "active_count": 237,
+          "largest_size": 20,
+          "largest_share": 0.08438818565400844
+        },
+        {
+          "frame_index": 288,
+          "active_count": 285,
+          "largest_size": 21,
+          "largest_share": 0.07368421052631578
+        },
+        {
+          "frame_index": 352,
+          "active_count": 262,
+          "largest_size": 13,
+          "largest_share": 0.04961832061068702
+        },
+        {
+          "frame_index": 416,
+          "active_count": 266,
+          "largest_size": 10,
+          "largest_share": 0.03759398496240601
+        },
+        {
+          "frame_index": 480,
+          "active_count": 209,
+          "largest_size": 10,
+          "largest_share": 0.04784688995215311
+        },
+        {
+          "frame_index": 544,
+          "active_count": 189,
+          "largest_size": 10,
+          "largest_share": 0.05291005291005291
+        },
+        {
+          "frame_index": 608,
+          "active_count": 240,
+          "largest_size": 14,
+          "largest_share": 0.058333333333333334
+        },
+        {
+          "frame_index": 672,
+          "active_count": 260,
+          "largest_size": 9,
+          "largest_share": 0.03461538461538462
+        },
+        {
+          "frame_index": 736,
+          "active_count": 293,
+          "largest_size": 14,
+          "largest_share": 0.04778156996587031
+        },
+        {
+          "frame_index": 800,
+          "active_count": 249,
+          "largest_size": 11,
+          "largest_share": 0.04417670682730924
+        },
+        {
+          "frame_index": 864,
+          "active_count": 197,
+          "largest_size": 9,
+          "largest_share": 0.04568527918781726
+        },
+        {
+          "frame_index": 928,
+          "active_count": 208,
+          "largest_size": 10,
+          "largest_share": 0.04807692307692308
+        },
+        {
+          "frame_index": 992,
+          "active_count": 231,
+          "largest_size": 13,
+          "largest_share": 0.05627705627705628
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320015,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 247,
+          "largest_size": 14,
+          "largest_share": 0.05668016194331984
+        },
+        {
+          "frame_index": 96,
+          "active_count": 236,
+          "largest_size": 9,
+          "largest_share": 0.038135593220338986
+        },
+        {
+          "frame_index": 160,
+          "active_count": 267,
+          "largest_size": 9,
+          "largest_share": 0.033707865168539325
+        },
+        {
+          "frame_index": 224,
+          "active_count": 270,
+          "largest_size": 28,
+          "largest_share": 0.1037037037037037
+        },
+        {
+          "frame_index": 288,
+          "active_count": 179,
+          "largest_size": 9,
+          "largest_share": 0.05027932960893855
+        },
+        {
+          "frame_index": 352,
+          "active_count": 264,
+          "largest_size": 12,
+          "largest_share": 0.045454545454545456
+        },
+        {
+          "frame_index": 416,
+          "active_count": 189,
+          "largest_size": 14,
+          "largest_share": 0.07407407407407407
+        },
+        {
+          "frame_index": 480,
+          "active_count": 240,
+          "largest_size": 13,
+          "largest_share": 0.05416666666666667
+        },
+        {
+          "frame_index": 544,
+          "active_count": 253,
+          "largest_size": 11,
+          "largest_share": 0.043478260869565216
+        },
+        {
+          "frame_index": 608,
+          "active_count": 204,
+          "largest_size": 11,
+          "largest_share": 0.05392156862745098
+        },
+        {
+          "frame_index": 672,
+          "active_count": 211,
+          "largest_size": 9,
+          "largest_share": 0.04265402843601896
+        },
+        {
+          "frame_index": 736,
+          "active_count": 234,
+          "largest_size": 11,
+          "largest_share": 0.04700854700854701
+        },
+        {
+          "frame_index": 800,
+          "active_count": 262,
+          "largest_size": 11,
+          "largest_share": 0.04198473282442748
+        },
+        {
+          "frame_index": 864,
+          "active_count": 229,
+          "largest_size": 13,
+          "largest_share": 0.056768558951965066
+        },
+        {
+          "frame_index": 928,
+          "active_count": 223,
+          "largest_size": 8,
+          "largest_share": 0.03587443946188341
+        },
+        {
+          "frame_index": 992,
+          "active_count": 298,
+          "largest_size": 10,
+          "largest_share": 0.03355704697986577
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320016,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 202,
+          "largest_size": 8,
+          "largest_share": 0.039603960396039604
+        },
+        {
+          "frame_index": 96,
+          "active_count": 263,
+          "largest_size": 13,
+          "largest_share": 0.049429657794676805
+        },
+        {
+          "frame_index": 160,
+          "active_count": 247,
+          "largest_size": 9,
+          "largest_share": 0.03643724696356275
+        },
+        {
+          "frame_index": 224,
+          "active_count": 255,
+          "largest_size": 8,
+          "largest_share": 0.03137254901960784
+        },
+        {
+          "frame_index": 288,
+          "active_count": 212,
+          "largest_size": 10,
+          "largest_share": 0.04716981132075472
+        },
+        {
+          "frame_index": 352,
+          "active_count": 238,
+          "largest_size": 12,
+          "largest_share": 0.05042016806722689
+        },
+        {
+          "frame_index": 416,
+          "active_count": 310,
+          "largest_size": 14,
+          "largest_share": 0.04516129032258064
+        },
+        {
+          "frame_index": 480,
+          "active_count": 200,
+          "largest_size": 12,
+          "largest_share": 0.06
+        },
+        {
+          "frame_index": 544,
+          "active_count": 226,
+          "largest_size": 10,
+          "largest_share": 0.04424778761061947
+        },
+        {
+          "frame_index": 608,
+          "active_count": 275,
+          "largest_size": 12,
+          "largest_share": 0.04363636363636364
+        },
+        {
+          "frame_index": 672,
+          "active_count": 301,
+          "largest_size": 26,
+          "largest_share": 0.08637873754152824
+        },
+        {
+          "frame_index": 736,
+          "active_count": 246,
+          "largest_size": 12,
+          "largest_share": 0.04878048780487805
+        },
+        {
+          "frame_index": 800,
+          "active_count": 282,
+          "largest_size": 14,
+          "largest_share": 0.04964539007092199
+        },
+        {
+          "frame_index": 864,
+          "active_count": 260,
+          "largest_size": 12,
+          "largest_share": 0.046153846153846156
+        },
+        {
+          "frame_index": 928,
+          "active_count": 212,
+          "largest_size": 8,
+          "largest_share": 0.03773584905660377
+        },
+        {
+          "frame_index": 992,
+          "active_count": 282,
+          "largest_size": 16,
+          "largest_share": 0.05673758865248227
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320017,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 237,
+          "largest_size": 10,
+          "largest_share": 0.04219409282700422
+        },
+        {
+          "frame_index": 96,
+          "active_count": 227,
+          "largest_size": 12,
+          "largest_share": 0.05286343612334802
+        },
+        {
+          "frame_index": 160,
+          "active_count": 230,
+          "largest_size": 19,
+          "largest_share": 0.08260869565217391
+        },
+        {
+          "frame_index": 224,
+          "active_count": 315,
+          "largest_size": 14,
+          "largest_share": 0.044444444444444446
+        },
+        {
+          "frame_index": 288,
+          "active_count": 236,
+          "largest_size": 13,
+          "largest_share": 0.05508474576271186
+        },
+        {
+          "frame_index": 352,
+          "active_count": 186,
+          "largest_size": 10,
+          "largest_share": 0.053763440860215055
+        },
+        {
+          "frame_index": 416,
+          "active_count": 269,
+          "largest_size": 13,
+          "largest_share": 0.048327137546468404
+        },
+        {
+          "frame_index": 480,
+          "active_count": 254,
+          "largest_size": 9,
+          "largest_share": 0.03543307086614173
+        },
+        {
+          "frame_index": 544,
+          "active_count": 281,
+          "largest_size": 10,
+          "largest_share": 0.03558718861209965
+        },
+        {
+          "frame_index": 608,
+          "active_count": 268,
+          "largest_size": 20,
+          "largest_share": 0.07462686567164178
+        },
+        {
+          "frame_index": 672,
+          "active_count": 260,
+          "largest_size": 8,
+          "largest_share": 0.03076923076923077
+        },
+        {
+          "frame_index": 736,
+          "active_count": 282,
+          "largest_size": 18,
+          "largest_share": 0.06382978723404255
+        },
+        {
+          "frame_index": 800,
+          "active_count": 228,
+          "largest_size": 8,
+          "largest_share": 0.03508771929824561
+        },
+        {
+          "frame_index": 864,
+          "active_count": 248,
+          "largest_size": 13,
+          "largest_share": 0.05241935483870968
+        },
+        {
+          "frame_index": 928,
+          "active_count": 243,
+          "largest_size": 14,
+          "largest_share": 0.05761316872427984
+        },
+        {
+          "frame_index": 992,
+          "active_count": 256,
+          "largest_size": 13,
+          "largest_share": 0.05078125
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320018,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 277,
+          "largest_size": 22,
+          "largest_share": 0.07942238267148015
+        },
+        {
+          "frame_index": 96,
+          "active_count": 267,
+          "largest_size": 12,
+          "largest_share": 0.0449438202247191
+        },
+        {
+          "frame_index": 160,
+          "active_count": 244,
+          "largest_size": 12,
+          "largest_share": 0.04918032786885246
+        },
+        {
+          "frame_index": 224,
+          "active_count": 231,
+          "largest_size": 10,
+          "largest_share": 0.04329004329004329
+        },
+        {
+          "frame_index": 288,
+          "active_count": 202,
+          "largest_size": 11,
+          "largest_share": 0.054455445544554455
+        },
+        {
+          "frame_index": 352,
+          "active_count": 253,
+          "largest_size": 15,
+          "largest_share": 0.05928853754940711
+        },
+        {
+          "frame_index": 416,
+          "active_count": 213,
+          "largest_size": 12,
+          "largest_share": 0.056338028169014086
+        },
+        {
+          "frame_index": 480,
+          "active_count": 280,
+          "largest_size": 10,
+          "largest_share": 0.03571428571428571
+        },
+        {
+          "frame_index": 544,
+          "active_count": 270,
+          "largest_size": 11,
+          "largest_share": 0.040740740740740744
+        },
+        {
+          "frame_index": 608,
+          "active_count": 265,
+          "largest_size": 9,
+          "largest_share": 0.033962264150943396
+        },
+        {
+          "frame_index": 672,
+          "active_count": 239,
+          "largest_size": 9,
+          "largest_share": 0.03765690376569038
+        },
+        {
+          "frame_index": 736,
+          "active_count": 214,
+          "largest_size": 11,
+          "largest_share": 0.0514018691588785
+        },
+        {
+          "frame_index": 800,
+          "active_count": 245,
+          "largest_size": 11,
+          "largest_share": 0.044897959183673466
+        },
+        {
+          "frame_index": 864,
+          "active_count": 222,
+          "largest_size": 17,
+          "largest_share": 0.07657657657657657
+        },
+        {
+          "frame_index": 928,
+          "active_count": 231,
+          "largest_size": 9,
+          "largest_share": 0.03896103896103896
+        },
+        {
+          "frame_index": 992,
+          "active_count": 236,
+          "largest_size": 16,
+          "largest_share": 0.06779661016949153
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320019,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 277,
+          "largest_size": 12,
+          "largest_share": 0.04332129963898917
+        },
+        {
+          "frame_index": 96,
+          "active_count": 226,
+          "largest_size": 11,
+          "largest_share": 0.048672566371681415
+        },
+        {
+          "frame_index": 160,
+          "active_count": 276,
+          "largest_size": 15,
+          "largest_share": 0.05434782608695652
+        },
+        {
+          "frame_index": 224,
+          "active_count": 268,
+          "largest_size": 16,
+          "largest_share": 0.05970149253731343
+        },
+        {
+          "frame_index": 288,
+          "active_count": 246,
+          "largest_size": 10,
+          "largest_share": 0.04065040650406504
+        },
+        {
+          "frame_index": 352,
+          "active_count": 219,
+          "largest_size": 24,
+          "largest_share": 0.1095890410958904
+        },
+        {
+          "frame_index": 416,
+          "active_count": 213,
+          "largest_size": 11,
+          "largest_share": 0.051643192488262914
+        },
+        {
+          "frame_index": 480,
+          "active_count": 256,
+          "largest_size": 10,
+          "largest_share": 0.0390625
+        },
+        {
+          "frame_index": 544,
+          "active_count": 224,
+          "largest_size": 8,
+          "largest_share": 0.03571428571428571
+        },
+        {
+          "frame_index": 608,
+          "active_count": 306,
+          "largest_size": 12,
+          "largest_share": 0.0392156862745098
+        },
+        {
+          "frame_index": 672,
+          "active_count": 256,
+          "largest_size": 17,
+          "largest_share": 0.06640625
+        },
+        {
+          "frame_index": 736,
+          "active_count": 234,
+          "largest_size": 9,
+          "largest_share": 0.038461538461538464
+        },
+        {
+          "frame_index": 800,
+          "active_count": 227,
+          "largest_size": 18,
+          "largest_share": 0.07929515418502203
+        },
+        {
+          "frame_index": 864,
+          "active_count": 231,
+          "largest_size": 14,
+          "largest_share": 0.06060606060606061
+        },
+        {
+          "frame_index": 928,
+          "active_count": 233,
+          "largest_size": 18,
+          "largest_share": 0.07725321888412018
+        },
+        {
+          "frame_index": 992,
+          "active_count": 243,
+          "largest_size": 7,
+          "largest_share": 0.02880658436213992
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320020,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 260,
+          "largest_size": 11,
+          "largest_share": 0.04230769230769231
+        },
+        {
+          "frame_index": 96,
+          "active_count": 233,
+          "largest_size": 13,
+          "largest_share": 0.055793991416309016
+        },
+        {
+          "frame_index": 160,
+          "active_count": 240,
+          "largest_size": 8,
+          "largest_share": 0.03333333333333333
+        },
+        {
+          "frame_index": 224,
+          "active_count": 245,
+          "largest_size": 14,
+          "largest_share": 0.05714285714285714
+        },
+        {
+          "frame_index": 288,
+          "active_count": 241,
+          "largest_size": 10,
+          "largest_share": 0.04149377593360996
+        },
+        {
+          "frame_index": 352,
+          "active_count": 209,
+          "largest_size": 11,
+          "largest_share": 0.05263157894736842
+        },
+        {
+          "frame_index": 416,
+          "active_count": 260,
+          "largest_size": 13,
+          "largest_share": 0.05
+        },
+        {
+          "frame_index": 480,
+          "active_count": 252,
+          "largest_size": 13,
+          "largest_share": 0.051587301587301584
+        },
+        {
+          "frame_index": 544,
+          "active_count": 245,
+          "largest_size": 11,
+          "largest_share": 0.044897959183673466
+        },
+        {
+          "frame_index": 608,
+          "active_count": 261,
+          "largest_size": 15,
+          "largest_share": 0.05747126436781609
+        },
+        {
+          "frame_index": 672,
+          "active_count": 206,
+          "largest_size": 9,
+          "largest_share": 0.043689320388349516
+        },
+        {
+          "frame_index": 736,
+          "active_count": 234,
+          "largest_size": 12,
+          "largest_share": 0.05128205128205128
+        },
+        {
+          "frame_index": 800,
+          "active_count": 222,
+          "largest_size": 8,
+          "largest_share": 0.036036036036036036
+        },
+        {
+          "frame_index": 864,
+          "active_count": 243,
+          "largest_size": 15,
+          "largest_share": 0.06172839506172839
+        },
+        {
+          "frame_index": 928,
+          "active_count": 212,
+          "largest_size": 11,
+          "largest_share": 0.05188679245283019
+        },
+        {
+          "frame_index": 992,
+          "active_count": 248,
+          "largest_size": 14,
+          "largest_share": 0.056451612903225805
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320021,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 240,
+          "largest_size": 11,
+          "largest_share": 0.04583333333333333
+        },
+        {
+          "frame_index": 96,
+          "active_count": 227,
+          "largest_size": 13,
+          "largest_share": 0.05726872246696035
+        },
+        {
+          "frame_index": 160,
+          "active_count": 193,
+          "largest_size": 12,
+          "largest_share": 0.06217616580310881
+        },
+        {
+          "frame_index": 224,
+          "active_count": 240,
+          "largest_size": 10,
+          "largest_share": 0.041666666666666664
+        },
+        {
+          "frame_index": 288,
+          "active_count": 239,
+          "largest_size": 16,
+          "largest_share": 0.06694560669456066
+        },
+        {
+          "frame_index": 352,
+          "active_count": 258,
+          "largest_size": 10,
+          "largest_share": 0.03875968992248062
+        },
+        {
+          "frame_index": 416,
+          "active_count": 237,
+          "largest_size": 14,
+          "largest_share": 0.05907172995780591
+        },
+        {
+          "frame_index": 480,
+          "active_count": 233,
+          "largest_size": 13,
+          "largest_share": 0.055793991416309016
+        },
+        {
+          "frame_index": 544,
+          "active_count": 191,
+          "largest_size": 13,
+          "largest_share": 0.06806282722513089
+        },
+        {
+          "frame_index": 608,
+          "active_count": 251,
+          "largest_size": 10,
+          "largest_share": 0.0398406374501992
+        },
+        {
+          "frame_index": 672,
+          "active_count": 245,
+          "largest_size": 18,
+          "largest_share": 0.07346938775510205
+        },
+        {
+          "frame_index": 736,
+          "active_count": 199,
+          "largest_size": 12,
+          "largest_share": 0.06030150753768844
+        },
+        {
+          "frame_index": 800,
+          "active_count": 204,
+          "largest_size": 11,
+          "largest_share": 0.05392156862745098
+        },
+        {
+          "frame_index": 864,
+          "active_count": 242,
+          "largest_size": 10,
+          "largest_share": 0.04132231404958678
+        },
+        {
+          "frame_index": 928,
+          "active_count": 266,
+          "largest_size": 14,
+          "largest_share": 0.05263157894736842
+        },
+        {
+          "frame_index": 992,
+          "active_count": 238,
+          "largest_size": 11,
+          "largest_share": 0.046218487394957986
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320022,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 218,
+          "largest_size": 12,
+          "largest_share": 0.05504587155963303
+        },
+        {
+          "frame_index": 96,
+          "active_count": 221,
+          "largest_size": 23,
+          "largest_share": 0.10407239819004525
+        },
+        {
+          "frame_index": 160,
+          "active_count": 273,
+          "largest_size": 26,
+          "largest_share": 0.09523809523809523
+        },
+        {
+          "frame_index": 224,
+          "active_count": 272,
+          "largest_size": 17,
+          "largest_share": 0.0625
+        },
+        {
+          "frame_index": 288,
+          "active_count": 289,
+          "largest_size": 14,
+          "largest_share": 0.04844290657439446
+        },
+        {
+          "frame_index": 352,
+          "active_count": 207,
+          "largest_size": 11,
+          "largest_share": 0.05314009661835749
+        },
+        {
+          "frame_index": 416,
+          "active_count": 169,
+          "largest_size": 11,
+          "largest_share": 0.0650887573964497
+        },
+        {
+          "frame_index": 480,
+          "active_count": 208,
+          "largest_size": 14,
+          "largest_share": 0.0673076923076923
+        },
+        {
+          "frame_index": 544,
+          "active_count": 270,
+          "largest_size": 9,
+          "largest_share": 0.03333333333333333
+        },
+        {
+          "frame_index": 608,
+          "active_count": 244,
+          "largest_size": 12,
+          "largest_share": 0.04918032786885246
+        },
+        {
+          "frame_index": 672,
+          "active_count": 211,
+          "largest_size": 7,
+          "largest_share": 0.03317535545023697
+        },
+        {
+          "frame_index": 736,
+          "active_count": 215,
+          "largest_size": 16,
+          "largest_share": 0.07441860465116279
+        },
+        {
+          "frame_index": 800,
+          "active_count": 202,
+          "largest_size": 9,
+          "largest_share": 0.04455445544554455
+        },
+        {
+          "frame_index": 864,
+          "active_count": 250,
+          "largest_size": 15,
+          "largest_share": 0.06
+        },
+        {
+          "frame_index": 928,
+          "active_count": 244,
+          "largest_size": 14,
+          "largest_share": 0.05737704918032787
+        },
+        {
+          "frame_index": 992,
+          "active_count": 202,
+          "largest_size": 10,
+          "largest_share": 0.04950495049504951
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320023,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 185,
+          "largest_size": 14,
+          "largest_share": 0.07567567567567568
+        },
+        {
+          "frame_index": 96,
+          "active_count": 273,
+          "largest_size": 11,
+          "largest_share": 0.040293040293040296
+        },
+        {
+          "frame_index": 160,
+          "active_count": 259,
+          "largest_size": 11,
+          "largest_share": 0.04247104247104247
+        },
+        {
+          "frame_index": 224,
+          "active_count": 237,
+          "largest_size": 17,
+          "largest_share": 0.07172995780590717
+        },
+        {
+          "frame_index": 288,
+          "active_count": 217,
+          "largest_size": 10,
+          "largest_share": 0.04608294930875576
+        },
+        {
+          "frame_index": 352,
+          "active_count": 206,
+          "largest_size": 10,
+          "largest_share": 0.04854368932038835
+        },
+        {
+          "frame_index": 416,
+          "active_count": 224,
+          "largest_size": 16,
+          "largest_share": 0.07142857142857142
+        },
+        {
+          "frame_index": 480,
+          "active_count": 199,
+          "largest_size": 12,
+          "largest_share": 0.06030150753768844
+        },
+        {
+          "frame_index": 544,
+          "active_count": 229,
+          "largest_size": 8,
+          "largest_share": 0.034934497816593885
+        },
+        {
+          "frame_index": 608,
+          "active_count": 171,
+          "largest_size": 7,
+          "largest_share": 0.04093567251461988
+        },
+        {
+          "frame_index": 672,
+          "active_count": 211,
+          "largest_size": 9,
+          "largest_share": 0.04265402843601896
+        },
+        {
+          "frame_index": 736,
+          "active_count": 244,
+          "largest_size": 13,
+          "largest_share": 0.05327868852459016
+        },
+        {
+          "frame_index": 800,
+          "active_count": 245,
+          "largest_size": 12,
+          "largest_share": 0.04897959183673469
+        },
+        {
+          "frame_index": 864,
+          "active_count": 241,
+          "largest_size": 9,
+          "largest_share": 0.03734439834024896
+        },
+        {
+          "frame_index": 928,
+          "active_count": 236,
+          "largest_size": 14,
+          "largest_share": 0.059322033898305086
+        },
+        {
+          "frame_index": 992,
+          "active_count": 224,
+          "largest_size": 22,
+          "largest_share": 0.09821428571428571
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320024,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 204,
+          "largest_size": 17,
+          "largest_share": 0.08333333333333333
+        },
+        {
+          "frame_index": 96,
+          "active_count": 226,
+          "largest_size": 10,
+          "largest_share": 0.04424778761061947
+        },
+        {
+          "frame_index": 160,
+          "active_count": 237,
+          "largest_size": 11,
+          "largest_share": 0.046413502109704644
+        },
+        {
+          "frame_index": 224,
+          "active_count": 194,
+          "largest_size": 8,
+          "largest_share": 0.041237113402061855
+        },
+        {
+          "frame_index": 288,
+          "active_count": 199,
+          "largest_size": 10,
+          "largest_share": 0.05025125628140704
+        },
+        {
+          "frame_index": 352,
+          "active_count": 236,
+          "largest_size": 8,
+          "largest_share": 0.03389830508474576
+        },
+        {
+          "frame_index": 416,
+          "active_count": 297,
+          "largest_size": 12,
+          "largest_share": 0.04040404040404041
+        },
+        {
+          "frame_index": 480,
+          "active_count": 277,
+          "largest_size": 14,
+          "largest_share": 0.05054151624548736
+        },
+        {
+          "frame_index": 544,
+          "active_count": 204,
+          "largest_size": 8,
+          "largest_share": 0.0392156862745098
+        },
+        {
+          "frame_index": 608,
+          "active_count": 212,
+          "largest_size": 11,
+          "largest_share": 0.05188679245283019
+        },
+        {
+          "frame_index": 672,
+          "active_count": 237,
+          "largest_size": 12,
+          "largest_share": 0.05063291139240506
+        },
+        {
+          "frame_index": 736,
+          "active_count": 255,
+          "largest_size": 12,
+          "largest_share": 0.047058823529411764
+        },
+        {
+          "frame_index": 800,
+          "active_count": 261,
+          "largest_size": 11,
+          "largest_share": 0.0421455938697318
+        },
+        {
+          "frame_index": 864,
+          "active_count": 244,
+          "largest_size": 15,
+          "largest_share": 0.06147540983606557
+        },
+        {
+          "frame_index": 928,
+          "active_count": 239,
+          "largest_size": 13,
+          "largest_share": 0.05439330543933055
+        },
+        {
+          "frame_index": 992,
+          "active_count": 198,
+          "largest_size": 12,
+          "largest_share": 0.06060606060606061
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320025,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 246,
+          "largest_size": 14,
+          "largest_share": 0.056910569105691054
+        },
+        {
+          "frame_index": 96,
+          "active_count": 247,
+          "largest_size": 9,
+          "largest_share": 0.03643724696356275
+        },
+        {
+          "frame_index": 160,
+          "active_count": 251,
+          "largest_size": 11,
+          "largest_share": 0.043824701195219126
+        },
+        {
+          "frame_index": 224,
+          "active_count": 268,
+          "largest_size": 10,
+          "largest_share": 0.03731343283582089
+        },
+        {
+          "frame_index": 288,
+          "active_count": 253,
+          "largest_size": 14,
+          "largest_share": 0.05533596837944664
+        },
+        {
+          "frame_index": 352,
+          "active_count": 232,
+          "largest_size": 11,
+          "largest_share": 0.04741379310344827
+        },
+        {
+          "frame_index": 416,
+          "active_count": 220,
+          "largest_size": 10,
+          "largest_share": 0.045454545454545456
+        },
+        {
+          "frame_index": 480,
+          "active_count": 240,
+          "largest_size": 15,
+          "largest_share": 0.0625
+        },
+        {
+          "frame_index": 544,
+          "active_count": 257,
+          "largest_size": 12,
+          "largest_share": 0.04669260700389105
+        },
+        {
+          "frame_index": 608,
+          "active_count": 245,
+          "largest_size": 12,
+          "largest_share": 0.04897959183673469
+        },
+        {
+          "frame_index": 672,
+          "active_count": 249,
+          "largest_size": 10,
+          "largest_share": 0.040160642570281124
+        },
+        {
+          "frame_index": 736,
+          "active_count": 246,
+          "largest_size": 14,
+          "largest_share": 0.056910569105691054
+        },
+        {
+          "frame_index": 800,
+          "active_count": 230,
+          "largest_size": 7,
+          "largest_share": 0.030434782608695653
+        },
+        {
+          "frame_index": 864,
+          "active_count": 240,
+          "largest_size": 9,
+          "largest_share": 0.0375
+        },
+        {
+          "frame_index": 928,
+          "active_count": 227,
+          "largest_size": 12,
+          "largest_share": 0.05286343612334802
+        },
+        {
+          "frame_index": 992,
+          "active_count": 218,
+          "largest_size": 8,
+          "largest_share": 0.03669724770642202
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320026,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 235,
+          "largest_size": 11,
+          "largest_share": 0.04680851063829787
+        },
+        {
+          "frame_index": 96,
+          "active_count": 205,
+          "largest_size": 11,
+          "largest_share": 0.05365853658536585
+        },
+        {
+          "frame_index": 160,
+          "active_count": 273,
+          "largest_size": 16,
+          "largest_share": 0.05860805860805861
+        },
+        {
+          "frame_index": 224,
+          "active_count": 204,
+          "largest_size": 10,
+          "largest_share": 0.049019607843137254
+        },
+        {
+          "frame_index": 288,
+          "active_count": 184,
+          "largest_size": 8,
+          "largest_share": 0.043478260869565216
+        },
+        {
+          "frame_index": 352,
+          "active_count": 210,
+          "largest_size": 8,
+          "largest_share": 0.0380952380952381
+        },
+        {
+          "frame_index": 416,
+          "active_count": 224,
+          "largest_size": 12,
+          "largest_share": 0.05357142857142857
+        },
+        {
+          "frame_index": 480,
+          "active_count": 232,
+          "largest_size": 10,
+          "largest_share": 0.04310344827586207
+        },
+        {
+          "frame_index": 544,
+          "active_count": 276,
+          "largest_size": 10,
+          "largest_share": 0.036231884057971016
+        },
+        {
+          "frame_index": 608,
+          "active_count": 180,
+          "largest_size": 7,
+          "largest_share": 0.03888888888888889
+        },
+        {
+          "frame_index": 672,
+          "active_count": 187,
+          "largest_size": 10,
+          "largest_share": 0.053475935828877004
+        },
+        {
+          "frame_index": 736,
+          "active_count": 268,
+          "largest_size": 20,
+          "largest_share": 0.07462686567164178
+        },
+        {
+          "frame_index": 800,
+          "active_count": 272,
+          "largest_size": 17,
+          "largest_share": 0.0625
+        },
+        {
+          "frame_index": 864,
+          "active_count": 281,
+          "largest_size": 12,
+          "largest_share": 0.042704626334519574
+        },
+        {
+          "frame_index": 928,
+          "active_count": 262,
+          "largest_size": 11,
+          "largest_share": 0.04198473282442748
+        },
+        {
+          "frame_index": 992,
+          "active_count": 196,
+          "largest_size": 10,
+          "largest_share": 0.05102040816326531
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320027,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 255,
+          "largest_size": 9,
+          "largest_share": 0.03529411764705882
+        },
+        {
+          "frame_index": 96,
+          "active_count": 151,
+          "largest_size": 10,
+          "largest_share": 0.06622516556291391
+        },
+        {
+          "frame_index": 160,
+          "active_count": 198,
+          "largest_size": 12,
+          "largest_share": 0.06060606060606061
+        },
+        {
+          "frame_index": 224,
+          "active_count": 227,
+          "largest_size": 12,
+          "largest_share": 0.05286343612334802
+        },
+        {
+          "frame_index": 288,
+          "active_count": 265,
+          "largest_size": 9,
+          "largest_share": 0.033962264150943396
+        },
+        {
+          "frame_index": 352,
+          "active_count": 226,
+          "largest_size": 11,
+          "largest_share": 0.048672566371681415
+        },
+        {
+          "frame_index": 416,
+          "active_count": 214,
+          "largest_size": 5,
+          "largest_share": 0.02336448598130841
+        },
+        {
+          "frame_index": 480,
+          "active_count": 229,
+          "largest_size": 9,
+          "largest_share": 0.039301310043668124
+        },
+        {
+          "frame_index": 544,
+          "active_count": 241,
+          "largest_size": 10,
+          "largest_share": 0.04149377593360996
+        },
+        {
+          "frame_index": 608,
+          "active_count": 194,
+          "largest_size": 11,
+          "largest_share": 0.05670103092783505
+        },
+        {
+          "frame_index": 672,
+          "active_count": 252,
+          "largest_size": 13,
+          "largest_share": 0.051587301587301584
+        },
+        {
+          "frame_index": 736,
+          "active_count": 227,
+          "largest_size": 10,
+          "largest_share": 0.04405286343612335
+        },
+        {
+          "frame_index": 800,
+          "active_count": 266,
+          "largest_size": 12,
+          "largest_share": 0.045112781954887216
+        },
+        {
+          "frame_index": 864,
+          "active_count": 233,
+          "largest_size": 17,
+          "largest_share": 0.07296137339055794
+        },
+        {
+          "frame_index": 928,
+          "active_count": 261,
+          "largest_size": 9,
+          "largest_share": 0.034482758620689655
+        },
+        {
+          "frame_index": 992,
+          "active_count": 202,
+          "largest_size": 13,
+          "largest_share": 0.06435643564356436
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320028,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 281,
+          "largest_size": 12,
+          "largest_share": 0.042704626334519574
+        },
+        {
+          "frame_index": 96,
+          "active_count": 226,
+          "largest_size": 9,
+          "largest_share": 0.03982300884955752
+        },
+        {
+          "frame_index": 160,
+          "active_count": 261,
+          "largest_size": 15,
+          "largest_share": 0.05747126436781609
+        },
+        {
+          "frame_index": 224,
+          "active_count": 219,
+          "largest_size": 9,
+          "largest_share": 0.0410958904109589
+        },
+        {
+          "frame_index": 288,
+          "active_count": 222,
+          "largest_size": 13,
+          "largest_share": 0.05855855855855856
+        },
+        {
+          "frame_index": 352,
+          "active_count": 223,
+          "largest_size": 12,
+          "largest_share": 0.053811659192825115
+        },
+        {
+          "frame_index": 416,
+          "active_count": 240,
+          "largest_size": 12,
+          "largest_share": 0.05
+        },
+        {
+          "frame_index": 480,
+          "active_count": 271,
+          "largest_size": 9,
+          "largest_share": 0.033210332103321034
+        },
+        {
+          "frame_index": 544,
+          "active_count": 213,
+          "largest_size": 22,
+          "largest_share": 0.10328638497652583
+        },
+        {
+          "frame_index": 608,
+          "active_count": 266,
+          "largest_size": 8,
+          "largest_share": 0.03007518796992481
+        },
+        {
+          "frame_index": 672,
+          "active_count": 271,
+          "largest_size": 14,
+          "largest_share": 0.05166051660516605
+        },
+        {
+          "frame_index": 736,
+          "active_count": 230,
+          "largest_size": 18,
+          "largest_share": 0.0782608695652174
+        },
+        {
+          "frame_index": 800,
+          "active_count": 200,
+          "largest_size": 13,
+          "largest_share": 0.065
+        },
+        {
+          "frame_index": 864,
+          "active_count": 231,
+          "largest_size": 17,
+          "largest_share": 0.0735930735930736
+        },
+        {
+          "frame_index": 928,
+          "active_count": 224,
+          "largest_size": 8,
+          "largest_share": 0.03571428571428571
+        },
+        {
+          "frame_index": 992,
+          "active_count": 254,
+          "largest_size": 10,
+          "largest_share": 0.03937007874015748
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320029,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 243,
+          "largest_size": 12,
+          "largest_share": 0.04938271604938271
+        },
+        {
+          "frame_index": 96,
+          "active_count": 186,
+          "largest_size": 21,
+          "largest_share": 0.11290322580645161
+        },
+        {
+          "frame_index": 160,
+          "active_count": 276,
+          "largest_size": 15,
+          "largest_share": 0.05434782608695652
+        },
+        {
+          "frame_index": 224,
+          "active_count": 221,
+          "largest_size": 10,
+          "largest_share": 0.04524886877828054
+        },
+        {
+          "frame_index": 288,
+          "active_count": 252,
+          "largest_size": 21,
+          "largest_share": 0.08333333333333333
+        },
+        {
+          "frame_index": 352,
+          "active_count": 291,
+          "largest_size": 15,
+          "largest_share": 0.05154639175257732
+        },
+        {
+          "frame_index": 416,
+          "active_count": 235,
+          "largest_size": 10,
+          "largest_share": 0.0425531914893617
+        },
+        {
+          "frame_index": 480,
+          "active_count": 231,
+          "largest_size": 13,
+          "largest_share": 0.05627705627705628
+        },
+        {
+          "frame_index": 544,
+          "active_count": 230,
+          "largest_size": 16,
+          "largest_share": 0.06956521739130435
+        },
+        {
+          "frame_index": 608,
+          "active_count": 239,
+          "largest_size": 11,
+          "largest_share": 0.04602510460251046
+        },
+        {
+          "frame_index": 672,
+          "active_count": 246,
+          "largest_size": 11,
+          "largest_share": 0.044715447154471545
+        },
+        {
+          "frame_index": 736,
+          "active_count": 255,
+          "largest_size": 8,
+          "largest_share": 0.03137254901960784
+        },
+        {
+          "frame_index": 800,
+          "active_count": 248,
+          "largest_size": 17,
+          "largest_share": 0.06854838709677419
+        },
+        {
+          "frame_index": 864,
+          "active_count": 318,
+          "largest_size": 14,
+          "largest_share": 0.0440251572327044
+        },
+        {
+          "frame_index": 928,
+          "active_count": 278,
+          "largest_size": 13,
+          "largest_share": 0.046762589928057555
+        },
+        {
+          "frame_index": 992,
+          "active_count": 260,
+          "largest_size": 13,
+          "largest_share": 0.05
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320030,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 231,
+          "largest_size": 9,
+          "largest_share": 0.03896103896103896
+        },
+        {
+          "frame_index": 96,
+          "active_count": 226,
+          "largest_size": 16,
+          "largest_share": 0.07079646017699115
+        },
+        {
+          "frame_index": 160,
+          "active_count": 250,
+          "largest_size": 12,
+          "largest_share": 0.048
+        },
+        {
+          "frame_index": 224,
+          "active_count": 251,
+          "largest_size": 10,
+          "largest_share": 0.0398406374501992
+        },
+        {
+          "frame_index": 288,
+          "active_count": 239,
+          "largest_size": 11,
+          "largest_share": 0.04602510460251046
+        },
+        {
+          "frame_index": 352,
+          "active_count": 233,
+          "largest_size": 14,
+          "largest_share": 0.060085836909871244
+        },
+        {
+          "frame_index": 416,
+          "active_count": 246,
+          "largest_size": 33,
+          "largest_share": 0.13414634146341464
+        },
+        {
+          "frame_index": 480,
+          "active_count": 239,
+          "largest_size": 16,
+          "largest_share": 0.06694560669456066
+        },
+        {
+          "frame_index": 544,
+          "active_count": 185,
+          "largest_size": 9,
+          "largest_share": 0.04864864864864865
+        },
+        {
+          "frame_index": 608,
+          "active_count": 169,
+          "largest_size": 5,
+          "largest_share": 0.029585798816568046
+        },
+        {
+          "frame_index": 672,
+          "active_count": 197,
+          "largest_size": 9,
+          "largest_share": 0.04568527918781726
+        },
+        {
+          "frame_index": 736,
+          "active_count": 232,
+          "largest_size": 10,
+          "largest_share": 0.04310344827586207
+        },
+        {
+          "frame_index": 800,
+          "active_count": 199,
+          "largest_size": 8,
+          "largest_share": 0.04020100502512563
+        },
+        {
+          "frame_index": 864,
+          "active_count": 227,
+          "largest_size": 17,
+          "largest_share": 0.07488986784140969
+        },
+        {
+          "frame_index": 928,
+          "active_count": 261,
+          "largest_size": 14,
+          "largest_share": 0.05363984674329502
+        },
+        {
+          "frame_index": 992,
+          "active_count": 251,
+          "largest_size": 16,
+          "largest_share": 0.06374501992031872
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "bernoulli",
+      "seed": 300320031,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 204,
+          "largest_size": 9,
+          "largest_share": 0.04411764705882353
+        },
+        {
+          "frame_index": 96,
+          "active_count": 237,
+          "largest_size": 12,
+          "largest_share": 0.05063291139240506
+        },
+        {
+          "frame_index": 160,
+          "active_count": 317,
+          "largest_size": 17,
+          "largest_share": 0.05362776025236593
+        },
+        {
+          "frame_index": 224,
+          "active_count": 245,
+          "largest_size": 12,
+          "largest_share": 0.04897959183673469
+        },
+        {
+          "frame_index": 288,
+          "active_count": 256,
+          "largest_size": 22,
+          "largest_share": 0.0859375
+        },
+        {
+          "frame_index": 352,
+          "active_count": 238,
+          "largest_size": 10,
+          "largest_share": 0.04201680672268908
+        },
+        {
+          "frame_index": 416,
+          "active_count": 268,
+          "largest_size": 12,
+          "largest_share": 0.04477611940298507
+        },
+        {
+          "frame_index": 480,
+          "active_count": 232,
+          "largest_size": 11,
+          "largest_share": 0.04741379310344827
+        },
+        {
+          "frame_index": 544,
+          "active_count": 227,
+          "largest_size": 9,
+          "largest_share": 0.039647577092511016
+        },
+        {
+          "frame_index": 608,
+          "active_count": 225,
+          "largest_size": 13,
+          "largest_share": 0.057777777777777775
+        },
+        {
+          "frame_index": 672,
+          "active_count": 232,
+          "largest_size": 11,
+          "largest_share": 0.04741379310344827
+        },
+        {
+          "frame_index": 736,
+          "active_count": 237,
+          "largest_size": 10,
+          "largest_share": 0.04219409282700422
+        },
+        {
+          "frame_index": 800,
+          "active_count": 179,
+          "largest_size": 9,
+          "largest_share": 0.05027932960893855
+        },
+        {
+          "frame_index": 864,
+          "active_count": 213,
+          "largest_size": 7,
+          "largest_share": 0.03286384976525822
+        },
+        {
+          "frame_index": 928,
+          "active_count": 200,
+          "largest_size": 10,
+          "largest_share": 0.05
+        },
+        {
+          "frame_index": 992,
+          "active_count": 237,
+          "largest_size": 14,
+          "largest_share": 0.05907172995780591
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321000,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 202,
+          "largest_size": 9,
+          "largest_share": 0.04455445544554455
+        },
+        {
+          "frame_index": 96,
+          "active_count": 266,
+          "largest_size": 20,
+          "largest_share": 0.07518796992481203
+        },
+        {
+          "frame_index": 160,
+          "active_count": 235,
+          "largest_size": 9,
+          "largest_share": 0.03829787234042553
+        },
+        {
+          "frame_index": 224,
+          "active_count": 239,
+          "largest_size": 9,
+          "largest_share": 0.03765690376569038
+        },
+        {
+          "frame_index": 288,
+          "active_count": 192,
+          "largest_size": 10,
+          "largest_share": 0.052083333333333336
+        },
+        {
+          "frame_index": 352,
+          "active_count": 277,
+          "largest_size": 15,
+          "largest_share": 0.05415162454873646
+        },
+        {
+          "frame_index": 416,
+          "active_count": 225,
+          "largest_size": 12,
+          "largest_share": 0.05333333333333334
+        },
+        {
+          "frame_index": 480,
+          "active_count": 201,
+          "largest_size": 17,
+          "largest_share": 0.0845771144278607
+        },
+        {
+          "frame_index": 544,
+          "active_count": 214,
+          "largest_size": 12,
+          "largest_share": 0.056074766355140186
+        },
+        {
+          "frame_index": 608,
+          "active_count": 216,
+          "largest_size": 13,
+          "largest_share": 0.06018518518518518
+        },
+        {
+          "frame_index": 672,
+          "active_count": 281,
+          "largest_size": 15,
+          "largest_share": 0.05338078291814947
+        },
+        {
+          "frame_index": 736,
+          "active_count": 256,
+          "largest_size": 11,
+          "largest_share": 0.04296875
+        },
+        {
+          "frame_index": 800,
+          "active_count": 192,
+          "largest_size": 14,
+          "largest_share": 0.07291666666666667
+        },
+        {
+          "frame_index": 864,
+          "active_count": 214,
+          "largest_size": 9,
+          "largest_share": 0.04205607476635514
+        },
+        {
+          "frame_index": 928,
+          "active_count": 260,
+          "largest_size": 18,
+          "largest_share": 0.06923076923076923
+        },
+        {
+          "frame_index": 992,
+          "active_count": 286,
+          "largest_size": 23,
+          "largest_share": 0.08041958041958042
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321001,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 271,
+          "largest_size": 10,
+          "largest_share": 0.03690036900369004
+        },
+        {
+          "frame_index": 96,
+          "active_count": 272,
+          "largest_size": 16,
+          "largest_share": 0.058823529411764705
+        },
+        {
+          "frame_index": 160,
+          "active_count": 288,
+          "largest_size": 15,
+          "largest_share": 0.052083333333333336
+        },
+        {
+          "frame_index": 224,
+          "active_count": 234,
+          "largest_size": 21,
+          "largest_share": 0.08974358974358974
+        },
+        {
+          "frame_index": 288,
+          "active_count": 258,
+          "largest_size": 19,
+          "largest_share": 0.07364341085271318
+        },
+        {
+          "frame_index": 352,
+          "active_count": 208,
+          "largest_size": 10,
+          "largest_share": 0.04807692307692308
+        },
+        {
+          "frame_index": 416,
+          "active_count": 222,
+          "largest_size": 10,
+          "largest_share": 0.04504504504504504
+        },
+        {
+          "frame_index": 480,
+          "active_count": 260,
+          "largest_size": 11,
+          "largest_share": 0.04230769230769231
+        },
+        {
+          "frame_index": 544,
+          "active_count": 258,
+          "largest_size": 13,
+          "largest_share": 0.050387596899224806
+        },
+        {
+          "frame_index": 608,
+          "active_count": 224,
+          "largest_size": 14,
+          "largest_share": 0.0625
+        },
+        {
+          "frame_index": 672,
+          "active_count": 244,
+          "largest_size": 11,
+          "largest_share": 0.045081967213114756
+        },
+        {
+          "frame_index": 736,
+          "active_count": 245,
+          "largest_size": 15,
+          "largest_share": 0.061224489795918366
+        },
+        {
+          "frame_index": 800,
+          "active_count": 214,
+          "largest_size": 10,
+          "largest_share": 0.04672897196261682
+        },
+        {
+          "frame_index": 864,
+          "active_count": 217,
+          "largest_size": 9,
+          "largest_share": 0.041474654377880185
+        },
+        {
+          "frame_index": 928,
+          "active_count": 200,
+          "largest_size": 18,
+          "largest_share": 0.09
+        },
+        {
+          "frame_index": 992,
+          "active_count": 193,
+          "largest_size": 10,
+          "largest_share": 0.05181347150259067
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321002,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 232,
+          "largest_size": 17,
+          "largest_share": 0.07327586206896551
+        },
+        {
+          "frame_index": 96,
+          "active_count": 217,
+          "largest_size": 12,
+          "largest_share": 0.055299539170506916
+        },
+        {
+          "frame_index": 160,
+          "active_count": 213,
+          "largest_size": 11,
+          "largest_share": 0.051643192488262914
+        },
+        {
+          "frame_index": 224,
+          "active_count": 191,
+          "largest_size": 11,
+          "largest_share": 0.05759162303664921
+        },
+        {
+          "frame_index": 288,
+          "active_count": 198,
+          "largest_size": 12,
+          "largest_share": 0.06060606060606061
+        },
+        {
+          "frame_index": 352,
+          "active_count": 218,
+          "largest_size": 8,
+          "largest_share": 0.03669724770642202
+        },
+        {
+          "frame_index": 416,
+          "active_count": 238,
+          "largest_size": 11,
+          "largest_share": 0.046218487394957986
+        },
+        {
+          "frame_index": 480,
+          "active_count": 185,
+          "largest_size": 11,
+          "largest_share": 0.05945945945945946
+        },
+        {
+          "frame_index": 544,
+          "active_count": 274,
+          "largest_size": 15,
+          "largest_share": 0.05474452554744526
+        },
+        {
+          "frame_index": 608,
+          "active_count": 240,
+          "largest_size": 14,
+          "largest_share": 0.058333333333333334
+        },
+        {
+          "frame_index": 672,
+          "active_count": 246,
+          "largest_size": 9,
+          "largest_share": 0.036585365853658534
+        },
+        {
+          "frame_index": 736,
+          "active_count": 246,
+          "largest_size": 15,
+          "largest_share": 0.06097560975609756
+        },
+        {
+          "frame_index": 800,
+          "active_count": 233,
+          "largest_size": 11,
+          "largest_share": 0.04721030042918455
+        },
+        {
+          "frame_index": 864,
+          "active_count": 207,
+          "largest_size": 9,
+          "largest_share": 0.043478260869565216
+        },
+        {
+          "frame_index": 928,
+          "active_count": 223,
+          "largest_size": 9,
+          "largest_share": 0.04035874439461883
+        },
+        {
+          "frame_index": 992,
+          "active_count": 203,
+          "largest_size": 9,
+          "largest_share": 0.04433497536945813
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321003,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 238,
+          "largest_size": 13,
+          "largest_share": 0.0546218487394958
+        },
+        {
+          "frame_index": 96,
+          "active_count": 217,
+          "largest_size": 18,
+          "largest_share": 0.08294930875576037
+        },
+        {
+          "frame_index": 160,
+          "active_count": 247,
+          "largest_size": 11,
+          "largest_share": 0.044534412955465584
+        },
+        {
+          "frame_index": 224,
+          "active_count": 240,
+          "largest_size": 17,
+          "largest_share": 0.07083333333333333
+        },
+        {
+          "frame_index": 288,
+          "active_count": 211,
+          "largest_size": 15,
+          "largest_share": 0.07109004739336493
+        },
+        {
+          "frame_index": 352,
+          "active_count": 227,
+          "largest_size": 11,
+          "largest_share": 0.048458149779735685
+        },
+        {
+          "frame_index": 416,
+          "active_count": 257,
+          "largest_size": 10,
+          "largest_share": 0.038910505836575876
+        },
+        {
+          "frame_index": 480,
+          "active_count": 288,
+          "largest_size": 18,
+          "largest_share": 0.0625
+        },
+        {
+          "frame_index": 544,
+          "active_count": 245,
+          "largest_size": 14,
+          "largest_share": 0.05714285714285714
+        },
+        {
+          "frame_index": 608,
+          "active_count": 195,
+          "largest_size": 14,
+          "largest_share": 0.07179487179487179
+        },
+        {
+          "frame_index": 672,
+          "active_count": 210,
+          "largest_size": 8,
+          "largest_share": 0.0380952380952381
+        },
+        {
+          "frame_index": 736,
+          "active_count": 203,
+          "largest_size": 11,
+          "largest_share": 0.054187192118226604
+        },
+        {
+          "frame_index": 800,
+          "active_count": 223,
+          "largest_size": 8,
+          "largest_share": 0.03587443946188341
+        },
+        {
+          "frame_index": 864,
+          "active_count": 252,
+          "largest_size": 13,
+          "largest_share": 0.051587301587301584
+        },
+        {
+          "frame_index": 928,
+          "active_count": 263,
+          "largest_size": 13,
+          "largest_share": 0.049429657794676805
+        },
+        {
+          "frame_index": 992,
+          "active_count": 245,
+          "largest_size": 10,
+          "largest_share": 0.04081632653061224
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321004,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 236,
+          "largest_size": 10,
+          "largest_share": 0.0423728813559322
+        },
+        {
+          "frame_index": 96,
+          "active_count": 277,
+          "largest_size": 10,
+          "largest_share": 0.036101083032490974
+        },
+        {
+          "frame_index": 160,
+          "active_count": 285,
+          "largest_size": 13,
+          "largest_share": 0.0456140350877193
+        },
+        {
+          "frame_index": 224,
+          "active_count": 233,
+          "largest_size": 13,
+          "largest_share": 0.055793991416309016
+        },
+        {
+          "frame_index": 288,
+          "active_count": 228,
+          "largest_size": 15,
+          "largest_share": 0.06578947368421052
+        },
+        {
+          "frame_index": 352,
+          "active_count": 261,
+          "largest_size": 22,
+          "largest_share": 0.0842911877394636
+        },
+        {
+          "frame_index": 416,
+          "active_count": 206,
+          "largest_size": 9,
+          "largest_share": 0.043689320388349516
+        },
+        {
+          "frame_index": 480,
+          "active_count": 230,
+          "largest_size": 14,
+          "largest_share": 0.06086956521739131
+        },
+        {
+          "frame_index": 544,
+          "active_count": 273,
+          "largest_size": 12,
+          "largest_share": 0.04395604395604396
+        },
+        {
+          "frame_index": 608,
+          "active_count": 237,
+          "largest_size": 13,
+          "largest_share": 0.05485232067510549
+        },
+        {
+          "frame_index": 672,
+          "active_count": 250,
+          "largest_size": 11,
+          "largest_share": 0.044
+        },
+        {
+          "frame_index": 736,
+          "active_count": 224,
+          "largest_size": 10,
+          "largest_share": 0.044642857142857144
+        },
+        {
+          "frame_index": 800,
+          "active_count": 236,
+          "largest_size": 13,
+          "largest_share": 0.05508474576271186
+        },
+        {
+          "frame_index": 864,
+          "active_count": 226,
+          "largest_size": 11,
+          "largest_share": 0.048672566371681415
+        },
+        {
+          "frame_index": 928,
+          "active_count": 202,
+          "largest_size": 10,
+          "largest_share": 0.04950495049504951
+        },
+        {
+          "frame_index": 992,
+          "active_count": 239,
+          "largest_size": 9,
+          "largest_share": 0.03765690376569038
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321005,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 247,
+          "largest_size": 9,
+          "largest_share": 0.03643724696356275
+        },
+        {
+          "frame_index": 96,
+          "active_count": 231,
+          "largest_size": 9,
+          "largest_share": 0.03896103896103896
+        },
+        {
+          "frame_index": 160,
+          "active_count": 279,
+          "largest_size": 20,
+          "largest_share": 0.07168458781362007
+        },
+        {
+          "frame_index": 224,
+          "active_count": 286,
+          "largest_size": 19,
+          "largest_share": 0.06643356643356643
+        },
+        {
+          "frame_index": 288,
+          "active_count": 222,
+          "largest_size": 11,
+          "largest_share": 0.04954954954954955
+        },
+        {
+          "frame_index": 352,
+          "active_count": 229,
+          "largest_size": 10,
+          "largest_share": 0.043668122270742356
+        },
+        {
+          "frame_index": 416,
+          "active_count": 220,
+          "largest_size": 9,
+          "largest_share": 0.04090909090909091
+        },
+        {
+          "frame_index": 480,
+          "active_count": 215,
+          "largest_size": 6,
+          "largest_share": 0.027906976744186046
+        },
+        {
+          "frame_index": 544,
+          "active_count": 273,
+          "largest_size": 11,
+          "largest_share": 0.040293040293040296
+        },
+        {
+          "frame_index": 608,
+          "active_count": 299,
+          "largest_size": 18,
+          "largest_share": 0.06020066889632107
+        },
+        {
+          "frame_index": 672,
+          "active_count": 211,
+          "largest_size": 9,
+          "largest_share": 0.04265402843601896
+        },
+        {
+          "frame_index": 736,
+          "active_count": 210,
+          "largest_size": 9,
+          "largest_share": 0.04285714285714286
+        },
+        {
+          "frame_index": 800,
+          "active_count": 255,
+          "largest_size": 17,
+          "largest_share": 0.06666666666666667
+        },
+        {
+          "frame_index": 864,
+          "active_count": 198,
+          "largest_size": 11,
+          "largest_share": 0.05555555555555555
+        },
+        {
+          "frame_index": 928,
+          "active_count": 257,
+          "largest_size": 11,
+          "largest_share": 0.042801556420233464
+        },
+        {
+          "frame_index": 992,
+          "active_count": 221,
+          "largest_size": 13,
+          "largest_share": 0.058823529411764705
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321006,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 237,
+          "largest_size": 12,
+          "largest_share": 0.05063291139240506
+        },
+        {
+          "frame_index": 96,
+          "active_count": 239,
+          "largest_size": 12,
+          "largest_share": 0.0502092050209205
+        },
+        {
+          "frame_index": 160,
+          "active_count": 264,
+          "largest_size": 15,
+          "largest_share": 0.056818181818181816
+        },
+        {
+          "frame_index": 224,
+          "active_count": 235,
+          "largest_size": 9,
+          "largest_share": 0.03829787234042553
+        },
+        {
+          "frame_index": 288,
+          "active_count": 255,
+          "largest_size": 14,
+          "largest_share": 0.054901960784313725
+        },
+        {
+          "frame_index": 352,
+          "active_count": 200,
+          "largest_size": 11,
+          "largest_share": 0.055
+        },
+        {
+          "frame_index": 416,
+          "active_count": 226,
+          "largest_size": 14,
+          "largest_share": 0.061946902654867256
+        },
+        {
+          "frame_index": 480,
+          "active_count": 233,
+          "largest_size": 16,
+          "largest_share": 0.06866952789699571
+        },
+        {
+          "frame_index": 544,
+          "active_count": 245,
+          "largest_size": 14,
+          "largest_share": 0.05714285714285714
+        },
+        {
+          "frame_index": 608,
+          "active_count": 240,
+          "largest_size": 16,
+          "largest_share": 0.06666666666666667
+        },
+        {
+          "frame_index": 672,
+          "active_count": 251,
+          "largest_size": 10,
+          "largest_share": 0.0398406374501992
+        },
+        {
+          "frame_index": 736,
+          "active_count": 199,
+          "largest_size": 20,
+          "largest_share": 0.10050251256281408
+        },
+        {
+          "frame_index": 800,
+          "active_count": 214,
+          "largest_size": 18,
+          "largest_share": 0.08411214953271028
+        },
+        {
+          "frame_index": 864,
+          "active_count": 188,
+          "largest_size": 18,
+          "largest_share": 0.09574468085106383
+        },
+        {
+          "frame_index": 928,
+          "active_count": 219,
+          "largest_size": 10,
+          "largest_share": 0.045662100456621
+        },
+        {
+          "frame_index": 992,
+          "active_count": 228,
+          "largest_size": 11,
+          "largest_share": 0.04824561403508772
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321007,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 203,
+          "largest_size": 11,
+          "largest_share": 0.054187192118226604
+        },
+        {
+          "frame_index": 96,
+          "active_count": 208,
+          "largest_size": 14,
+          "largest_share": 0.0673076923076923
+        },
+        {
+          "frame_index": 160,
+          "active_count": 262,
+          "largest_size": 10,
+          "largest_share": 0.03816793893129771
+        },
+        {
+          "frame_index": 224,
+          "active_count": 220,
+          "largest_size": 17,
+          "largest_share": 0.07727272727272727
+        },
+        {
+          "frame_index": 288,
+          "active_count": 241,
+          "largest_size": 13,
+          "largest_share": 0.05394190871369295
+        },
+        {
+          "frame_index": 352,
+          "active_count": 214,
+          "largest_size": 12,
+          "largest_share": 0.056074766355140186
+        },
+        {
+          "frame_index": 416,
+          "active_count": 243,
+          "largest_size": 15,
+          "largest_share": 0.06172839506172839
+        },
+        {
+          "frame_index": 480,
+          "active_count": 228,
+          "largest_size": 10,
+          "largest_share": 0.043859649122807015
+        },
+        {
+          "frame_index": 544,
+          "active_count": 244,
+          "largest_size": 11,
+          "largest_share": 0.045081967213114756
+        },
+        {
+          "frame_index": 608,
+          "active_count": 283,
+          "largest_size": 21,
+          "largest_share": 0.07420494699646643
+        },
+        {
+          "frame_index": 672,
+          "active_count": 247,
+          "largest_size": 11,
+          "largest_share": 0.044534412955465584
+        },
+        {
+          "frame_index": 736,
+          "active_count": 277,
+          "largest_size": 13,
+          "largest_share": 0.04693140794223827
+        },
+        {
+          "frame_index": 800,
+          "active_count": 244,
+          "largest_size": 13,
+          "largest_share": 0.05327868852459016
+        },
+        {
+          "frame_index": 864,
+          "active_count": 184,
+          "largest_size": 9,
+          "largest_share": 0.04891304347826087
+        },
+        {
+          "frame_index": 928,
+          "active_count": 234,
+          "largest_size": 15,
+          "largest_share": 0.0641025641025641
+        },
+        {
+          "frame_index": 992,
+          "active_count": 250,
+          "largest_size": 17,
+          "largest_share": 0.068
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321008,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 227,
+          "largest_size": 11,
+          "largest_share": 0.048458149779735685
+        },
+        {
+          "frame_index": 96,
+          "active_count": 238,
+          "largest_size": 10,
+          "largest_share": 0.04201680672268908
+        },
+        {
+          "frame_index": 160,
+          "active_count": 195,
+          "largest_size": 11,
+          "largest_share": 0.05641025641025641
+        },
+        {
+          "frame_index": 224,
+          "active_count": 212,
+          "largest_size": 17,
+          "largest_share": 0.08018867924528301
+        },
+        {
+          "frame_index": 288,
+          "active_count": 273,
+          "largest_size": 17,
+          "largest_share": 0.06227106227106227
+        },
+        {
+          "frame_index": 352,
+          "active_count": 208,
+          "largest_size": 20,
+          "largest_share": 0.09615384615384616
+        },
+        {
+          "frame_index": 416,
+          "active_count": 229,
+          "largest_size": 9,
+          "largest_share": 0.039301310043668124
+        },
+        {
+          "frame_index": 480,
+          "active_count": 207,
+          "largest_size": 8,
+          "largest_share": 0.03864734299516908
+        },
+        {
+          "frame_index": 544,
+          "active_count": 212,
+          "largest_size": 13,
+          "largest_share": 0.06132075471698113
+        },
+        {
+          "frame_index": 608,
+          "active_count": 270,
+          "largest_size": 18,
+          "largest_share": 0.06666666666666667
+        },
+        {
+          "frame_index": 672,
+          "active_count": 217,
+          "largest_size": 13,
+          "largest_share": 0.059907834101382486
+        },
+        {
+          "frame_index": 736,
+          "active_count": 259,
+          "largest_size": 10,
+          "largest_share": 0.03861003861003861
+        },
+        {
+          "frame_index": 800,
+          "active_count": 235,
+          "largest_size": 14,
+          "largest_share": 0.059574468085106386
+        },
+        {
+          "frame_index": 864,
+          "active_count": 234,
+          "largest_size": 17,
+          "largest_share": 0.07264957264957266
+        },
+        {
+          "frame_index": 928,
+          "active_count": 210,
+          "largest_size": 15,
+          "largest_share": 0.07142857142857142
+        },
+        {
+          "frame_index": 992,
+          "active_count": 226,
+          "largest_size": 12,
+          "largest_share": 0.05309734513274336
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321009,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 227,
+          "largest_size": 9,
+          "largest_share": 0.039647577092511016
+        },
+        {
+          "frame_index": 96,
+          "active_count": 228,
+          "largest_size": 17,
+          "largest_share": 0.07456140350877193
+        },
+        {
+          "frame_index": 160,
+          "active_count": 214,
+          "largest_size": 11,
+          "largest_share": 0.0514018691588785
+        },
+        {
+          "frame_index": 224,
+          "active_count": 202,
+          "largest_size": 10,
+          "largest_share": 0.04950495049504951
+        },
+        {
+          "frame_index": 288,
+          "active_count": 314,
+          "largest_size": 14,
+          "largest_share": 0.044585987261146494
+        },
+        {
+          "frame_index": 352,
+          "active_count": 213,
+          "largest_size": 8,
+          "largest_share": 0.03755868544600939
+        },
+        {
+          "frame_index": 416,
+          "active_count": 240,
+          "largest_size": 11,
+          "largest_share": 0.04583333333333333
+        },
+        {
+          "frame_index": 480,
+          "active_count": 259,
+          "largest_size": 10,
+          "largest_share": 0.03861003861003861
+        },
+        {
+          "frame_index": 544,
+          "active_count": 240,
+          "largest_size": 9,
+          "largest_share": 0.0375
+        },
+        {
+          "frame_index": 608,
+          "active_count": 301,
+          "largest_size": 18,
+          "largest_share": 0.059800664451827246
+        },
+        {
+          "frame_index": 672,
+          "active_count": 242,
+          "largest_size": 10,
+          "largest_share": 0.04132231404958678
+        },
+        {
+          "frame_index": 736,
+          "active_count": 225,
+          "largest_size": 13,
+          "largest_share": 0.057777777777777775
+        },
+        {
+          "frame_index": 800,
+          "active_count": 229,
+          "largest_size": 11,
+          "largest_share": 0.048034934497816595
+        },
+        {
+          "frame_index": 864,
+          "active_count": 239,
+          "largest_size": 10,
+          "largest_share": 0.04184100418410042
+        },
+        {
+          "frame_index": 928,
+          "active_count": 234,
+          "largest_size": 10,
+          "largest_share": 0.042735042735042736
+        },
+        {
+          "frame_index": 992,
+          "active_count": 242,
+          "largest_size": 13,
+          "largest_share": 0.05371900826446281
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321010,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 232,
+          "largest_size": 11,
+          "largest_share": 0.04741379310344827
+        },
+        {
+          "frame_index": 96,
+          "active_count": 262,
+          "largest_size": 11,
+          "largest_share": 0.04198473282442748
+        },
+        {
+          "frame_index": 160,
+          "active_count": 265,
+          "largest_size": 16,
+          "largest_share": 0.06037735849056604
+        },
+        {
+          "frame_index": 224,
+          "active_count": 225,
+          "largest_size": 10,
+          "largest_share": 0.044444444444444446
+        },
+        {
+          "frame_index": 288,
+          "active_count": 244,
+          "largest_size": 13,
+          "largest_share": 0.05327868852459016
+        },
+        {
+          "frame_index": 352,
+          "active_count": 182,
+          "largest_size": 10,
+          "largest_share": 0.054945054945054944
+        },
+        {
+          "frame_index": 416,
+          "active_count": 221,
+          "largest_size": 9,
+          "largest_share": 0.04072398190045249
+        },
+        {
+          "frame_index": 480,
+          "active_count": 244,
+          "largest_size": 13,
+          "largest_share": 0.05327868852459016
+        },
+        {
+          "frame_index": 544,
+          "active_count": 279,
+          "largest_size": 22,
+          "largest_share": 0.07885304659498207
+        },
+        {
+          "frame_index": 608,
+          "active_count": 209,
+          "largest_size": 7,
+          "largest_share": 0.03349282296650718
+        },
+        {
+          "frame_index": 672,
+          "active_count": 270,
+          "largest_size": 12,
+          "largest_share": 0.044444444444444446
+        },
+        {
+          "frame_index": 736,
+          "active_count": 253,
+          "largest_size": 9,
+          "largest_share": 0.03557312252964427
+        },
+        {
+          "frame_index": 800,
+          "active_count": 203,
+          "largest_size": 12,
+          "largest_share": 0.059113300492610835
+        },
+        {
+          "frame_index": 864,
+          "active_count": 249,
+          "largest_size": 11,
+          "largest_share": 0.04417670682730924
+        },
+        {
+          "frame_index": 928,
+          "active_count": 182,
+          "largest_size": 14,
+          "largest_share": 0.07692307692307693
+        },
+        {
+          "frame_index": 992,
+          "active_count": 299,
+          "largest_size": 15,
+          "largest_share": 0.05016722408026756
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321011,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 286,
+          "largest_size": 9,
+          "largest_share": 0.03146853146853147
+        },
+        {
+          "frame_index": 96,
+          "active_count": 257,
+          "largest_size": 14,
+          "largest_share": 0.054474708171206226
+        },
+        {
+          "frame_index": 160,
+          "active_count": 205,
+          "largest_size": 10,
+          "largest_share": 0.04878048780487805
+        },
+        {
+          "frame_index": 224,
+          "active_count": 226,
+          "largest_size": 8,
+          "largest_share": 0.035398230088495575
+        },
+        {
+          "frame_index": 288,
+          "active_count": 229,
+          "largest_size": 16,
+          "largest_share": 0.06986899563318777
+        },
+        {
+          "frame_index": 352,
+          "active_count": 329,
+          "largest_size": 11,
+          "largest_share": 0.03343465045592705
+        },
+        {
+          "frame_index": 416,
+          "active_count": 224,
+          "largest_size": 9,
+          "largest_share": 0.04017857142857143
+        },
+        {
+          "frame_index": 480,
+          "active_count": 266,
+          "largest_size": 11,
+          "largest_share": 0.041353383458646614
+        },
+        {
+          "frame_index": 544,
+          "active_count": 229,
+          "largest_size": 15,
+          "largest_share": 0.06550218340611354
+        },
+        {
+          "frame_index": 608,
+          "active_count": 256,
+          "largest_size": 18,
+          "largest_share": 0.0703125
+        },
+        {
+          "frame_index": 672,
+          "active_count": 210,
+          "largest_size": 11,
+          "largest_share": 0.05238095238095238
+        },
+        {
+          "frame_index": 736,
+          "active_count": 209,
+          "largest_size": 13,
+          "largest_share": 0.06220095693779904
+        },
+        {
+          "frame_index": 800,
+          "active_count": 190,
+          "largest_size": 10,
+          "largest_share": 0.05263157894736842
+        },
+        {
+          "frame_index": 864,
+          "active_count": 219,
+          "largest_size": 8,
+          "largest_share": 0.0365296803652968
+        },
+        {
+          "frame_index": 928,
+          "active_count": 200,
+          "largest_size": 13,
+          "largest_share": 0.065
+        },
+        {
+          "frame_index": 992,
+          "active_count": 221,
+          "largest_size": 11,
+          "largest_share": 0.049773755656108594
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321012,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 209,
+          "largest_size": 13,
+          "largest_share": 0.06220095693779904
+        },
+        {
+          "frame_index": 96,
+          "active_count": 221,
+          "largest_size": 11,
+          "largest_share": 0.049773755656108594
+        },
+        {
+          "frame_index": 160,
+          "active_count": 212,
+          "largest_size": 14,
+          "largest_share": 0.0660377358490566
+        },
+        {
+          "frame_index": 224,
+          "active_count": 250,
+          "largest_size": 11,
+          "largest_share": 0.044
+        },
+        {
+          "frame_index": 288,
+          "active_count": 206,
+          "largest_size": 11,
+          "largest_share": 0.05339805825242718
+        },
+        {
+          "frame_index": 352,
+          "active_count": 231,
+          "largest_size": 9,
+          "largest_share": 0.03896103896103896
+        },
+        {
+          "frame_index": 416,
+          "active_count": 230,
+          "largest_size": 8,
+          "largest_share": 0.034782608695652174
+        },
+        {
+          "frame_index": 480,
+          "active_count": 241,
+          "largest_size": 9,
+          "largest_share": 0.03734439834024896
+        },
+        {
+          "frame_index": 544,
+          "active_count": 245,
+          "largest_size": 14,
+          "largest_share": 0.05714285714285714
+        },
+        {
+          "frame_index": 608,
+          "active_count": 182,
+          "largest_size": 11,
+          "largest_share": 0.06043956043956044
+        },
+        {
+          "frame_index": 672,
+          "active_count": 239,
+          "largest_size": 12,
+          "largest_share": 0.0502092050209205
+        },
+        {
+          "frame_index": 736,
+          "active_count": 246,
+          "largest_size": 25,
+          "largest_share": 0.1016260162601626
+        },
+        {
+          "frame_index": 800,
+          "active_count": 243,
+          "largest_size": 11,
+          "largest_share": 0.04526748971193416
+        },
+        {
+          "frame_index": 864,
+          "active_count": 234,
+          "largest_size": 10,
+          "largest_share": 0.042735042735042736
+        },
+        {
+          "frame_index": 928,
+          "active_count": 258,
+          "largest_size": 13,
+          "largest_share": 0.050387596899224806
+        },
+        {
+          "frame_index": 992,
+          "active_count": 219,
+          "largest_size": 9,
+          "largest_share": 0.0410958904109589
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321013,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 217,
+          "largest_size": 12,
+          "largest_share": 0.055299539170506916
+        },
+        {
+          "frame_index": 96,
+          "active_count": 258,
+          "largest_size": 12,
+          "largest_share": 0.046511627906976744
+        },
+        {
+          "frame_index": 160,
+          "active_count": 226,
+          "largest_size": 8,
+          "largest_share": 0.035398230088495575
+        },
+        {
+          "frame_index": 224,
+          "active_count": 261,
+          "largest_size": 12,
+          "largest_share": 0.04597701149425287
+        },
+        {
+          "frame_index": 288,
+          "active_count": 220,
+          "largest_size": 15,
+          "largest_share": 0.06818181818181818
+        },
+        {
+          "frame_index": 352,
+          "active_count": 227,
+          "largest_size": 11,
+          "largest_share": 0.048458149779735685
+        },
+        {
+          "frame_index": 416,
+          "active_count": 225,
+          "largest_size": 15,
+          "largest_share": 0.06666666666666667
+        },
+        {
+          "frame_index": 480,
+          "active_count": 248,
+          "largest_size": 15,
+          "largest_share": 0.06048387096774194
+        },
+        {
+          "frame_index": 544,
+          "active_count": 181,
+          "largest_size": 8,
+          "largest_share": 0.04419889502762431
+        },
+        {
+          "frame_index": 608,
+          "active_count": 213,
+          "largest_size": 11,
+          "largest_share": 0.051643192488262914
+        },
+        {
+          "frame_index": 672,
+          "active_count": 245,
+          "largest_size": 10,
+          "largest_share": 0.04081632653061224
+        },
+        {
+          "frame_index": 736,
+          "active_count": 186,
+          "largest_size": 12,
+          "largest_share": 0.06451612903225806
+        },
+        {
+          "frame_index": 800,
+          "active_count": 248,
+          "largest_size": 16,
+          "largest_share": 0.06451612903225806
+        },
+        {
+          "frame_index": 864,
+          "active_count": 251,
+          "largest_size": 21,
+          "largest_share": 0.08366533864541832
+        },
+        {
+          "frame_index": 928,
+          "active_count": 267,
+          "largest_size": 12,
+          "largest_share": 0.0449438202247191
+        },
+        {
+          "frame_index": 992,
+          "active_count": 200,
+          "largest_size": 12,
+          "largest_share": 0.06
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321014,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 257,
+          "largest_size": 11,
+          "largest_share": 0.042801556420233464
+        },
+        {
+          "frame_index": 96,
+          "active_count": 217,
+          "largest_size": 7,
+          "largest_share": 0.03225806451612903
+        },
+        {
+          "frame_index": 160,
+          "active_count": 215,
+          "largest_size": 10,
+          "largest_share": 0.046511627906976744
+        },
+        {
+          "frame_index": 224,
+          "active_count": 226,
+          "largest_size": 7,
+          "largest_share": 0.030973451327433628
+        },
+        {
+          "frame_index": 288,
+          "active_count": 244,
+          "largest_size": 9,
+          "largest_share": 0.036885245901639344
+        },
+        {
+          "frame_index": 352,
+          "active_count": 254,
+          "largest_size": 8,
+          "largest_share": 0.031496062992125984
+        },
+        {
+          "frame_index": 416,
+          "active_count": 208,
+          "largest_size": 11,
+          "largest_share": 0.052884615384615384
+        },
+        {
+          "frame_index": 480,
+          "active_count": 245,
+          "largest_size": 12,
+          "largest_share": 0.04897959183673469
+        },
+        {
+          "frame_index": 544,
+          "active_count": 236,
+          "largest_size": 10,
+          "largest_share": 0.0423728813559322
+        },
+        {
+          "frame_index": 608,
+          "active_count": 222,
+          "largest_size": 11,
+          "largest_share": 0.04954954954954955
+        },
+        {
+          "frame_index": 672,
+          "active_count": 232,
+          "largest_size": 14,
+          "largest_share": 0.0603448275862069
+        },
+        {
+          "frame_index": 736,
+          "active_count": 254,
+          "largest_size": 10,
+          "largest_share": 0.03937007874015748
+        },
+        {
+          "frame_index": 800,
+          "active_count": 248,
+          "largest_size": 15,
+          "largest_share": 0.06048387096774194
+        },
+        {
+          "frame_index": 864,
+          "active_count": 220,
+          "largest_size": 9,
+          "largest_share": 0.04090909090909091
+        },
+        {
+          "frame_index": 928,
+          "active_count": 223,
+          "largest_size": 12,
+          "largest_share": 0.053811659192825115
+        },
+        {
+          "frame_index": 992,
+          "active_count": 240,
+          "largest_size": 18,
+          "largest_share": 0.075
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321015,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 254,
+          "largest_size": 25,
+          "largest_share": 0.0984251968503937
+        },
+        {
+          "frame_index": 96,
+          "active_count": 216,
+          "largest_size": 8,
+          "largest_share": 0.037037037037037035
+        },
+        {
+          "frame_index": 160,
+          "active_count": 269,
+          "largest_size": 11,
+          "largest_share": 0.040892193308550186
+        },
+        {
+          "frame_index": 224,
+          "active_count": 248,
+          "largest_size": 20,
+          "largest_share": 0.08064516129032258
+        },
+        {
+          "frame_index": 288,
+          "active_count": 289,
+          "largest_size": 14,
+          "largest_share": 0.04844290657439446
+        },
+        {
+          "frame_index": 352,
+          "active_count": 250,
+          "largest_size": 11,
+          "largest_share": 0.044
+        },
+        {
+          "frame_index": 416,
+          "active_count": 265,
+          "largest_size": 17,
+          "largest_share": 0.06415094339622641
+        },
+        {
+          "frame_index": 480,
+          "active_count": 181,
+          "largest_size": 15,
+          "largest_share": 0.08287292817679558
+        },
+        {
+          "frame_index": 544,
+          "active_count": 263,
+          "largest_size": 22,
+          "largest_share": 0.08365019011406843
+        },
+        {
+          "frame_index": 608,
+          "active_count": 253,
+          "largest_size": 10,
+          "largest_share": 0.039525691699604744
+        },
+        {
+          "frame_index": 672,
+          "active_count": 238,
+          "largest_size": 27,
+          "largest_share": 0.1134453781512605
+        },
+        {
+          "frame_index": 736,
+          "active_count": 248,
+          "largest_size": 16,
+          "largest_share": 0.06451612903225806
+        },
+        {
+          "frame_index": 800,
+          "active_count": 234,
+          "largest_size": 9,
+          "largest_share": 0.038461538461538464
+        },
+        {
+          "frame_index": 864,
+          "active_count": 274,
+          "largest_size": 11,
+          "largest_share": 0.040145985401459854
+        },
+        {
+          "frame_index": 928,
+          "active_count": 306,
+          "largest_size": 12,
+          "largest_share": 0.0392156862745098
+        },
+        {
+          "frame_index": 992,
+          "active_count": 256,
+          "largest_size": 10,
+          "largest_share": 0.0390625
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321016,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 207,
+          "largest_size": 7,
+          "largest_share": 0.033816425120772944
+        },
+        {
+          "frame_index": 96,
+          "active_count": 199,
+          "largest_size": 22,
+          "largest_share": 0.11055276381909548
+        },
+        {
+          "frame_index": 160,
+          "active_count": 191,
+          "largest_size": 10,
+          "largest_share": 0.05235602094240838
+        },
+        {
+          "frame_index": 224,
+          "active_count": 284,
+          "largest_size": 9,
+          "largest_share": 0.03169014084507042
+        },
+        {
+          "frame_index": 288,
+          "active_count": 214,
+          "largest_size": 8,
+          "largest_share": 0.037383177570093455
+        },
+        {
+          "frame_index": 352,
+          "active_count": 183,
+          "largest_size": 11,
+          "largest_share": 0.060109289617486336
+        },
+        {
+          "frame_index": 416,
+          "active_count": 294,
+          "largest_size": 18,
+          "largest_share": 0.061224489795918366
+        },
+        {
+          "frame_index": 480,
+          "active_count": 213,
+          "largest_size": 13,
+          "largest_share": 0.06103286384976526
+        },
+        {
+          "frame_index": 544,
+          "active_count": 176,
+          "largest_size": 14,
+          "largest_share": 0.07954545454545454
+        },
+        {
+          "frame_index": 608,
+          "active_count": 221,
+          "largest_size": 19,
+          "largest_share": 0.08597285067873303
+        },
+        {
+          "frame_index": 672,
+          "active_count": 235,
+          "largest_size": 12,
+          "largest_share": 0.05106382978723404
+        },
+        {
+          "frame_index": 736,
+          "active_count": 189,
+          "largest_size": 10,
+          "largest_share": 0.05291005291005291
+        },
+        {
+          "frame_index": 800,
+          "active_count": 182,
+          "largest_size": 11,
+          "largest_share": 0.06043956043956044
+        },
+        {
+          "frame_index": 864,
+          "active_count": 268,
+          "largest_size": 16,
+          "largest_share": 0.05970149253731343
+        },
+        {
+          "frame_index": 928,
+          "active_count": 252,
+          "largest_size": 8,
+          "largest_share": 0.031746031746031744
+        },
+        {
+          "frame_index": 992,
+          "active_count": 251,
+          "largest_size": 11,
+          "largest_share": 0.043824701195219126
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321017,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 226,
+          "largest_size": 8,
+          "largest_share": 0.035398230088495575
+        },
+        {
+          "frame_index": 96,
+          "active_count": 246,
+          "largest_size": 12,
+          "largest_share": 0.04878048780487805
+        },
+        {
+          "frame_index": 160,
+          "active_count": 239,
+          "largest_size": 9,
+          "largest_share": 0.03765690376569038
+        },
+        {
+          "frame_index": 224,
+          "active_count": 244,
+          "largest_size": 13,
+          "largest_share": 0.05327868852459016
+        },
+        {
+          "frame_index": 288,
+          "active_count": 245,
+          "largest_size": 19,
+          "largest_share": 0.07755102040816327
+        },
+        {
+          "frame_index": 352,
+          "active_count": 199,
+          "largest_size": 18,
+          "largest_share": 0.09045226130653267
+        },
+        {
+          "frame_index": 416,
+          "active_count": 300,
+          "largest_size": 16,
+          "largest_share": 0.05333333333333334
+        },
+        {
+          "frame_index": 480,
+          "active_count": 280,
+          "largest_size": 12,
+          "largest_share": 0.04285714285714286
+        },
+        {
+          "frame_index": 544,
+          "active_count": 290,
+          "largest_size": 9,
+          "largest_share": 0.03103448275862069
+        },
+        {
+          "frame_index": 608,
+          "active_count": 266,
+          "largest_size": 9,
+          "largest_share": 0.03383458646616541
+        },
+        {
+          "frame_index": 672,
+          "active_count": 214,
+          "largest_size": 13,
+          "largest_share": 0.06074766355140187
+        },
+        {
+          "frame_index": 736,
+          "active_count": 226,
+          "largest_size": 21,
+          "largest_share": 0.09292035398230089
+        },
+        {
+          "frame_index": 800,
+          "active_count": 216,
+          "largest_size": 18,
+          "largest_share": 0.08333333333333333
+        },
+        {
+          "frame_index": 864,
+          "active_count": 194,
+          "largest_size": 11,
+          "largest_share": 0.05670103092783505
+        },
+        {
+          "frame_index": 928,
+          "active_count": 275,
+          "largest_size": 18,
+          "largest_share": 0.06545454545454546
+        },
+        {
+          "frame_index": 992,
+          "active_count": 201,
+          "largest_size": 6,
+          "largest_share": 0.029850746268656716
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321018,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 244,
+          "largest_size": 14,
+          "largest_share": 0.05737704918032787
+        },
+        {
+          "frame_index": 96,
+          "active_count": 217,
+          "largest_size": 7,
+          "largest_share": 0.03225806451612903
+        },
+        {
+          "frame_index": 160,
+          "active_count": 229,
+          "largest_size": 8,
+          "largest_share": 0.034934497816593885
+        },
+        {
+          "frame_index": 224,
+          "active_count": 283,
+          "largest_size": 11,
+          "largest_share": 0.038869257950530034
+        },
+        {
+          "frame_index": 288,
+          "active_count": 199,
+          "largest_size": 9,
+          "largest_share": 0.04522613065326633
+        },
+        {
+          "frame_index": 352,
+          "active_count": 258,
+          "largest_size": 14,
+          "largest_share": 0.05426356589147287
+        },
+        {
+          "frame_index": 416,
+          "active_count": 189,
+          "largest_size": 11,
+          "largest_share": 0.0582010582010582
+        },
+        {
+          "frame_index": 480,
+          "active_count": 214,
+          "largest_size": 8,
+          "largest_share": 0.037383177570093455
+        },
+        {
+          "frame_index": 544,
+          "active_count": 245,
+          "largest_size": 14,
+          "largest_share": 0.05714285714285714
+        },
+        {
+          "frame_index": 608,
+          "active_count": 261,
+          "largest_size": 9,
+          "largest_share": 0.034482758620689655
+        },
+        {
+          "frame_index": 672,
+          "active_count": 220,
+          "largest_size": 10,
+          "largest_share": 0.045454545454545456
+        },
+        {
+          "frame_index": 736,
+          "active_count": 268,
+          "largest_size": 14,
+          "largest_share": 0.05223880597014925
+        },
+        {
+          "frame_index": 800,
+          "active_count": 204,
+          "largest_size": 10,
+          "largest_share": 0.049019607843137254
+        },
+        {
+          "frame_index": 864,
+          "active_count": 241,
+          "largest_size": 31,
+          "largest_share": 0.12863070539419086
+        },
+        {
+          "frame_index": 928,
+          "active_count": 251,
+          "largest_size": 20,
+          "largest_share": 0.0796812749003984
+        },
+        {
+          "frame_index": 992,
+          "active_count": 214,
+          "largest_size": 13,
+          "largest_share": 0.06074766355140187
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321019,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 226,
+          "largest_size": 13,
+          "largest_share": 0.05752212389380531
+        },
+        {
+          "frame_index": 96,
+          "active_count": 234,
+          "largest_size": 7,
+          "largest_share": 0.029914529914529916
+        },
+        {
+          "frame_index": 160,
+          "active_count": 215,
+          "largest_size": 11,
+          "largest_share": 0.05116279069767442
+        },
+        {
+          "frame_index": 224,
+          "active_count": 237,
+          "largest_size": 15,
+          "largest_share": 0.06329113924050633
+        },
+        {
+          "frame_index": 288,
+          "active_count": 230,
+          "largest_size": 6,
+          "largest_share": 0.02608695652173913
+        },
+        {
+          "frame_index": 352,
+          "active_count": 200,
+          "largest_size": 15,
+          "largest_share": 0.075
+        },
+        {
+          "frame_index": 416,
+          "active_count": 181,
+          "largest_size": 10,
+          "largest_share": 0.055248618784530384
+        },
+        {
+          "frame_index": 480,
+          "active_count": 175,
+          "largest_size": 9,
+          "largest_share": 0.05142857142857143
+        },
+        {
+          "frame_index": 544,
+          "active_count": 213,
+          "largest_size": 11,
+          "largest_share": 0.051643192488262914
+        },
+        {
+          "frame_index": 608,
+          "active_count": 248,
+          "largest_size": 11,
+          "largest_share": 0.04435483870967742
+        },
+        {
+          "frame_index": 672,
+          "active_count": 213,
+          "largest_size": 14,
+          "largest_share": 0.06572769953051644
+        },
+        {
+          "frame_index": 736,
+          "active_count": 264,
+          "largest_size": 18,
+          "largest_share": 0.06818181818181818
+        },
+        {
+          "frame_index": 800,
+          "active_count": 231,
+          "largest_size": 13,
+          "largest_share": 0.05627705627705628
+        },
+        {
+          "frame_index": 864,
+          "active_count": 254,
+          "largest_size": 11,
+          "largest_share": 0.04330708661417323
+        },
+        {
+          "frame_index": 928,
+          "active_count": 222,
+          "largest_size": 17,
+          "largest_share": 0.07657657657657657
+        },
+        {
+          "frame_index": 992,
+          "active_count": 222,
+          "largest_size": 14,
+          "largest_share": 0.06306306306306306
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321020,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 227,
+          "largest_size": 12,
+          "largest_share": 0.05286343612334802
+        },
+        {
+          "frame_index": 96,
+          "active_count": 273,
+          "largest_size": 11,
+          "largest_share": 0.040293040293040296
+        },
+        {
+          "frame_index": 160,
+          "active_count": 235,
+          "largest_size": 9,
+          "largest_share": 0.03829787234042553
+        },
+        {
+          "frame_index": 224,
+          "active_count": 252,
+          "largest_size": 20,
+          "largest_share": 0.07936507936507936
+        },
+        {
+          "frame_index": 288,
+          "active_count": 219,
+          "largest_size": 8,
+          "largest_share": 0.0365296803652968
+        },
+        {
+          "frame_index": 352,
+          "active_count": 241,
+          "largest_size": 10,
+          "largest_share": 0.04149377593360996
+        },
+        {
+          "frame_index": 416,
+          "active_count": 262,
+          "largest_size": 12,
+          "largest_share": 0.04580152671755725
+        },
+        {
+          "frame_index": 480,
+          "active_count": 183,
+          "largest_size": 10,
+          "largest_share": 0.0546448087431694
+        },
+        {
+          "frame_index": 544,
+          "active_count": 234,
+          "largest_size": 11,
+          "largest_share": 0.04700854700854701
+        },
+        {
+          "frame_index": 608,
+          "active_count": 206,
+          "largest_size": 14,
+          "largest_share": 0.06796116504854369
+        },
+        {
+          "frame_index": 672,
+          "active_count": 219,
+          "largest_size": 10,
+          "largest_share": 0.045662100456621
+        },
+        {
+          "frame_index": 736,
+          "active_count": 207,
+          "largest_size": 14,
+          "largest_share": 0.06763285024154589
+        },
+        {
+          "frame_index": 800,
+          "active_count": 252,
+          "largest_size": 14,
+          "largest_share": 0.05555555555555555
+        },
+        {
+          "frame_index": 864,
+          "active_count": 258,
+          "largest_size": 12,
+          "largest_share": 0.046511627906976744
+        },
+        {
+          "frame_index": 928,
+          "active_count": 222,
+          "largest_size": 9,
+          "largest_share": 0.04054054054054054
+        },
+        {
+          "frame_index": 992,
+          "active_count": 248,
+          "largest_size": 12,
+          "largest_share": 0.04838709677419355
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321021,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 230,
+          "largest_size": 13,
+          "largest_share": 0.05652173913043478
+        },
+        {
+          "frame_index": 96,
+          "active_count": 202,
+          "largest_size": 9,
+          "largest_share": 0.04455445544554455
+        },
+        {
+          "frame_index": 160,
+          "active_count": 274,
+          "largest_size": 24,
+          "largest_share": 0.08759124087591241
+        },
+        {
+          "frame_index": 224,
+          "active_count": 215,
+          "largest_size": 7,
+          "largest_share": 0.03255813953488372
+        },
+        {
+          "frame_index": 288,
+          "active_count": 177,
+          "largest_size": 13,
+          "largest_share": 0.07344632768361582
+        },
+        {
+          "frame_index": 352,
+          "active_count": 204,
+          "largest_size": 18,
+          "largest_share": 0.08823529411764706
+        },
+        {
+          "frame_index": 416,
+          "active_count": 249,
+          "largest_size": 11,
+          "largest_share": 0.04417670682730924
+        },
+        {
+          "frame_index": 480,
+          "active_count": 244,
+          "largest_size": 15,
+          "largest_share": 0.06147540983606557
+        },
+        {
+          "frame_index": 544,
+          "active_count": 238,
+          "largest_size": 11,
+          "largest_share": 0.046218487394957986
+        },
+        {
+          "frame_index": 608,
+          "active_count": 215,
+          "largest_size": 15,
+          "largest_share": 0.06976744186046512
+        },
+        {
+          "frame_index": 672,
+          "active_count": 213,
+          "largest_size": 9,
+          "largest_share": 0.04225352112676056
+        },
+        {
+          "frame_index": 736,
+          "active_count": 331,
+          "largest_size": 24,
+          "largest_share": 0.07250755287009064
+        },
+        {
+          "frame_index": 800,
+          "active_count": 252,
+          "largest_size": 18,
+          "largest_share": 0.07142857142857142
+        },
+        {
+          "frame_index": 864,
+          "active_count": 222,
+          "largest_size": 9,
+          "largest_share": 0.04054054054054054
+        },
+        {
+          "frame_index": 928,
+          "active_count": 236,
+          "largest_size": 10,
+          "largest_share": 0.0423728813559322
+        },
+        {
+          "frame_index": 992,
+          "active_count": 240,
+          "largest_size": 15,
+          "largest_share": 0.0625
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321022,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 235,
+          "largest_size": 10,
+          "largest_share": 0.0425531914893617
+        },
+        {
+          "frame_index": 96,
+          "active_count": 267,
+          "largest_size": 12,
+          "largest_share": 0.0449438202247191
+        },
+        {
+          "frame_index": 160,
+          "active_count": 264,
+          "largest_size": 19,
+          "largest_share": 0.07196969696969698
+        },
+        {
+          "frame_index": 224,
+          "active_count": 202,
+          "largest_size": 13,
+          "largest_share": 0.06435643564356436
+        },
+        {
+          "frame_index": 288,
+          "active_count": 196,
+          "largest_size": 7,
+          "largest_share": 0.03571428571428571
+        },
+        {
+          "frame_index": 352,
+          "active_count": 219,
+          "largest_size": 9,
+          "largest_share": 0.0410958904109589
+        },
+        {
+          "frame_index": 416,
+          "active_count": 231,
+          "largest_size": 10,
+          "largest_share": 0.04329004329004329
+        },
+        {
+          "frame_index": 480,
+          "active_count": 287,
+          "largest_size": 16,
+          "largest_share": 0.05574912891986063
+        },
+        {
+          "frame_index": 544,
+          "active_count": 195,
+          "largest_size": 8,
+          "largest_share": 0.041025641025641026
+        },
+        {
+          "frame_index": 608,
+          "active_count": 212,
+          "largest_size": 8,
+          "largest_share": 0.03773584905660377
+        },
+        {
+          "frame_index": 672,
+          "active_count": 260,
+          "largest_size": 15,
+          "largest_share": 0.057692307692307696
+        },
+        {
+          "frame_index": 736,
+          "active_count": 214,
+          "largest_size": 9,
+          "largest_share": 0.04205607476635514
+        },
+        {
+          "frame_index": 800,
+          "active_count": 213,
+          "largest_size": 11,
+          "largest_share": 0.051643192488262914
+        },
+        {
+          "frame_index": 864,
+          "active_count": 224,
+          "largest_size": 14,
+          "largest_share": 0.0625
+        },
+        {
+          "frame_index": 928,
+          "active_count": 249,
+          "largest_size": 11,
+          "largest_share": 0.04417670682730924
+        },
+        {
+          "frame_index": 992,
+          "active_count": 173,
+          "largest_size": 11,
+          "largest_share": 0.06358381502890173
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321023,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 253,
+          "largest_size": 20,
+          "largest_share": 0.07905138339920949
+        },
+        {
+          "frame_index": 96,
+          "active_count": 182,
+          "largest_size": 9,
+          "largest_share": 0.04945054945054945
+        },
+        {
+          "frame_index": 160,
+          "active_count": 284,
+          "largest_size": 11,
+          "largest_share": 0.03873239436619718
+        },
+        {
+          "frame_index": 224,
+          "active_count": 251,
+          "largest_size": 13,
+          "largest_share": 0.05179282868525897
+        },
+        {
+          "frame_index": 288,
+          "active_count": 225,
+          "largest_size": 11,
+          "largest_share": 0.04888888888888889
+        },
+        {
+          "frame_index": 352,
+          "active_count": 266,
+          "largest_size": 10,
+          "largest_share": 0.03759398496240601
+        },
+        {
+          "frame_index": 416,
+          "active_count": 207,
+          "largest_size": 15,
+          "largest_share": 0.07246376811594203
+        },
+        {
+          "frame_index": 480,
+          "active_count": 236,
+          "largest_size": 14,
+          "largest_share": 0.059322033898305086
+        },
+        {
+          "frame_index": 544,
+          "active_count": 186,
+          "largest_size": 9,
+          "largest_share": 0.04838709677419355
+        },
+        {
+          "frame_index": 608,
+          "active_count": 233,
+          "largest_size": 17,
+          "largest_share": 0.07296137339055794
+        },
+        {
+          "frame_index": 672,
+          "active_count": 226,
+          "largest_size": 14,
+          "largest_share": 0.061946902654867256
+        },
+        {
+          "frame_index": 736,
+          "active_count": 228,
+          "largest_size": 9,
+          "largest_share": 0.039473684210526314
+        },
+        {
+          "frame_index": 800,
+          "active_count": 188,
+          "largest_size": 9,
+          "largest_share": 0.047872340425531915
+        },
+        {
+          "frame_index": 864,
+          "active_count": 272,
+          "largest_size": 14,
+          "largest_share": 0.051470588235294115
+        },
+        {
+          "frame_index": 928,
+          "active_count": 248,
+          "largest_size": 17,
+          "largest_share": 0.06854838709677419
+        },
+        {
+          "frame_index": 992,
+          "active_count": 198,
+          "largest_size": 8,
+          "largest_share": 0.04040404040404041
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321024,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 244,
+          "largest_size": 12,
+          "largest_share": 0.04918032786885246
+        },
+        {
+          "frame_index": 96,
+          "active_count": 260,
+          "largest_size": 11,
+          "largest_share": 0.04230769230769231
+        },
+        {
+          "frame_index": 160,
+          "active_count": 223,
+          "largest_size": 10,
+          "largest_share": 0.04484304932735426
+        },
+        {
+          "frame_index": 224,
+          "active_count": 237,
+          "largest_size": 11,
+          "largest_share": 0.046413502109704644
+        },
+        {
+          "frame_index": 288,
+          "active_count": 243,
+          "largest_size": 11,
+          "largest_share": 0.04526748971193416
+        },
+        {
+          "frame_index": 352,
+          "active_count": 261,
+          "largest_size": 11,
+          "largest_share": 0.0421455938697318
+        },
+        {
+          "frame_index": 416,
+          "active_count": 195,
+          "largest_size": 13,
+          "largest_share": 0.06666666666666667
+        },
+        {
+          "frame_index": 480,
+          "active_count": 182,
+          "largest_size": 12,
+          "largest_share": 0.06593406593406594
+        },
+        {
+          "frame_index": 544,
+          "active_count": 266,
+          "largest_size": 21,
+          "largest_share": 0.07894736842105263
+        },
+        {
+          "frame_index": 608,
+          "active_count": 233,
+          "largest_size": 13,
+          "largest_share": 0.055793991416309016
+        },
+        {
+          "frame_index": 672,
+          "active_count": 223,
+          "largest_size": 12,
+          "largest_share": 0.053811659192825115
+        },
+        {
+          "frame_index": 736,
+          "active_count": 219,
+          "largest_size": 10,
+          "largest_share": 0.045662100456621
+        },
+        {
+          "frame_index": 800,
+          "active_count": 277,
+          "largest_size": 16,
+          "largest_share": 0.05776173285198556
+        },
+        {
+          "frame_index": 864,
+          "active_count": 264,
+          "largest_size": 11,
+          "largest_share": 0.041666666666666664
+        },
+        {
+          "frame_index": 928,
+          "active_count": 262,
+          "largest_size": 8,
+          "largest_share": 0.030534351145038167
+        },
+        {
+          "frame_index": 992,
+          "active_count": 220,
+          "largest_size": 15,
+          "largest_share": 0.06818181818181818
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321025,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 249,
+          "largest_size": 13,
+          "largest_share": 0.05220883534136546
+        },
+        {
+          "frame_index": 96,
+          "active_count": 260,
+          "largest_size": 18,
+          "largest_share": 0.06923076923076923
+        },
+        {
+          "frame_index": 160,
+          "active_count": 192,
+          "largest_size": 15,
+          "largest_share": 0.078125
+        },
+        {
+          "frame_index": 224,
+          "active_count": 270,
+          "largest_size": 16,
+          "largest_share": 0.05925925925925926
+        },
+        {
+          "frame_index": 288,
+          "active_count": 218,
+          "largest_size": 10,
+          "largest_share": 0.045871559633027525
+        },
+        {
+          "frame_index": 352,
+          "active_count": 221,
+          "largest_size": 11,
+          "largest_share": 0.049773755656108594
+        },
+        {
+          "frame_index": 416,
+          "active_count": 263,
+          "largest_size": 16,
+          "largest_share": 0.060836501901140684
+        },
+        {
+          "frame_index": 480,
+          "active_count": 214,
+          "largest_size": 11,
+          "largest_share": 0.0514018691588785
+        },
+        {
+          "frame_index": 544,
+          "active_count": 268,
+          "largest_size": 11,
+          "largest_share": 0.041044776119402986
+        },
+        {
+          "frame_index": 608,
+          "active_count": 264,
+          "largest_size": 9,
+          "largest_share": 0.03409090909090909
+        },
+        {
+          "frame_index": 672,
+          "active_count": 229,
+          "largest_size": 12,
+          "largest_share": 0.05240174672489083
+        },
+        {
+          "frame_index": 736,
+          "active_count": 218,
+          "largest_size": 17,
+          "largest_share": 0.0779816513761468
+        },
+        {
+          "frame_index": 800,
+          "active_count": 217,
+          "largest_size": 10,
+          "largest_share": 0.04608294930875576
+        },
+        {
+          "frame_index": 864,
+          "active_count": 236,
+          "largest_size": 12,
+          "largest_share": 0.05084745762711865
+        },
+        {
+          "frame_index": 928,
+          "active_count": 256,
+          "largest_size": 11,
+          "largest_share": 0.04296875
+        },
+        {
+          "frame_index": 992,
+          "active_count": 240,
+          "largest_size": 10,
+          "largest_share": 0.041666666666666664
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321026,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 301,
+          "largest_size": 21,
+          "largest_share": 0.06976744186046512
+        },
+        {
+          "frame_index": 96,
+          "active_count": 215,
+          "largest_size": 16,
+          "largest_share": 0.07441860465116279
+        },
+        {
+          "frame_index": 160,
+          "active_count": 224,
+          "largest_size": 15,
+          "largest_share": 0.06696428571428571
+        },
+        {
+          "frame_index": 224,
+          "active_count": 204,
+          "largest_size": 12,
+          "largest_share": 0.058823529411764705
+        },
+        {
+          "frame_index": 288,
+          "active_count": 251,
+          "largest_size": 9,
+          "largest_share": 0.035856573705179286
+        },
+        {
+          "frame_index": 352,
+          "active_count": 242,
+          "largest_size": 12,
+          "largest_share": 0.049586776859504134
+        },
+        {
+          "frame_index": 416,
+          "active_count": 253,
+          "largest_size": 13,
+          "largest_share": 0.05138339920948617
+        },
+        {
+          "frame_index": 480,
+          "active_count": 276,
+          "largest_size": 11,
+          "largest_share": 0.03985507246376811
+        },
+        {
+          "frame_index": 544,
+          "active_count": 285,
+          "largest_size": 18,
+          "largest_share": 0.06315789473684211
+        },
+        {
+          "frame_index": 608,
+          "active_count": 222,
+          "largest_size": 13,
+          "largest_share": 0.05855855855855856
+        },
+        {
+          "frame_index": 672,
+          "active_count": 231,
+          "largest_size": 10,
+          "largest_share": 0.04329004329004329
+        },
+        {
+          "frame_index": 736,
+          "active_count": 304,
+          "largest_size": 21,
+          "largest_share": 0.06907894736842106
+        },
+        {
+          "frame_index": 800,
+          "active_count": 309,
+          "largest_size": 11,
+          "largest_share": 0.03559870550161812
+        },
+        {
+          "frame_index": 864,
+          "active_count": 207,
+          "largest_size": 10,
+          "largest_share": 0.04830917874396135
+        },
+        {
+          "frame_index": 928,
+          "active_count": 196,
+          "largest_size": 10,
+          "largest_share": 0.05102040816326531
+        },
+        {
+          "frame_index": 992,
+          "active_count": 283,
+          "largest_size": 11,
+          "largest_share": 0.038869257950530034
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321027,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 243,
+          "largest_size": 11,
+          "largest_share": 0.04526748971193416
+        },
+        {
+          "frame_index": 96,
+          "active_count": 235,
+          "largest_size": 17,
+          "largest_share": 0.07234042553191489
+        },
+        {
+          "frame_index": 160,
+          "active_count": 255,
+          "largest_size": 10,
+          "largest_share": 0.0392156862745098
+        },
+        {
+          "frame_index": 224,
+          "active_count": 267,
+          "largest_size": 20,
+          "largest_share": 0.0749063670411985
+        },
+        {
+          "frame_index": 288,
+          "active_count": 214,
+          "largest_size": 23,
+          "largest_share": 0.10747663551401869
+        },
+        {
+          "frame_index": 352,
+          "active_count": 235,
+          "largest_size": 13,
+          "largest_share": 0.05531914893617021
+        },
+        {
+          "frame_index": 416,
+          "active_count": 244,
+          "largest_size": 9,
+          "largest_share": 0.036885245901639344
+        },
+        {
+          "frame_index": 480,
+          "active_count": 194,
+          "largest_size": 10,
+          "largest_share": 0.05154639175257732
+        },
+        {
+          "frame_index": 544,
+          "active_count": 290,
+          "largest_size": 15,
+          "largest_share": 0.05172413793103448
+        },
+        {
+          "frame_index": 608,
+          "active_count": 275,
+          "largest_size": 11,
+          "largest_share": 0.04
+        },
+        {
+          "frame_index": 672,
+          "active_count": 236,
+          "largest_size": 11,
+          "largest_share": 0.046610169491525424
+        },
+        {
+          "frame_index": 736,
+          "active_count": 229,
+          "largest_size": 10,
+          "largest_share": 0.043668122270742356
+        },
+        {
+          "frame_index": 800,
+          "active_count": 259,
+          "largest_size": 9,
+          "largest_share": 0.03474903474903475
+        },
+        {
+          "frame_index": 864,
+          "active_count": 301,
+          "largest_size": 18,
+          "largest_share": 0.059800664451827246
+        },
+        {
+          "frame_index": 928,
+          "active_count": 276,
+          "largest_size": 11,
+          "largest_share": 0.03985507246376811
+        },
+        {
+          "frame_index": 992,
+          "active_count": 255,
+          "largest_size": 19,
+          "largest_share": 0.07450980392156863
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321028,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 191,
+          "largest_size": 13,
+          "largest_share": 0.06806282722513089
+        },
+        {
+          "frame_index": 96,
+          "active_count": 226,
+          "largest_size": 17,
+          "largest_share": 0.0752212389380531
+        },
+        {
+          "frame_index": 160,
+          "active_count": 225,
+          "largest_size": 10,
+          "largest_share": 0.044444444444444446
+        },
+        {
+          "frame_index": 224,
+          "active_count": 229,
+          "largest_size": 10,
+          "largest_share": 0.043668122270742356
+        },
+        {
+          "frame_index": 288,
+          "active_count": 285,
+          "largest_size": 20,
+          "largest_share": 0.07017543859649122
+        },
+        {
+          "frame_index": 352,
+          "active_count": 238,
+          "largest_size": 12,
+          "largest_share": 0.05042016806722689
+        },
+        {
+          "frame_index": 416,
+          "active_count": 226,
+          "largest_size": 9,
+          "largest_share": 0.03982300884955752
+        },
+        {
+          "frame_index": 480,
+          "active_count": 292,
+          "largest_size": 16,
+          "largest_share": 0.0547945205479452
+        },
+        {
+          "frame_index": 544,
+          "active_count": 258,
+          "largest_size": 10,
+          "largest_share": 0.03875968992248062
+        },
+        {
+          "frame_index": 608,
+          "active_count": 221,
+          "largest_size": 14,
+          "largest_share": 0.06334841628959276
+        },
+        {
+          "frame_index": 672,
+          "active_count": 223,
+          "largest_size": 11,
+          "largest_share": 0.04932735426008968
+        },
+        {
+          "frame_index": 736,
+          "active_count": 217,
+          "largest_size": 10,
+          "largest_share": 0.04608294930875576
+        },
+        {
+          "frame_index": 800,
+          "active_count": 247,
+          "largest_size": 18,
+          "largest_share": 0.0728744939271255
+        },
+        {
+          "frame_index": 864,
+          "active_count": 173,
+          "largest_size": 13,
+          "largest_share": 0.07514450867052024
+        },
+        {
+          "frame_index": 928,
+          "active_count": 239,
+          "largest_size": 16,
+          "largest_share": 0.06694560669456066
+        },
+        {
+          "frame_index": 992,
+          "active_count": 215,
+          "largest_size": 16,
+          "largest_share": 0.07441860465116279
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321029,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 246,
+          "largest_size": 13,
+          "largest_share": 0.052845528455284556
+        },
+        {
+          "frame_index": 96,
+          "active_count": 252,
+          "largest_size": 18,
+          "largest_share": 0.07142857142857142
+        },
+        {
+          "frame_index": 160,
+          "active_count": 219,
+          "largest_size": 11,
+          "largest_share": 0.0502283105022831
+        },
+        {
+          "frame_index": 224,
+          "active_count": 201,
+          "largest_size": 12,
+          "largest_share": 0.05970149253731343
+        },
+        {
+          "frame_index": 288,
+          "active_count": 215,
+          "largest_size": 9,
+          "largest_share": 0.04186046511627907
+        },
+        {
+          "frame_index": 352,
+          "active_count": 229,
+          "largest_size": 10,
+          "largest_share": 0.043668122270742356
+        },
+        {
+          "frame_index": 416,
+          "active_count": 212,
+          "largest_size": 10,
+          "largest_share": 0.04716981132075472
+        },
+        {
+          "frame_index": 480,
+          "active_count": 236,
+          "largest_size": 10,
+          "largest_share": 0.0423728813559322
+        },
+        {
+          "frame_index": 544,
+          "active_count": 274,
+          "largest_size": 7,
+          "largest_share": 0.025547445255474453
+        },
+        {
+          "frame_index": 608,
+          "active_count": 276,
+          "largest_size": 14,
+          "largest_share": 0.050724637681159424
+        },
+        {
+          "frame_index": 672,
+          "active_count": 207,
+          "largest_size": 16,
+          "largest_share": 0.07729468599033816
+        },
+        {
+          "frame_index": 736,
+          "active_count": 235,
+          "largest_size": 12,
+          "largest_share": 0.05106382978723404
+        },
+        {
+          "frame_index": 800,
+          "active_count": 250,
+          "largest_size": 18,
+          "largest_share": 0.072
+        },
+        {
+          "frame_index": 864,
+          "active_count": 246,
+          "largest_size": 15,
+          "largest_share": 0.06097560975609756
+        },
+        {
+          "frame_index": 928,
+          "active_count": 286,
+          "largest_size": 12,
+          "largest_share": 0.04195804195804196
+        },
+        {
+          "frame_index": 992,
+          "active_count": 242,
+          "largest_size": 9,
+          "largest_share": 0.0371900826446281
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321030,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 266,
+          "largest_size": 13,
+          "largest_share": 0.04887218045112782
+        },
+        {
+          "frame_index": 96,
+          "active_count": 295,
+          "largest_size": 21,
+          "largest_share": 0.0711864406779661
+        },
+        {
+          "frame_index": 160,
+          "active_count": 281,
+          "largest_size": 14,
+          "largest_share": 0.0498220640569395
+        },
+        {
+          "frame_index": 224,
+          "active_count": 236,
+          "largest_size": 8,
+          "largest_share": 0.03389830508474576
+        },
+        {
+          "frame_index": 288,
+          "active_count": 240,
+          "largest_size": 14,
+          "largest_share": 0.058333333333333334
+        },
+        {
+          "frame_index": 352,
+          "active_count": 306,
+          "largest_size": 14,
+          "largest_share": 0.0457516339869281
+        },
+        {
+          "frame_index": 416,
+          "active_count": 284,
+          "largest_size": 12,
+          "largest_share": 0.04225352112676056
+        },
+        {
+          "frame_index": 480,
+          "active_count": 191,
+          "largest_size": 10,
+          "largest_share": 0.05235602094240838
+        },
+        {
+          "frame_index": 544,
+          "active_count": 274,
+          "largest_size": 16,
+          "largest_share": 0.058394160583941604
+        },
+        {
+          "frame_index": 608,
+          "active_count": 180,
+          "largest_size": 10,
+          "largest_share": 0.05555555555555555
+        },
+        {
+          "frame_index": 672,
+          "active_count": 244,
+          "largest_size": 17,
+          "largest_share": 0.06967213114754098
+        },
+        {
+          "frame_index": 736,
+          "active_count": 237,
+          "largest_size": 20,
+          "largest_share": 0.08438818565400844
+        },
+        {
+          "frame_index": 800,
+          "active_count": 252,
+          "largest_size": 26,
+          "largest_share": 0.10317460317460317
+        },
+        {
+          "frame_index": 864,
+          "active_count": 219,
+          "largest_size": 19,
+          "largest_share": 0.0867579908675799
+        },
+        {
+          "frame_index": 928,
+          "active_count": 270,
+          "largest_size": 20,
+          "largest_share": 0.07407407407407407
+        },
+        {
+          "frame_index": 992,
+          "active_count": 311,
+          "largest_size": 13,
+          "largest_share": 0.04180064308681672
+        }
+      ],
+      "majority_frames": 0
+    },
+    {
+      "family": "fixed_count",
+      "seed": 300321031,
+      "frames": [
+        {
+          "frame_index": 32,
+          "active_count": 200,
+          "largest_size": 15,
+          "largest_share": 0.075
+        },
+        {
+          "frame_index": 96,
+          "active_count": 251,
+          "largest_size": 19,
+          "largest_share": 0.07569721115537849
+        },
+        {
+          "frame_index": 160,
+          "active_count": 271,
+          "largest_size": 10,
+          "largest_share": 0.03690036900369004
+        },
+        {
+          "frame_index": 224,
+          "active_count": 233,
+          "largest_size": 14,
+          "largest_share": 0.060085836909871244
+        },
+        {
+          "frame_index": 288,
+          "active_count": 245,
+          "largest_size": 10,
+          "largest_share": 0.04081632653061224
+        },
+        {
+          "frame_index": 352,
+          "active_count": 237,
+          "largest_size": 14,
+          "largest_share": 0.05907172995780591
+        },
+        {
+          "frame_index": 416,
+          "active_count": 248,
+          "largest_size": 12,
+          "largest_share": 0.04838709677419355
+        },
+        {
+          "frame_index": 480,
+          "active_count": 257,
+          "largest_size": 9,
+          "largest_share": 0.03501945525291829
+        },
+        {
+          "frame_index": 544,
+          "active_count": 273,
+          "largest_size": 14,
+          "largest_share": 0.05128205128205128
+        },
+        {
+          "frame_index": 608,
+          "active_count": 205,
+          "largest_size": 11,
+          "largest_share": 0.05365853658536585
+        },
+        {
+          "frame_index": 672,
+          "active_count": 207,
+          "largest_size": 11,
+          "largest_share": 0.05314009661835749
+        },
+        {
+          "frame_index": 736,
+          "active_count": 263,
+          "largest_size": 20,
+          "largest_share": 0.07604562737642585
+        },
+        {
+          "frame_index": 800,
+          "active_count": 242,
+          "largest_size": 8,
+          "largest_share": 0.03305785123966942
+        },
+        {
+          "frame_index": 864,
+          "active_count": 252,
+          "largest_size": 10,
+          "largest_share": 0.03968253968253968
+        },
+        {
+          "frame_index": 928,
+          "active_count": 242,
+          "largest_size": 13,
+          "largest_share": 0.05371900826446281
+        },
+        {
+          "frame_index": 992,
+          "active_count": 265,
+          "largest_size": 17,
+          "largest_share": 0.06415094339622641
+        }
+      ],
+      "majority_frames": 0
+    }
+  ]
+}
