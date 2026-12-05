@@ -1,0 +1,12 @@
+{
+  "parent_config": "experiments/003-open-ended-archetype-discovery/config.json",
+  "distances": [1, 2, 4],
+  "benchmark_distance": 1,
+  "primary_distances": [2, 4],
+  "family_seed_offset": 1000,
+  "calibration": {"seed_base": 300510000, "runs_per_family": 16},
+  "evaluation": {"seed_bases": {"full": 300520000, "matched": 300522000}, "runs_per_arm_family": 32},
+  "recognition": {"null_quantile": 0.99, "benchmark_minimum_full_calls": 30},
+  "activity_match": {"tolerance": 0.005, "interval_coverage": 0.975, "resamples": 20000, "seed": 300530000},
+  "effect": {"familywise_alpha": 0.05, "resamples": 20000, "seed": 300531000, "small_effect_margin": 0.0001}
+}
