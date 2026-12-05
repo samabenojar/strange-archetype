@@ -62,6 +62,7 @@ def track_patches(frames, example_indices=()):
     for index, active in enumerate(frames):
         current, sizes = label_patches(active)
         shared = (previous > 0) & (current > 0)
+        # Encode each old/new label pair so repeated shared sites count as one edge.
         pairs = np.unique(previous[shared] * len(sizes) + current[shared])
         parents, children = np.divmod(pairs, len(sizes))
         out_degree = np.bincount(parents, minlength=len(previous_ids))

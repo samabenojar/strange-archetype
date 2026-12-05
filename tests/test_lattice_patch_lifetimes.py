@@ -1,7 +1,9 @@
+import json
 import unittest
 
 import numpy as np
 
+from archetypal_dynamics.lattice_patch_lifetime_study import summarize, tally_tracks
 from archetypal_dynamics.lattice_patch_lifetimes import survival_curve, track_patches
 
 
@@ -56,3 +58,11 @@ class PatchTrackingTests(unittest.TestCase):
     def test_survival_stays_zero_after_all_tracks_end(self):
         np.testing.assert_allclose(survival_curve(np.array([2, 0]), np.array([0, 0])),
                                    [1, 0, 0])
+
+    def test_run_summary_is_json_serializable(self):
+        tracks, _ = track_patches(sequence((), ((2, 1), (2, 2)), ()))
+        summary = summarize([tally_tracks(tracks)], "multi_site", np.random.default_rng(0))
+        decoded = json.loads(json.dumps(summary, allow_nan=False))
+        self.assertEqual(decoded["quantiles_frames"], {"50": 1, "90": 1, "99": 1})
+        self.assertEqual(decoded["survival"][1]["frames_at_least"], 2)
+        self.assertEqual(decoded["survival"][1]["probability"], 0)

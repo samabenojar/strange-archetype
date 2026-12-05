@@ -115,7 +115,7 @@ def summarize(runs, group, rng):
     bootstrap = weights @ curves[:, supported] / n
     lower, upper = np.percentile(bootstrap, [2.5, 97.5], axis=0)
     distribution = [
-        {"frames_at_least": index + 1, "probability": float(mean[index]),
+        {"frames_at_least": int(index) + 1, "probability": float(mean[index]),
          "ci95": [float(lo), float(hi)],
          "run_range": [float(curves[:, index].min()), float(curves[:, index].max())]}
         for index, lo, hi in zip(np.flatnonzero(supported), lower, upper, strict=True)
