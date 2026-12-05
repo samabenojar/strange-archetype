@@ -1,0 +1,12 @@
+{
+  "attempted_blocks": 1024,
+  "donor_seed_base": 350000,
+  "continuation_seed_base": 360000,
+  "continuation_rounds": 1000,
+  "production_windows_1_indexed_inclusive": [[1, 25], [26, 50], [51, 100], [101, 200], [801, 900], [901, 1000]],
+  "recovery_window_rounds": 100,
+  "recovery_minimum_joint_production_inclusive": 0.9,
+  "recovery_deadlines": [100, 150, 200, 300, 500, 1000],
+  "bootstrap_seed": 370000,
+  "bootstrap_replicates": 10000
+}
