@@ -17,7 +17,8 @@
   "independent_benchmark_tolerance": 0.012,
   "synthetic_seed": 300600000,
   "synthetic_blocks": 128,
-  "development": {"seed_base": 300610000, "runs": 24},
+  "small_plant_seed": 300601000,
+  "development": {"seed_base": 300611000, "runs": 24},
   "confirmation": {"seed_base": 300620000, "runs": 48},
   "bootstrap_resamples": 10000,
   "bootstrap_seed": 300630000

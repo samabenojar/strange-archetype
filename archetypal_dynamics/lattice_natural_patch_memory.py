@@ -17,7 +17,7 @@ from archetypal_dynamics.lattice_natural_patch_analysis import primary_candidate
 from archetypal_dynamics.lattice_natural_patch_events import (
     A, SIDE, decode_trace, select_events, snapshots,
 )
-from archetypal_dynamics.lattice_natural_patch_probe import analyze_probes, planted_assay
+from archetypal_dynamics.lattice_natural_patch_probe import analyze_probes, near_threshold_assay, planted_assay
 
 STUDY = Path("experiments/003-open-ended-archetype-discovery/natural-patch-memory")
 SOURCE = Path("archetypal_dynamics")
@@ -73,6 +73,8 @@ def validate_kernel(binary, directory, config):
         actual = np.stack(list(snapshots(initial, steps, [0, 1, 2, 3]))) == A
         np.testing.assert_array_equal(actual.reshape(4, SIDE, SIDE), expected)
     report = planted_assay(binary, config)
+    report["near_threshold_plant"] = near_threshold_assay(binary, config)
+    report["passed"] = report["passed"] and report["near_threshold_plant"]["passed"]
     report["exact_active_field_match_against_original"] = True
     return report
 

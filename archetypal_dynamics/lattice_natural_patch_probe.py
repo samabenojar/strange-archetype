@@ -7,7 +7,7 @@ import subprocess
 import numpy as np
 
 from archetypal_dynamics.lattice_natural_patch_events import (
-    A, R, SIDE, SITES, region_labels, snapshots,
+    A, R, SIDE, SITES, region_labels, regions, snapshots,
 )
 
 
@@ -156,4 +156,44 @@ def planted_assay(binary, config):
         "passed": bool(ring_zero and estimated["ci95"][1] < -margin
                        and abs(estimated["mean"] - expected) <= config["independent_benchmark_tolerance"]
                        and randomized["ci95"][0] < margin and randomized["ci95"][1] > -margin),
+    }
+
+
+def near_threshold_assay(binary, config):
+    """Calibrate detection with field sizes and run budgets close to the natural assay."""
+    seed = config["small_plant_seed"]
+    rng = np.random.default_rng(seed)
+    count = config["development"]["runs"]
+    repeats = config["probe_repetitions"]
+    sizes = np.repeat([1, 2], 16)
+    payload = bytearray()
+    labels_by_size = {
+        size: region_labels(regions(np.arange(size), config), regions(24 + np.arange(size), config))
+        for size in (1, 2)
+    }
+    for run in range(count):
+        planted = set(rng.choice(16, 3, replace=False)) | set(16 + rng.choice(16, 4, replace=False))
+        for event, size in enumerate(sizes):
+            field = np.zeros(SITES, dtype=np.uint8)
+            if event in planted:
+                field[int(rng.integers(size))] = R
+            for rep in range(repeats):
+                read_seed = seed * 1_000_000 + run * 1000 + event * 10 + rep
+                add_probes(payload, read_seed, field, labels_by_size[size])
+    arms = measure(binary, config, payload, coupling=0).reshape(count, len(sizes), repeats, 3, 9)
+    sham = arms[:, :, :, 0]
+    own = arms[:, :, :, 1] - sham
+    control = arms[:, :, :, 2] - sham
+    values = (own[:, :, :, 0] - control[:, :, :, 2]).mean(axis=2) / sizes
+    ring_zero = not np.any(own[:, :, :, 1]) and not np.any(control[:, :, :, 3])
+    expected = float((3 + 4 / 2) / len(sizes) * (independent_gain(config)[R] - independent_gain(config)[0]))
+    samples = rng.integers(count, size=(config["bootstrap_resamples"], count))
+    mean = float(values.mean())
+    low, high = np.quantile(values.mean(axis=1)[samples].mean(axis=1), [0.025, 0.975])
+    return {
+        "mean": mean,
+        "ci95": [float(low), float(high)],
+        "expected": expected,
+        "uncoupled_ring_exactly_zero": ring_zero,
+        "passed": bool(ring_zero and high < 0 and abs(mean - expected) <= config["independent_benchmark_tolerance"]),
     }
