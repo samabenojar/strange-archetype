@@ -244,10 +244,8 @@ def challenge_summary(entries, challenge):
     rows = [row for entry in entries for row in entry["challenges"][challenge]]
     first = [row["first_production"] for row in rows if row["first_production"] is not None]
     recovery = [row["recovery_round"] for row in rows if row["recovery_round"] is not None]
-    focal_first = sum(row["focal_first_opposite"] is True for row in rows)
-    focal_late = sum(row["focal_late_opposite"] is True for row in rows)
     late = sum(row["late_orientation"] is not None for row in rows)
-    return {
+    summary = {
         "continuations": len(rows),
         "focal_roles": {role: sum(e["entry_role"] == role for e in entries) for role in ROLES},
         "ambiguous_focals": sum(e["ambiguous"] for e in entries),
@@ -259,13 +257,20 @@ def challenge_summary(entries, challenge):
         "mean_first_production": float(np.mean(first)) if first else None,
         "no_first_production": len(rows) - len(first),
         "early_switches_focal_partner": np.mean([r["early_switches"] for r in rows], axis=0).tolist(),
-        "focal_first_opposite": focal_first, "partner_first_opposite": len(first) - focal_first,
-        "focal_late_opposite": focal_late, "focal_late_retained": late - focal_late,
         "late_qualified": late,
         "late_production": np.mean([r["late_production"] for r in rows], axis=0).tolist(),
         "mean_recovery_round_observed": float(np.mean(recovery)) if recovery else None,
         "recovery_at_floor": recovery.count(100), "recovery_censored": len(rows) - len(recovery),
     }
+
+    if challenge == "conflict":
+        focal_first = sum(row["focal_first_opposite"] is True for row in rows)
+        focal_late = sum(row["focal_late_opposite"] is True for row in rows)
+        summary.update(
+            focal_first_opposite=focal_first, partner_first_opposite=len(first) - focal_first,
+            focal_late_opposite=focal_late, focal_late_retained=late - focal_late,
+        )
+    return summary
 
 
 def summarize(records, config, stage, checkpoints):

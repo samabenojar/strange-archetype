@@ -1,0 +1,1921 @@
+{
+  "attempted_blocks": 128,
+  "eligible_blocks": 128,
+  "qualified_focal_roles": {
+    "A": 64,
+    "B": 64
+  },
+  "failed_donors": 0,
+  "trained_donors": 4736,
+  "terminal_role_disagreements": 0,
+  "training": {
+    "conflict": [
+      {
+        "early_failures": 12.015625,
+        "later_production": 0.9986458333333332,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.359375,
+        "later_production": 0.9982291666666666,
+        "focal_A": 66,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.4375,
+        "later_production": 0.99875,
+        "focal_A": 56,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 10.8671875,
+        "later_production": 0.9983333333333333,
+        "focal_A": 60,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 10.953125,
+        "later_production": 0.9985416666666667,
+        "focal_A": 62,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.109375,
+        "later_production": 0.9986458333333332,
+        "focal_A": 68,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.5234375,
+        "later_production": 0.9980208333333334,
+        "focal_A": 59,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 10.96875,
+        "later_production": 0.9981249999999999,
+        "focal_A": 65,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.0,
+        "later_production": 0.9986458333333333,
+        "focal_A": 69,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.109375,
+        "later_production": 0.9983333333333333,
+        "focal_A": 61,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.5078125,
+        "later_production": 0.9983333333333333,
+        "focal_A": 63,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.359375,
+        "later_production": 0.9985416666666667,
+        "focal_A": 62,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.4609375,
+        "later_production": 0.9985416666666667,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.296875,
+        "later_production": 0.9975,
+        "focal_A": 66,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 10.9296875,
+        "later_production": 0.9984374999999999,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 11.5234375,
+        "later_production": 0.9978125,
+        "focal_A": 63,
+        "ambiguous": 0
+      }
+    ],
+    "compatible": [
+      {
+        "early_failures": 0.0,
+        "later_production": 0.9995833333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9991666666666666,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.03125,
+        "later_production": 0.9998958333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9995833333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0234375,
+        "later_production": 0.9991666666666666,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9994791666666667,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0,
+        "later_production": 0.9996875,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.015625,
+        "later_production": 0.9996875,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0,
+        "later_production": 0.9995833333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9993749999999999,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9997916666666666,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9992708333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9996875000000001,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0234375,
+        "later_production": 0.9996875,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0234375,
+        "later_production": 0.9996875,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.015625,
+        "later_production": 0.9992708333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      }
+    ],
+    "intact": [
+      {
+        "early_failures": 0.0,
+        "later_production": 0.9996875,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9991666666666666,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.03125,
+        "later_production": 0.9997916666666666,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9996875,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0234375,
+        "later_production": 0.9991666666666666,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9995833333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0,
+        "later_production": 0.9996875,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9995833333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0,
+        "later_production": 0.999375,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.015625,
+        "later_production": 0.9995833333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.015625,
+        "later_production": 0.9997916666666666,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.015625,
+        "later_production": 0.9992708333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0078125,
+        "later_production": 0.9994791666666667,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0234375,
+        "later_production": 0.9995833333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.0234375,
+        "later_production": 0.9995833333333333,
+        "focal_A": 64,
+        "ambiguous": 0
+      },
+      {
+        "early_failures": 0.015625,
+        "later_production": 0.9994791666666666,
+        "focal_A": 64,
+        "ambiguous": 0
+      }
+    ]
+  },
+  "transfer": {
+    "2": {
+      "intervals": {
+        "benefit": {
+          "estimate": 0.2431640625,
+          "interval": [
+            -0.0358154296875,
+            0.529296875
+          ],
+          "block_sd": 1.3318949071671147
+        },
+        "compatible_cost": {
+          "estimate": 0.0029296875,
+          "interval": [
+            0.0,
+            0.0078125
+          ],
+          "block_sd": 0.01898535846704105
+        },
+        "stability_cost": {
+          "estimate": 0.0,
+          "discordant_cost_gain": [
+            0,
+            0
+          ],
+          "interval": [
+            -0.041913767092255916,
+            0.041913767092255916
+          ]
+        }
+      },
+      "intact_minus_history_early_failures_pointwise": {
+        "conflict": {
+          "conflict": {
+            "estimate": 0.2431640625,
+            "interval": [
+              0.0126953125,
+              0.48046875
+            ],
+            "block_sd": 1.3318949071671147
+          },
+          "compatible": {
+            "estimate": -0.0029296875,
+            "interval": [
+              -0.0068359375,
+              0.0
+            ],
+            "block_sd": 0.01898535846704105
+          }
+        },
+        "compatible": {
+          "conflict": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "block_sd": 0.0
+          },
+          "compatible": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "block_sd": 0.0
+          }
+        }
+      },
+      "floor_lower_95": 11.80727752608543,
+      "classification": "d",
+      "histories": {
+        "conflict": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 56,
+              "B": 72
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.072831233195408,
+            "mean_favored_probability": 0.9996410451616466,
+            "mean_early_failures": 11.71484375,
+            "early_production_by_round": [
+              0.0009765625,
+              0.0009765625,
+              0.0029296875,
+              0.0107421875,
+              0.0302734375,
+              0.06640625,
+              0.1416015625,
+              0.208984375,
+              0.2958984375,
+              0.3896484375,
+              0.4794921875,
+              0.5498046875,
+              0.6279296875,
+              0.6845703125,
+              0.7421875,
+              0.7841796875,
+              0.8173828125,
+              0.8525390625,
+              0.8955078125,
+              0.9033203125,
+              0.9384765625,
+              0.953125,
+              0.96484375,
+              0.97265625,
+              0.970703125
+            ],
+            "mean_first_production": 9.3291015625,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.5546875,
+              3.1240234375
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993750000000005,
+              0.9993847656250006
+            ],
+            "mean_recovery_round_observed": 102.26953125,
+            "recovery_at_floor": 375,
+            "recovery_censored": 0,
+            "focal_first_opposite": 572,
+            "partner_first_opposite": 452,
+            "focal_late_opposite": 576,
+            "focal_late_retained": 448
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 56,
+              "B": 72
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.072831233195408,
+            "mean_favored_probability": 0.9996410451616466,
+            "mean_early_failures": 0.0166015625,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.998046875,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0146484375,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9995605468750004,
+              0.9995996093750004
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        },
+        "compatible": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1252560570048726,
+            "mean_favored_probability": 0.9997726000106009,
+            "mean_early_failures": 11.9580078125,
+            "early_production_by_round": [
+              0.0,
+              0.0009765625,
+              0.001953125,
+              0.005859375,
+              0.0283203125,
+              0.044921875,
+              0.11328125,
+              0.1884765625,
+              0.25,
+              0.3544921875,
+              0.44921875,
+              0.5390625,
+              0.5947265625,
+              0.6689453125,
+              0.734375,
+              0.7666015625,
+              0.814453125,
+              0.86328125,
+              0.896484375,
+              0.9169921875,
+              0.9423828125,
+              0.958984375,
+              0.9658203125,
+              0.9697265625,
+              0.97265625
+            ],
+            "mean_first_production": 9.541015625,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.373046875,
+              3.302734375
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993554687500005,
+              0.9994433593750005
+            ],
+            "mean_recovery_round_observed": 102.3388671875,
+            "recovery_at_floor": 321,
+            "recovery_censored": 0,
+            "focal_first_opposite": 536,
+            "partner_first_opposite": 488,
+            "focal_late_opposite": 531,
+            "focal_late_retained": 493
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1252560570048726,
+            "mean_favored_probability": 0.9997726000106009,
+            "mean_early_failures": 0.013671875,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0087890625,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9996484375000003,
+              0.9996386718750003
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        },
+        "intact": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1252560553957016,
+            "mean_favored_probability": 0.9997726000095913,
+            "mean_early_failures": 11.9580078125,
+            "early_production_by_round": [
+              0.0,
+              0.0009765625,
+              0.001953125,
+              0.005859375,
+              0.0283203125,
+              0.044921875,
+              0.11328125,
+              0.1884765625,
+              0.25,
+              0.3544921875,
+              0.44921875,
+              0.5390625,
+              0.5947265625,
+              0.6689453125,
+              0.734375,
+              0.7666015625,
+              0.814453125,
+              0.86328125,
+              0.896484375,
+              0.9169921875,
+              0.9423828125,
+              0.958984375,
+              0.9658203125,
+              0.9697265625,
+              0.97265625
+            ],
+            "mean_first_production": 9.541015625,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.373046875,
+              3.302734375
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993554687500005,
+              0.9994433593750005
+            ],
+            "mean_recovery_round_observed": 102.3388671875,
+            "recovery_at_floor": 321,
+            "recovery_censored": 0,
+            "focal_first_opposite": 536,
+            "partner_first_opposite": 488,
+            "focal_late_opposite": 531,
+            "focal_late_retained": 493
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1252560553957016,
+            "mean_favored_probability": 0.9997726000095913,
+            "mean_early_failures": 0.013671875,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0087890625,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9996484375000003,
+              0.9996386718750003
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        }
+      }
+    },
+    "4": {
+      "intervals": {
+        "benefit": {
+          "estimate": 0.6455078125,
+          "interval": [
+            0.3147705078125,
+            0.9921875
+          ],
+          "block_sd": 1.6168235651682488
+        },
+        "compatible_cost": {
+          "estimate": 0.0078125,
+          "interval": [
+            0.001953125,
+            0.015625
+          ],
+          "block_sd": 0.03418770557668978
+        },
+        "stability_cost": {
+          "estimate": 0.0,
+          "discordant_cost_gain": [
+            0,
+            0
+          ],
+          "interval": [
+            -0.041913767092255916,
+            0.041913767092255916
+          ]
+        }
+      },
+      "intact_minus_history_early_failures_pointwise": {
+        "conflict": {
+          "conflict": {
+            "estimate": 0.6455078125,
+            "interval": [
+              0.3662109375,
+              0.935546875
+            ],
+            "block_sd": 1.6168235651682488
+          },
+          "compatible": {
+            "estimate": -0.0078125,
+            "interval": [
+              -0.0146484375,
+              -0.0029296875
+            ],
+            "block_sd": 0.03418770557668978
+          }
+        },
+        "compatible": {
+          "conflict": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "block_sd": 0.0
+          },
+          "compatible": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "block_sd": 0.0
+          }
+        }
+      },
+      "floor_lower_95": 11.848649104168887,
+      "classification": "d",
+      "histories": {
+        "conflict": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 62,
+              "B": 66
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.0425626265579613,
+            "mean_favored_probability": 0.9995117496742965,
+            "mean_early_failures": 11.3515625,
+            "early_production_by_round": [
+              0.0009765625,
+              0.0009765625,
+              0.0029296875,
+              0.0146484375,
+              0.0322265625,
+              0.0751953125,
+              0.158203125,
+              0.2392578125,
+              0.314453125,
+              0.4169921875,
+              0.4951171875,
+              0.583984375,
+              0.658203125,
+              0.720703125,
+              0.767578125,
+              0.8095703125,
+              0.8486328125,
+              0.8857421875,
+              0.896484375,
+              0.9150390625,
+              0.9482421875,
+              0.9580078125,
+              0.9638671875,
+              0.96875,
+              0.97265625
+            ],
+            "mean_first_production": 9.1689453125,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.3974609375,
+              2.916015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993847656250004,
+              0.9993457031250005
+            ],
+            "mean_recovery_round_observed": 101.9853515625,
+            "recovery_at_floor": 433,
+            "recovery_censored": 0,
+            "focal_first_opposite": 603,
+            "partner_first_opposite": 421,
+            "focal_late_opposite": 608,
+            "focal_late_retained": 416
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 62,
+              "B": 66
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.0425626265579613,
+            "mean_favored_probability": 0.9995117496742965,
+            "mean_early_failures": 0.021484375,
+            "early_production_by_round": [
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.998046875,
+              1.0,
+              0.9990234375,
+              0.9970703125,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.998046875,
+              1.0,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.001953125,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0224609375,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9994531250000005,
+              0.9995507812500004
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        },
+        "compatible": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.129516589350137,
+            "mean_favored_probability": 0.9997761498078706,
+            "mean_early_failures": 11.9970703125,
+            "early_production_by_round": [
+              0.0,
+              0.0009765625,
+              0.001953125,
+              0.005859375,
+              0.0283203125,
+              0.044921875,
+              0.11328125,
+              0.185546875,
+              0.2509765625,
+              0.3525390625,
+              0.447265625,
+              0.5361328125,
+              0.58984375,
+              0.6630859375,
+              0.732421875,
+              0.7646484375,
+              0.8115234375,
+              0.8623046875,
+              0.896484375,
+              0.916015625,
+              0.94140625,
+              0.95703125,
+              0.962890625,
+              0.9658203125,
+              0.9716796875
+            ],
+            "mean_first_production": 9.5556640625,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.37890625,
+              3.3271484375
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993652343750005,
+              0.9994628906250005
+            ],
+            "mean_recovery_round_observed": 102.373046875,
+            "recovery_at_floor": 315,
+            "recovery_censored": 0,
+            "focal_first_opposite": 530,
+            "partner_first_opposite": 494,
+            "focal_late_opposite": 527,
+            "focal_late_retained": 497
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.129516589350137,
+            "mean_favored_probability": 0.9997761498078706,
+            "mean_early_failures": 0.013671875,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0087890625,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9996484375000003,
+              0.9996386718750003
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        },
+        "intact": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1296679941589205,
+            "mean_favored_probability": 0.9997762212195564,
+            "mean_early_failures": 11.9970703125,
+            "early_production_by_round": [
+              0.0,
+              0.0009765625,
+              0.001953125,
+              0.005859375,
+              0.0283203125,
+              0.044921875,
+              0.11328125,
+              0.185546875,
+              0.2509765625,
+              0.3525390625,
+              0.447265625,
+              0.5361328125,
+              0.58984375,
+              0.6630859375,
+              0.732421875,
+              0.7646484375,
+              0.8115234375,
+              0.8623046875,
+              0.896484375,
+              0.916015625,
+              0.94140625,
+              0.95703125,
+              0.962890625,
+              0.9658203125,
+              0.9716796875
+            ],
+            "mean_first_production": 9.5556640625,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.37890625,
+              3.3271484375
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993652343750005,
+              0.9994628906250005
+            ],
+            "mean_recovery_round_observed": 102.373046875,
+            "recovery_at_floor": 315,
+            "recovery_censored": 0,
+            "focal_first_opposite": 530,
+            "partner_first_opposite": 494,
+            "focal_late_opposite": 527,
+            "focal_late_retained": 497
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1296679941589205,
+            "mean_favored_probability": 0.9997762212195564,
+            "mean_early_failures": 0.013671875,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0087890625,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9996484375000003,
+              0.9996386718750003
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        }
+      }
+    },
+    "8": {
+      "intervals": {
+        "benefit": {
+          "estimate": 0.720703125,
+          "interval": [
+            0.3857421875,
+            1.08203125
+          ],
+          "block_sd": 1.6474064243286448
+        },
+        "compatible_cost": {
+          "estimate": 0.0068359375,
+          "interval": [
+            0.0009765625,
+            0.0146484375
+          ],
+          "block_sd": 0.032560489400196596
+        },
+        "stability_cost": {
+          "estimate": 0.0,
+          "discordant_cost_gain": [
+            0,
+            0
+          ],
+          "interval": [
+            -0.041913767092255916,
+            0.041913767092255916
+          ]
+        }
+      },
+      "intact_minus_history_early_failures_pointwise": {
+        "conflict": {
+          "conflict": {
+            "estimate": 0.720703125,
+            "interval": [
+              0.4433349609375,
+              1.015625
+            ],
+            "block_sd": 1.6474064243286448
+          },
+          "compatible": {
+            "estimate": -0.0068359375,
+            "interval": [
+              -0.0126953125,
+              -0.001953125
+            ],
+            "block_sd": 0.032560489400196596
+          }
+        },
+        "compatible": {
+          "conflict": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "block_sd": 0.0
+          },
+          "compatible": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "block_sd": 0.0
+          }
+        }
+      },
+      "floor_lower_95": 11.851181011119726,
+      "classification": "d",
+      "histories": {
+        "conflict": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 69,
+              "B": 59
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.021983486556054,
+            "mean_favored_probability": 0.9994823078127553,
+            "mean_early_failures": 11.2783203125,
+            "early_production_by_round": [
+              0.0009765625,
+              0.001953125,
+              0.00390625,
+              0.013671875,
+              0.0322265625,
+              0.076171875,
+              0.16015625,
+              0.2548828125,
+              0.3095703125,
+              0.416015625,
+              0.5009765625,
+              0.5947265625,
+              0.650390625,
+              0.71875,
+              0.7705078125,
+              0.82421875,
+              0.8544921875,
+              0.8818359375,
+              0.8994140625,
+              0.9267578125,
+              0.9462890625,
+              0.95703125,
+              0.966796875,
+              0.9775390625,
+              0.982421875
+            ],
+            "mean_first_production": 9.0625,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.44140625,
+              2.8037109375
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993066406250004,
+              0.9993066406250005
+            ],
+            "mean_recovery_round_observed": 101.900390625,
+            "recovery_at_floor": 431,
+            "recovery_censored": 0,
+            "focal_first_opposite": 625,
+            "partner_first_opposite": 399,
+            "focal_late_opposite": 630,
+            "focal_late_retained": 394
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 69,
+              "B": 59
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.021983486556054,
+            "mean_favored_probability": 0.9994823078127553,
+            "mean_early_failures": 0.0205078125,
+            "early_production_by_round": [
+              0.998046875,
+              0.9990234375,
+              0.998046875,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.001953125,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0205078125,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9994140625000005,
+              0.9995214843750004
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        },
+        "compatible": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1376539301957207,
+            "mean_favored_probability": 0.9997832475940622,
+            "mean_early_failures": 11.9990234375,
+            "early_production_by_round": [
+              0.0,
+              0.0009765625,
+              0.001953125,
+              0.005859375,
+              0.0263671875,
+              0.044921875,
+              0.1123046875,
+              0.1865234375,
+              0.2490234375,
+              0.3505859375,
+              0.4462890625,
+              0.5380859375,
+              0.5927734375,
+              0.6640625,
+              0.7294921875,
+              0.7626953125,
+              0.8125,
+              0.8642578125,
+              0.89453125,
+              0.9169921875,
+              0.9423828125,
+              0.9580078125,
+              0.9619140625,
+              0.9677734375,
+              0.970703125
+            ],
+            "mean_first_production": 9.5654296875,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.3564453125,
+              3.3310546875
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993554687500004,
+              0.9994628906250005
+            ],
+            "mean_recovery_round_observed": 102.373046875,
+            "recovery_at_floor": 311,
+            "recovery_censored": 0,
+            "focal_first_opposite": 527,
+            "partner_first_opposite": 497,
+            "focal_late_opposite": 524,
+            "focal_late_retained": 500
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1376539301957207,
+            "mean_favored_probability": 0.9997832475940622,
+            "mean_early_failures": 0.013671875,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0087890625,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9996582031250003,
+              0.9996386718750003
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        },
+        "intact": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.137369765356131,
+            "mean_favored_probability": 0.9997829732692854,
+            "mean_early_failures": 11.9990234375,
+            "early_production_by_round": [
+              0.0,
+              0.0009765625,
+              0.001953125,
+              0.005859375,
+              0.0263671875,
+              0.044921875,
+              0.1123046875,
+              0.1865234375,
+              0.2490234375,
+              0.3505859375,
+              0.4462890625,
+              0.5380859375,
+              0.5927734375,
+              0.6640625,
+              0.7294921875,
+              0.7626953125,
+              0.8125,
+              0.8642578125,
+              0.89453125,
+              0.9169921875,
+              0.9423828125,
+              0.9580078125,
+              0.9619140625,
+              0.9677734375,
+              0.970703125
+            ],
+            "mean_first_production": 9.5654296875,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.3564453125,
+              3.3310546875
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993554687500004,
+              0.9994628906250005
+            ],
+            "mean_recovery_round_observed": 102.373046875,
+            "recovery_at_floor": 311,
+            "recovery_censored": 0,
+            "focal_first_opposite": 527,
+            "partner_first_opposite": 497,
+            "focal_late_opposite": 524,
+            "focal_late_retained": 500
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.137369765356131,
+            "mean_favored_probability": 0.9997829732692854,
+            "mean_early_failures": 0.013671875,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0087890625,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9996582031250003,
+              0.9996386718750003
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        }
+      }
+    },
+    "16": {
+      "intervals": {
+        "benefit": {
+          "estimate": 0.6611328125,
+          "interval": [
+            0.3518798828125,
+            0.9869873046875011
+          ],
+          "block_sd": 1.4860036263406424
+        },
+        "compatible_cost": {
+          "estimate": 0.0048828125,
+          "interval": [
+            0.0009765625,
+            0.0107421875
+          ],
+          "block_sd": 0.0243131217913323
+        },
+        "stability_cost": {
+          "estimate": 0.0,
+          "discordant_cost_gain": [
+            0,
+            0
+          ],
+          "interval": [
+            -0.041913767092255916,
+            0.041913767092255916
+          ]
+        }
+      },
+      "intact_minus_history_early_failures_pointwise": {
+        "conflict": {
+          "conflict": {
+            "estimate": 0.654296875,
+            "interval": [
+              0.3984375,
+              0.9170166015624996
+            ],
+            "block_sd": 1.4866933046319275
+          },
+          "compatible": {
+            "estimate": -0.0048828125,
+            "interval": [
+              -0.009765625,
+              -0.0009765625
+            ],
+            "block_sd": 0.0243131217913323
+          }
+        },
+        "compatible": {
+          "conflict": {
+            "estimate": -0.0068359375,
+            "interval": [
+              -0.0234375,
+              0.0029296875
+            ],
+            "block_sd": 0.08916248790555294
+          },
+          "compatible": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "block_sd": 0.0
+          }
+        }
+      },
+      "floor_lower_95": 11.925066589919913,
+      "classification": "d",
+      "histories": {
+        "conflict": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 69,
+              "B": 59
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.0419371582699712,
+            "mean_favored_probability": 0.9995681498513684,
+            "mean_early_failures": 11.4052734375,
+            "early_production_by_round": [
+              0.0009765625,
+              0.0009765625,
+              0.0009765625,
+              0.009765625,
+              0.037109375,
+              0.072265625,
+              0.14453125,
+              0.2216796875,
+              0.3154296875,
+              0.400390625,
+              0.5009765625,
+              0.587890625,
+              0.642578125,
+              0.716796875,
+              0.748046875,
+              0.806640625,
+              0.828125,
+              0.8994140625,
+              0.904296875,
+              0.9306640625,
+              0.9462890625,
+              0.9541015625,
+              0.970703125,
+              0.9755859375,
+              0.978515625
+            ],
+            "mean_first_production": 9.208984375,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.4384765625,
+              2.880859375
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993457031250005,
+              0.9993652343750005
+            ],
+            "mean_recovery_round_observed": 101.9716796875,
+            "recovery_at_floor": 412,
+            "recovery_censored": 0,
+            "focal_first_opposite": 602,
+            "partner_first_opposite": 422,
+            "focal_late_opposite": 620,
+            "focal_late_retained": 404
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 69,
+              "B": 59
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.0419371582699712,
+            "mean_favored_probability": 0.9995681498513684,
+            "mean_early_failures": 0.0185546875,
+            "early_production_by_round": [
+              0.9990234375,
+              0.9990234375,
+              0.998046875,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0009765625,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.017578125,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9994824218750005,
+              0.9995214843750004
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        },
+        "compatible": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.152417708352349,
+            "mean_favored_probability": 0.999798258455856,
+            "mean_early_failures": 12.06640625,
+            "early_production_by_round": [
+              0.0,
+              0.0009765625,
+              0.001953125,
+              0.005859375,
+              0.0244140625,
+              0.0439453125,
+              0.1064453125,
+              0.18359375,
+              0.2490234375,
+              0.34375,
+              0.4501953125,
+              0.5263671875,
+              0.5888671875,
+              0.658203125,
+              0.724609375,
+              0.7607421875,
+              0.8095703125,
+              0.8564453125,
+              0.890625,
+              0.919921875,
+              0.939453125,
+              0.95703125,
+              0.9580078125,
+              0.9658203125,
+              0.9677734375
+            ],
+            "mean_first_production": 9.623046875,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.3447265625,
+              3.376953125
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993750000000003,
+              0.9994433593750005
+            ],
+            "mean_recovery_round_observed": 102.443359375,
+            "recovery_at_floor": 306,
+            "recovery_censored": 0,
+            "focal_first_opposite": 518,
+            "partner_first_opposite": 506,
+            "focal_late_opposite": 504,
+            "focal_late_retained": 520
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.152417708352349,
+            "mean_favored_probability": 0.999798258455856,
+            "mean_early_failures": 0.013671875,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0087890625,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9996582031250003,
+              0.9996484375000003
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        },
+        "intact": {
+          "conflict": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1519570113842375,
+            "mean_favored_probability": 0.9997973954906809,
+            "mean_early_failures": 12.0595703125,
+            "early_production_by_round": [
+              0.0,
+              0.0009765625,
+              0.001953125,
+              0.005859375,
+              0.0244140625,
+              0.0439453125,
+              0.1064453125,
+              0.1826171875,
+              0.2490234375,
+              0.34375,
+              0.451171875,
+              0.5244140625,
+              0.58984375,
+              0.66015625,
+              0.7255859375,
+              0.7626953125,
+              0.8115234375,
+              0.857421875,
+              0.890625,
+              0.919921875,
+              0.939453125,
+              0.9560546875,
+              0.9580078125,
+              0.9658203125,
+              0.96875
+            ],
+            "mean_first_production": 9.6240234375,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              3.337890625,
+              3.3671875
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9993750000000003,
+              0.9994433593750005
+            ],
+            "mean_recovery_round_observed": 102.4365234375,
+            "recovery_at_floor": 306,
+            "recovery_censored": 0,
+            "focal_first_opposite": 518,
+            "partner_first_opposite": 506,
+            "focal_late_opposite": 505,
+            "focal_late_retained": 519
+          },
+          "compatible": {
+            "continuations": 1024,
+            "focal_roles": {
+              "A": 64,
+              "B": 64
+            },
+            "ambiguous_focals": 0,
+            "mean_value_gap": 2.1519570113842375,
+            "mean_favored_probability": 0.9997973954906809,
+            "mean_early_failures": 0.013671875,
+            "early_production_by_round": [
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.998046875,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              0.9990234375,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              1.0,
+              0.9990234375,
+              1.0,
+              1.0,
+              0.9990234375,
+              0.9970703125
+            ],
+            "mean_first_production": 1.0,
+            "no_first_production": 0,
+            "early_switches_focal_partner": [
+              0.0087890625,
+              0.015625
+            ],
+            "late_qualified": 1024,
+            "late_production": [
+              0.9996582031250003,
+              0.9996484375000003
+            ],
+            "mean_recovery_round_observed": 100.0,
+            "recovery_at_floor": 1024,
+            "recovery_censored": 0
+          }
+        }
+      }
+    }
+  }
+}
