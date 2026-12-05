@@ -1,0 +1,13 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "sha256": {
+    "experiments/complementary-role-partner-swap/config.json": "55cb152415a3b3ce17b37bee16fc3ba655f2203f5330cc6fe68e93a2c359afe4",
+    "experiments/complementary-role-partner-swap/protocol.md": "aaee8e330d0f7a3198ab565080a04929c8d895b042870728e30f072340806922",
+    "experiments/complementary-role-specialization/config.json": "86ac3398595f79e7b13d966afa5c86b462644ca90a1b53f9b893d08e9e10bd64",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82",
+    "archetypal_dynamics/complementary_roles.py": "9a2823e124ac72d95a583e461f4221cd19a896e09c447a57be037668ac82da6c",
+    "archetypal_dynamics/complementary_role_partner_swap.py": "3e5730be0738c26f4e69fd70eabc572b1fe053603581d85923682c0e8c9998e2",
+    "archetypal_dynamics/complementary_role_partner_swap_run.py": "0b2fa28fc45f7d498ee3735c0c53e955a9a7a68157cf3697c493c4c18f23680d"
+  }
+}
