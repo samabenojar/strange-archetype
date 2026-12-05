@@ -1,0 +1,14 @@
+{
+  "side": 48,
+  "recorded_frames": 1024,
+  "families": {
+    "bernoulli": {"first_seed": 300320000},
+    "fixed_count": {"first_seed": 300321000}
+  },
+  "runs_per_family": 32,
+  "frame_indices": [32, 96, 160, 224, 288, 352, 416, 480, 544, 608, 672, 736, 800, 864, 928, 992],
+  "minimum_majority_frames": 9,
+  "minimum_majority_runs": 17,
+  "example_frame_index": 32,
+  "example_run_index": 0
+}
