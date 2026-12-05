@@ -1,0 +1,34 @@
+{
+  "side": 48,
+  "spontaneous": 0.02,
+  "coupling": 6,
+  "matched_drive": 0.26684883,
+  "active_exit": 1,
+  "recovery": 0.2,
+  "burn": 80,
+  "radius": 5,
+  "ring_width": 2,
+  "read_drive": 1.5,
+  "read_duration": 1,
+  "delays": [
+    1,
+    5,
+    10,
+    20,
+    40
+  ],
+  "development": {
+    "blocks": 192,
+    "seed_base": 431000000
+  },
+  "confirmation": {
+    "blocks": 512,
+    "seed_base": 432000000
+  },
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 433000000,
+  "analytic_floor": 0.002,
+  "meaningful_effect": 0.005,
+  "activity_tolerance": 0.005,
+  "write_tolerance": 0.04
+}
