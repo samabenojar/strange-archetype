@@ -1,0 +1,30 @@
+{
+  "known_refractory_footprint": {
+    "mean": -0.058197021484375,
+    "ci95": [
+      -0.06353759765625,
+      -0.052764892578125
+    ]
+  },
+  "randomized_location_labels": {
+    "mean": -0.008148193359375,
+    "ci95": [
+      -0.019683837890625,
+      0.003174591064453114
+    ]
+  },
+  "expected_independent_footprint_contrast": -0.05805481584311269,
+  "uncoupled_ring_exactly_zero": true,
+  "passed": true,
+  "near_threshold_plant": {
+    "mean": -0.020345052083333332,
+    "ci95": [
+      -0.032389322916666664,
+      -0.00830078125
+    ],
+    "expected": -0.026388552655960316,
+    "uncoupled_ring_exactly_zero": true,
+    "passed": true
+  },
+  "exact_active_field_match_against_original": true
+}

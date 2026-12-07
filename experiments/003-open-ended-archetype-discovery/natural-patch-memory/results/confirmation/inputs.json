@@ -1,0 +1,19 @@
+{
+  "sha256": {
+    "experiments/003-open-ended-archetype-discovery/natural-patch-memory/config.json": "f19bd4a34310303d627cca569db829b23ffc2902047842a359c67d4a1c2cdb41",
+    "experiments/003-open-ended-archetype-discovery/natural-patch-memory/protocol.md": "e2245cd2b0a49db78f8aeadcf3337265792e05e00339df9c2957603d262f5847",
+    "experiments/003-open-ended-archetype-discovery/config.json": "f4ab2acc4dc0cdb3081e1af93a9691cd06a5b4949a1489b6822de50d3df66252",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82",
+    "archetypal_dynamics/lattice_patch_lifetimes.py": "0d1bfdba1c66de11e0a56c09a4953883d60f1174f719f9a7cc56bc3cafa63efc",
+    "archetypal_dynamics/lattice_pilot.cpp": "baa05dcd7df87282eaaa90c46ce6f17b72bbcb6ae82bceb852c6a118365c2aae",
+    "archetypal_dynamics/lattice_discovery.py": "2e51dba772eafc647a8ccfbd90ff0fc2f5e8cba052641c0d941ac3c4204f97bc",
+    "archetypal_dynamics/lattice_natural_patch.cpp": "132b76e0ce01e89280f390e1beac7f15fa8343b9dfdfecc35cec28ab157f452a",
+    "archetypal_dynamics/lattice_natural_patch_analysis.py": "3a75b322e7bfca1e187acd88679395c0c26e629c6254fa52e911e19656f63b50",
+    "archetypal_dynamics/lattice_natural_patch_events.py": "b8554e34e5c05b29feb633c3024a3b5004a39dda2ecc98e07f816f10c0112368",
+    "archetypal_dynamics/lattice_natural_patch_memory.py": "df95417e5bc86dafbfd4bc1067b3e9cf45349d1aab78b322e26ca7cd8bc80819",
+    "archetypal_dynamics/lattice_natural_patch_probe.py": "430ae9928bc4d46cdaef5ca3056b460279cea161d53c446012fcb6cb0e2eb3a8"
+  },
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+}
