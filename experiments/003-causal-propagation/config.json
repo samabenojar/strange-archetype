@@ -1,0 +1,40 @@
+{
+  "side": 48,
+  "burn": 80,
+  "drive": 0.02,
+  "coupling": 6,
+  "matched_drive": 0.26684883,
+  "active_exit": 1,
+  "recovery": 0.2,
+  "barrier_radius": 2,
+  "window_ends": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "axial_offsets": [
+    1,
+    2,
+    4
+  ],
+  "candidate_shells": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "meaningful_rate": 0.005,
+  "match_tolerance": 0.005,
+  "development": {
+    "histories": 512,
+    "seed_base": 662000000
+  },
+  "confirmation": {
+    "histories": 1024,
+    "seed_base": 663000000
+  },
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 664000000
+}
