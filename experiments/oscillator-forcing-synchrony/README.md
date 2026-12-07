@@ -1,0 +1,7 @@
+# Oscillator forcing synchrony
+
+Can common environmental input erase initial differences, and do the two 001L models respond the same way? The candidate and calibrated circle were practically equivalent on late signed kick alignment under the frozen benchmark. [001L results](../001l-oscillator-circle-rematch/results.md)
+
+- Freeze both model implementations and calibration coefficients. Vary input amplitude and the fraction of shared innovation. Generate paired streams using a common Gaussian component and independent Gaussian components at fixed marginal variance within dose. Include zero forcing, identical input, and fully independent input.
+- Under identical inputs, estimate finite-time growth of small full-state perturbations using a tangent or rescaled-perturbation calculation validated across several perturbation sizes. Separately measure finite circular separation from distant initial phases and the original signed alignment score. Test phase eligibility, numerical precision, and calibration-support diagnostics by dose. Use zero forcing and paired exact replay to validate the challenge.
+- Use exploratory blocks to select one candidate contraction regime or cross-model difference. Freeze the endpoint, meaningful effect, horizon, and independent input-block budget before opening fresh confirmation streams. Include a longer horizon check. Interpret conditional contraction as evidence about local stability under shared input and use the distant-start results to assess its broader reach.
