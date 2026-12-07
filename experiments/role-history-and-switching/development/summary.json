@@ -1,0 +1,93 @@
+{
+  "eligible_A_B": [
+    48,
+    48
+  ],
+  "attempted": 96,
+  "predictor": "larger_alternate",
+  "metrics": {
+    "advantage": [
+      0.169921875,
+      0.15104166666666669,
+      0.18880208333333331
+    ],
+    "transplant_resident_accuracy": [
+      0.6520182291666667,
+      0.6328125,
+      0.6715494791666666
+    ],
+    "transplant_original_slot_accuracy": [
+      0.34798177083333337,
+      0.32845052083333337,
+      0.3671875
+    ],
+    "transplant_changed_outcome": [
+      0.32259114583333337,
+      0.2939371744791667,
+      0.35319010416666663
+    ],
+    "equalized_original_slot_accuracy": [
+      0.5146484375,
+      0.4993489583333333,
+      0.5302734375
+    ],
+    "unresolved_natural": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unresolved_transplant": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unresolved_equal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "focal_switch_credit": [
+      0.5296223958333333,
+      0.49609375,
+      0.5625
+    ],
+    "first_half": [
+      0.513671875,
+      0.47916666666666663,
+      0.5481770833333334
+    ],
+    "second_half": [
+      0.5455729166666667,
+      0.504541015625,
+      0.5852864583333334
+    ],
+    "within_match_variance": [
+      0.20865885416666666,
+      0.19856770833333331,
+      0.21842447916666669
+    ],
+    "between_partner_variance": [
+      0.022507440476190483,
+      0.01405164930555556,
+      0.030948893229166656
+    ],
+    "between_focal_variance": [
+      0.019345114417109933,
+      0.012167098674368352,
+      0.026381082737699468
+    ]
+  },
+  "inputs": {
+    "archetypal_dynamics/role_history_switching.py": "8e2318d031a58042c95c58b233836e03f80a6c42a4d922f2a25e08bad287a81e",
+    "archetypal_dynamics/complementary_roles.py": "9a2823e124ac72d95a583e461f4221cd19a896e09c447a57be037668ac82da6c",
+    "experiments/role-history-and-switching/protocol.md": "a33dc2c42a2d31b93f74e4431980884080c33c05b8779b5384c46e5379979428",
+    "experiments/role-history-and-switching/config.json": "86178f0a6867ed219efc769fe040307bc3681a52f9cd958929b58ffd6704e475",
+    "experiments/complementary-role-specialization/config.json": "86ac3398595f79e7b13d966afa5c86b462644ca90a1b53f9b893d08e9e10bd64"
+  },
+  "block_records_sha256": "5ef8d8f376f461b500b6c01170478bccb7f835951e4704d01ddd437af9a413cf",
+  "candidate_advantages": {
+    "smaller_gap": 0.16861979166666669,
+    "larger_alternate": 0.169921875,
+    "smaller_trained": 0.004231770833333333
+  }
+}

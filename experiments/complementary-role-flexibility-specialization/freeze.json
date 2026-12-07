@@ -1,0 +1,33 @@
+{
+  "selected": [
+    100,
+    10,
+    16
+  ],
+  "schedule_order": [
+    "slow_nominal",
+    "fast_nominal",
+    "matched_final_duration"
+  ],
+  "development_protocol_commit": "911ca60",
+  "development_sha256": "de6dd4716f63048af328b33f6e0d44bd3c5b58c9b8bd3f6acd5aab39a36b5406",
+  "source_sha256": {
+    "experiments/complementary-role-flexibility-specialization/config.json": "d1c7a4dadbdf1f089f7c427a03023e12e128bb2a2ae09d38d0e354b716dbe7f3",
+    "experiments/complementary-role-flexibility-specialization/protocol.md": "7b68109b921cc3c5b3c6c60de0fc7630192ede5f5bc52a72f03c8c1c201bd076",
+    "experiments/complementary-role-specialization/config.json": "86ac3398595f79e7b13d966afa5c86b462644ca90a1b53f9b893d08e9e10bd64",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82",
+    "archetypal_dynamics/complementary_roles.py": "9a2823e124ac72d95a583e461f4221cd19a896e09c447a57be037668ac82da6c",
+    "archetypal_dynamics/lattice_discovery.py": "2e51dba772eafc647a8ccfbd90ff0fc2f5e8cba052641c0d941ac3c4204f97bc",
+    "archetypal_dynamics/complementary_role_flexibility.py": "28ce20a200628b8a0a3269e7f97da4d6089c570c203416a2845b23b48b211367",
+    "archetypal_dynamics/complementary_role_flexibility_metrics.py": "5c332d01007ae8083fd07b7f9a5feb5b2c1dbf67ecf8b892248d731d49a5083a",
+    "archetypal_dynamics/complementary_role_flexibility_run.py": "569289b285b1beb595a7bc4429c05685b343708086dca60ea51900091f7b5205"
+  },
+  "confirmation": {
+    "seed": 391000,
+    "blocks": 768,
+    "bootstrap_seed": 392000,
+    "bootstrap_draws": 10000,
+    "minimum_reversal_benefit": 1.0,
+    "maximum_unchanged_cost": 1.0
+  }
+}

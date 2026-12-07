@@ -1,0 +1,9 @@
+{
+  "development": {"blocks": 96, "seed": 74010000},
+  "confirmation": {"blocks": 384, "seed": 74020000},
+  "partners": 8,
+  "replays": 4,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 74030000,
+  "minimum_advantage": 0.05
+}

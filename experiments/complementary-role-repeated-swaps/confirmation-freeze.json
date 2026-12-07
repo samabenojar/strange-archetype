@@ -1,0 +1,30 @@
+{
+  "decision": {
+    "status": "advance",
+    "reason": null,
+    "episodes": 8,
+    "attempted_blocks": 384,
+    "required_eligible_blocks": {
+      "benefit": 127,
+      "compatible_cost": 1
+    }
+  },
+  "input_sha256": {
+    "experiments/complementary-role-repeated-swaps/protocol.md": "617b5ebfdaa99e5246f1b6e32fc4eb0eb252295e6054ab1e8b0efb3927f08ca1",
+    "experiments/complementary-role-repeated-swaps/config.json": "995adb132772df2aadae2a9814a25e9264650cd8db6c1b04beac1245e79171ee",
+    "experiments/complementary-role-specialization/config.json": "86ac3398595f79e7b13d966afa5c86b462644ca90a1b53f9b893d08e9e10bd64",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82",
+    "archetypal_dynamics/complementary_roles.py": "9a2823e124ac72d95a583e461f4221cd19a896e09c447a57be037668ac82da6c",
+    "archetypal_dynamics/complementary_role_partner_swap.py": "3e5730be0738c26f4e69fd70eabc572b1fe053603581d85923682c0e8c9998e2",
+    "archetypal_dynamics/complementary_role_repeated_swaps.py": "5d44bbb504922e2a61c3bff0dbc2d3906ef01afa60040e195b190612562ec338",
+    "archetypal_dynamics/complementary_role_repeated_swaps_run.py": "6cb6d81b46c4d03ca57e49085c273aa4fb579c9d03b2362770ef3abb286082b3"
+  },
+  "development_sha256": {
+    "summary.json": "86dc43687fd2bdf4f590f731ae1ccae0af2ff029588aaf0c596a00b92170bc31",
+    "blocks.jsonl.gz": "46584dc7157365baf8fbfbacd5a44875e85316d6f4a78d122f0670c1757de83c",
+    "inputs.json": "f13dcab64f26d84b2a7597939461bdf6ea0216bc32b8b87dbfc6aff3910dc3c6"
+  },
+  "confirmation_seed_base": 30000000,
+  "minimum_worthwhile_failure_reduction": 1.0,
+  "maximum_compatible_failure_increase": 0.25
+}

@@ -1,0 +1,11 @@
+{
+  "predictor": "larger_alternate",
+  "inputs": {
+    "archetypal_dynamics/role_history_switching.py": "8e2318d031a58042c95c58b233836e03f80a6c42a4d922f2a25e08bad287a81e",
+    "archetypal_dynamics/complementary_roles.py": "9a2823e124ac72d95a583e461f4221cd19a896e09c447a57be037668ac82da6c",
+    "experiments/role-history-and-switching/protocol.md": "a33dc2c42a2d31b93f74e4431980884080c33c05b8779b5384c46e5379979428",
+    "experiments/role-history-and-switching/config.json": "86178f0a6867ed219efc769fe040307bc3681a52f9cd958929b58ffd6704e475",
+    "experiments/complementary-role-specialization/config.json": "86ac3398595f79e7b13d966afa5c86b462644ca90a1b53f9b893d08e9e10bd64"
+  },
+  "summary_sha256": "b8601cd090f76151d0b55df122504a119aa2d5711e34c6d504a1a001c7a50502"
+}

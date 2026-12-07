@@ -1,0 +1,14 @@
+{
+  "candidate": {
+    "delay": 0,
+    "region": "footprint",
+    "direction": "suppression",
+    "threshold": 0.025
+  },
+  "development_sha256": {
+    "inputs.json": "78bb4e30001009f3ca97ebfa208e705520d8ac6aacead4feaf76744ce1fc97a0",
+    "validation.json": "4ac50ab01b40fb9e6d90475ade3f07d4c55361578b76e9c0f6ae18054da9ea29",
+    "events.jsonl.gz": "26ae7db2c79468948fcb8b66ccf9126e082cae5664b81da3fa7473bcf1541b47",
+    "summary.json": "722998590667a5f07d567fa859b0f3063aa9c11e9dc2e76c45791cd35e2ef4e4"
+  }
+}

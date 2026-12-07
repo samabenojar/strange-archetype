@@ -1,0 +1,23 @@
+{
+  "development": {"blocks": 128, "swap_counts": [2, 4, 8, 16], "seed_base": 20000000},
+  "confirmation": {"minimum_blocks": 384, "maximum_blocks": 1024, "seed_base": 30000000},
+  "seed_stride_per_block": 100,
+  "training_partner_offset": 1000000,
+  "training_draw_offset": 2000000,
+  "challenge_partner_offset": 3000000,
+  "challenge_draw_offset": 4000000,
+  "bootstrap_offset": 5000000,
+  "training_episode_rounds": 100,
+  "challenge_rounds": 1000,
+  "challenge_partners_per_type": 2,
+  "replays_per_partner": 4,
+  "early_rounds": 25,
+  "ambiguous_below_favored_probability": 0.8,
+  "minimum_worthwhile_failure_reduction": 1.0,
+  "maximum_compatible_failure_increase": 0.25,
+  "maximum_late_instability_risk_increase": 0.02,
+  "planning_half_width_conflict": 0.35,
+  "planning_half_width_compatible": 0.125,
+  "familywise_alpha": 0.05,
+  "bootstrap_replicates": 10000
+}

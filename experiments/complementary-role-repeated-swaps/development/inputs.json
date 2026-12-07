@@ -1,0 +1,22 @@
+{
+  "stage": "development",
+  "attempted_blocks": 128,
+  "checkpoints": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "sha256": {
+    "experiments/complementary-role-repeated-swaps/protocol.md": "617b5ebfdaa99e5246f1b6e32fc4eb0eb252295e6054ab1e8b0efb3927f08ca1",
+    "experiments/complementary-role-repeated-swaps/config.json": "995adb132772df2aadae2a9814a25e9264650cd8db6c1b04beac1245e79171ee",
+    "experiments/complementary-role-specialization/config.json": "86ac3398595f79e7b13d966afa5c86b462644ca90a1b53f9b893d08e9e10bd64",
+    "uv.lock": "c84350d224f414d3c5a35df33d95830e544d351ac23d0d87dd3a354236a0ce82",
+    "archetypal_dynamics/complementary_roles.py": "9a2823e124ac72d95a583e461f4221cd19a896e09c447a57be037668ac82da6c",
+    "archetypal_dynamics/complementary_role_partner_swap.py": "3e5730be0738c26f4e69fd70eabc572b1fe053603581d85923682c0e8c9998e2",
+    "archetypal_dynamics/complementary_role_repeated_swaps.py": "5d44bbb504922e2a61c3bff0dbc2d3906ef01afa60040e195b190612562ec338",
+    "archetypal_dynamics/complementary_role_repeated_swaps_run.py": "6cb6d81b46c4d03ca57e49085c273aa4fb579c9d03b2362770ef3abb286082b3"
+  }
+}
