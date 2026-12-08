@@ -1,0 +1,7 @@
+# Resource-funded capability delegation
+
+Each requester has one native capability. Two providers have hidden, distinct capabilities. Exactly one can service a foreign task, with the successful provider slot randomized per block. Requesters observe task type and a capped token balance, begin with one token and gain one after every four completed rounds. Native tasks can always be completed personally. A purchase transfers one token to the selected provider and delegates the current task. With no token, only doing the task personally is available. Reward is one per completion minus 0.20 per token spent.
+
+Train a zero-initialized action-value table, indexed by task type and token balance, for 1,024 rounds. Use epsilon-greedy 0.10 with uniform ties and learning rate 0.1. Freeze values during 256 novel evaluation rounds. Compare paid access with self-only and blind provider routing. Blind routing replays exact demand, purchase decisions and debits; the recipient of each paid request is drawn uniformly from both providers. Include token balance, provider receipts and foreign task completion. No capability is granted to the requester by a successful service.
+
+Use 128 independent development and 2,048 fresh confirmation blocks. Require simultaneous 95% Hoeffding lower bounds above 0.10 on foreign completion rate against both controls. Report token spending and net reward. The modeled providers execute a requested task if capable; supplier pricing and learned reciprocity are outside this model. Run with stage, --out, and --development at confirmation.
