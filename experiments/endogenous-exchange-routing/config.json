@@ -1,0 +1,1 @@
+{"development":{"seed":821001,"blocks":128},"confirmation":{"seed":821002,"blocks":2048},"training_rounds":512,"test_rounds":256,"yield":0.75,"alpha":0.1,"epsilon":0.1,"margin":0.05}
