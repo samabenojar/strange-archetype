@@ -1,0 +1,15 @@
+{
+  "selected": {
+    "distance": 3,
+    "window": 0,
+    "sign": 1,
+    "meaningful_rate": 0.005
+  },
+  "inputs": {
+    "lattice_causal_propagation.cpp": "bd022ae7f2acf9ce02b520b59c2a362d3a9dc04c6ac93323130c58e10cb96462",
+    "lattice_causal_propagation.py": "3ee907d304597bc7b9d2256adb1a7d8b9ad69f1706ac712454247e6b37d0bd28",
+    "protocol.md": "df28dd1233d07b774569848de3f011b0f620903e0a85dd3c7d89de4ad112b64a",
+    "config.json": "245807f0912cf01baed4934de31faacc39b6f0a579a554e85cfb77d914249169"
+  },
+  "development_sha256": "a9cc8e364f63a6235dfdfdeeac0bce5dff11ddee00d155faf100bec5308063f5"
+}

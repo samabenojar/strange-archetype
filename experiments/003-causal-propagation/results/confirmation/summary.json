@@ -1,0 +1,73 @@
+{
+  "stage": "confirmation",
+  "histories": 1024,
+  "inputs": {
+    "lattice_causal_propagation.cpp": "bd022ae7f2acf9ce02b520b59c2a362d3a9dc04c6ac93323130c58e10cb96462",
+    "lattice_causal_propagation.py": "3ee907d304597bc7b9d2256adb1a7d8b9ad69f1706ac712454247e6b37d0bd28",
+    "protocol.md": "df28dd1233d07b774569848de3f011b0f620903e0a85dd3c7d89de4ad112b64a",
+    "config.json": "245807f0912cf01baed4934de31faacc39b6f0a579a554e85cfb77d914249169"
+  },
+  "baseline": [
+    {
+      "mean": -0.000903659396701389,
+      "ci": [
+        -0.002373674180772569,
+        0.0005323621961805551
+      ],
+      "family_means": [
+        -0.000903659396701389
+      ],
+      "arm_means": [
+        0.10150994194878472,
+        0.1024136013454861
+      ],
+      "passes": true
+    },
+    {
+      "mean": 8.222791883680551e-05,
+      "ci": [
+        -0.0013851589626736112,
+        0.0015224986606174056
+      ],
+      "family_means": [
+        8.222791883680551e-05
+      ],
+      "arm_means": [
+        0.10260857476128472,
+        0.10252634684244792
+      ],
+      "passes": true
+    }
+  ],
+  "decision": "confirmed",
+  "candidates": [
+    {
+      "distance": 3,
+      "window": 0,
+      "mean": 0.032145182291666664,
+      "ci": [
+        0.02734375,
+        0.03735351562499999
+      ],
+      "family_means": [
+        0.030598958333333332,
+        0.03369140625
+      ]
+    }
+  ],
+  "selected": {
+    "distance": 3,
+    "window": 0,
+    "sign": 1,
+    "meaningful_rate": 0.005
+  },
+  "windows": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "records_sha256": "560170255ae0353c411d667d6238830f4a1a6194cdc735ae03aefbb40303fac7",
+  "freeze_sha256": "c8a1bc77d277394432005a38b942a17b749bef4bf653bf3482c37412305913ba"
+}

@@ -1,0 +1,1 @@
+{"development":{"seed":803001,"runs":128},"confirmation":{"seed":803002,"runs":256},"sweeps":4096,"window":512,"challenge":256,"persistence_margin":0.15,"delivery_margin":1.0}

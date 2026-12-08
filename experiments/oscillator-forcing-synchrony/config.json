@@ -1,0 +1,24 @@
+{
+  "doses": [0.0, 0.5, 1.0, 1.5],
+  "correlations": [0.0, 0.5, 1.0],
+  "relative_radii": [0.00001, 0.000001, 0.0000001],
+  "discovery": {"seed": 78123011, "blocks": 48, "steps": 1024},
+  "confirmation": {"seed": 78123012, "blocks": 128, "steps": 2048},
+  "horizons": [1024, 2048],
+  "growth_burn": 256,
+  "terminal_window": 256,
+  "growth_margin": 0.001,
+  "separation_margin": 0.15,
+  "size_agreement": 0.0002,
+  "precision_absolute": 1e-8,
+  "zero_growth_tolerance": 0.0008,
+  "minimum_eligible": 0.9,
+  "maximum_mean_support_excursion": 0.25,
+  "bootstrap_replicates": 20000,
+  "source_pins": {
+    "decisive_rematch.py": "b5b2b4db9f5c09199b48fad00b926c022069905590d8c9e43cb2d8679e5cbf97",
+    "oscillator_comparison.py": "c49df82e3eba481d69b7d1ef776976a75f6f53163bcb1c9bfc1f01bca56a9e53",
+    "phase_rematch.py": "c033d3c396e4bfe1547e78a3d89d0ecd1777f0314257e02993eca58138e9bbcd",
+    "geometry_math.py": "7d8255bf335a2d7a61ce8e4854599d106147f2199d685d7905e376d932d76aa9"
+  }
+}

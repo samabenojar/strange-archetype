@@ -1,0 +1,9 @@
+{
+  "founder_counts": [1, 2, 4, 8, 16],
+  "handoff_sweeps": 32,
+  "sequential_spacing": 8,
+  "minimum_effect": 0.10,
+  "alpha": 0.05,
+  "development": {"rings": 192, "seed": 764001, "minimum_eligible": 24},
+  "confirmation": {"rings": 768, "seed": 764002, "minimum_eligible": 100}
+}

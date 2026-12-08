@@ -1,0 +1,15 @@
+{
+  "sites": 32,
+  "donor_sweeps": 2048,
+  "qualification_half_windows": [64, 32],
+  "qualification_fraction": 0.9,
+  "spacing_candidates": [8, 32],
+  "post_sweeps": 1024,
+  "primary_half_window": 32,
+  "primary_fraction": 0.9,
+  "minimum_effect": 0.1,
+  "minimum_development_eligible": 16,
+  "bootstrap_draws": 10000,
+  "development": {"rings": 96, "seed": 763001},
+  "confirmation": {"rings": 384, "seed": 763002}
+}
