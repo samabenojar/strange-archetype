@@ -13,7 +13,7 @@ from .cross_mechanism_recovery import outcome
 
 STUDY = ROOT / "experiments/recovery-state-matching"
 DEPENDENCIES = [REFERENCE]+[Path(__file__).with_name(name+".py") for name in
-                            ("collective_roles","collective_role_mechanism_equivalence","cross_mechanism_recovery")]
+                            ("complementary_roles","collective_role_mechanism_equivalence","cross_mechanism_recovery")]
 MODELS = ("reference","policy")
 STATES = ("native","matched")
 
