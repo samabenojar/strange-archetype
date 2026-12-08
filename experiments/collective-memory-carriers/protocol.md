@@ -1,0 +1,7 @@
+# Carriers of a convention during turnover
+
+Reuse the original 32-site ring, 2,048-sweep donor training, two 64-sweep qualification windows, rotated mirror copies and replacement of one randomly selected remaining founder at sweeps 0, 8, …, 248. Fork copies at the start of sweep 124, with exactly 16 founders and 16 newcomers. Swap the A/B columns of nobody, the newcomers, the founders, or both. Preserve the site, individual mean and absolute value gap. Use otherwise identical schedules and draws. Complete turnover and evaluate after the original 1,024-sweep follow-up and two 32-sweep classification windows.
+
+Each mirror scores +0.5 for original orientation, −0.5 for opposite or zero when unclassified. Average mirrors in each donor block. The newcomer reversal effect is the reduction in the mean score averaged over both founder settings. The founder effect is defined symmetrically. The difference between them is paired within block. Use Bonferroni-adjusted two-sided Hoeffding intervals over these three effects (range [−1,1]) and the four scores (range [−0.5,0.5]). Require a lower bound above 0.10 for a consequential cohort effect, and a difference interval beyond ±0.10 for relative dominance. Record production and unclassified outcomes.
+
+Attempt 192 development and 1,536 fresh confirmation donors, with eligibility gates of 24 and 250 respectively. At both stages require a sham mean above +0.35 and a full-reversal mean below −0.35. Advance only after a qualifying development result is committed. Use stage, --out, and --development for confirmation.
