@@ -1,0 +1,1 @@
+{"development":{"seed":823001,"blocks":128},"confirmation":{"seed":823002,"blocks":4096},"rounds":128,"generalist_yield":0.75,"specialist_yields":[0.75,0.85,0.90,0.95,1.0],"choose_margin":0.08,"effect_margin":0.03}
